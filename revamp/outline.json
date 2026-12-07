@@ -1,0 +1,1379 @@
+{
+  "tracks": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "level": "beginner",
+      "blurb": "What an algorithm is, how to measure its cost, and the structures every program leans on: lists, linked lists, stacks, queues, hash tables and recursion."
+    },
+    {
+      "id": "searching-sorting-trees",
+      "title": "Searching, sorting and trees",
+      "level": "intermediate",
+      "blurb": "Finding things fast, putting things in order, and the tree-shaped structures that keep data sorted while it changes."
+    },
+    {
+      "id": "graphs-and-design",
+      "title": "Graphs and algorithm design",
+      "level": "advanced",
+      "blurb": "Graphs for maps and networks, greedy algorithms, dynamic programming, backtracking, text search, and problems with no known fast algorithm."
+    }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "id": "algorithm-basics",
+      "track": "foundations",
+      "title": "Algorithms",
+      "blurb": "What an algorithm is, how to write one down, and how to know it is right.",
+      "lessons": [
+        {
+          "slug": "what-is-an-algorithm",
+          "title": "Algorithms",
+          "kind": "concept",
+          "aliases": [
+            "problems-and-instances",
+            "pseudocode-and-specification"
+          ],
+          "from": [
+            1
+          ],
+          "content": "Corner Café's \"is oat milk on the menu?\" check as an algorithm: exact steps that always finish; problem vs instance; input and output; writing steps as plain words, pseudocode and Python; Euclid's GCD as the oldest example."
+        },
+        {
+          "slug": "correctness",
+          "title": "Correctness",
+          "kind": "concept",
+          "aliases": [
+            "correctness-and-loop-invariants",
+            "loop-invariant-in-action",
+            "guarding-preconditions"
+          ],
+          "from": [
+            1
+          ],
+          "content": "How to know an algorithm is right: preconditions and what happens when they're broken; a loop invariant (true before, kept by every pass, useful at the end) traced on \"find the cheapest item\"; testing against a slow, obvious version on random inputs."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "id": "running-time",
+      "track": "foundations",
+      "title": "Running time",
+      "blurb": "Counting the steps an algorithm takes, Big-O notation, and the growth rates you meet most.",
+      "lessons": [
+        {
+          "slug": "counting-steps",
+          "title": "Counting steps",
+          "kind": "concept",
+          "aliases": [
+            "linear-search-and-sentinel-search"
+          ],
+          "from": [
+            9
+          ],
+          "content": "Why a stopwatch misleads; counting the comparisons linear search makes on the day's orders as the list grows (real counts from a run); best, worst and average case."
+        },
+        {
+          "slug": "big-o-notation",
+          "title": "Big-O notation",
+          "kind": "concept",
+          "aliases": [
+            "asymptotic-notation-big-o",
+            "omega-and-theta-notation"
+          ],
+          "from": [
+            2
+          ],
+          "content": "Keep the fastest-growing term, drop the constants; the formal \"c and n₀\" definition in plain text; O as an upper bound, Ω and Θ in one short section; why O(n) is not \"slow\"."
+        },
+        {
+          "slug": "growth-rates",
+          "title": "Growth rates",
+          "kind": "concept",
+          "aliases": [
+            "common-complexity-classes",
+            "space-complexity-and-auxiliary-memory"
+          ],
+          "from": [
+            2
+          ],
+          "content": "O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ), O(n!) with step counts for n = 10, 1,000 and 1,000,000; a rough guide to how big n can get; memory use (extra space, in place)."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "id": "arrays-and-lists",
+      "track": "foundations",
+      "title": "Arrays",
+      "blurb": "Python lists as arrays: what each operation costs, how they grow, and two techniques built on them.",
+      "lessons": [
+        {
+          "slug": "arrays",
+          "title": "Arrays",
+          "kind": "task",
+          "aliases": [
+            "contiguous-memory-and-indexing",
+            "array-insertion-and-deletion-costs",
+            "list-slicing-and-copy-overheads"
+          ],
+          "from": [
+            3
+          ],
+          "content": "The day's orders in a Python list: one block of memory holding references, so indexing is O(1); inserting or deleting in the middle shifts everything after it; slices copy; a cost table for list operations."
+        },
+        {
+          "slug": "dynamic-arrays",
+          "title": "Dynamic arrays",
+          "kind": "task",
+          "aliases": [
+            "dynamic-array-geometric-growth",
+            "amortized-analysis-fundamentals",
+            "preallocating-and-building-arrays"
+          ],
+          "from": [
+            2,
+            3
+          ],
+          "content": "How a list grows when it is full (watch sys.getsizeof jump); why append is O(1) amortized; building lists with append, comprehensions and [0] * n, and the [[0] * n] * m trap."
+        },
+        {
+          "slug": "two-pointers-and-sliding-windows",
+          "title": "Two pointers and sliding windows",
+          "kind": "task",
+          "aliases": [],
+          "from": [],
+          "content": "Two drinks that use up a gift card exactly (sorted prices, one pointer at each end: O(n²) becomes O(n)); the busiest hour of sales with a window that slides instead of re-adding; links to the Coding Problems course."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "id": "linked-structures",
+      "track": "foundations",
+      "title": "Linked lists",
+      "blurb": "Chains of nodes: singly and doubly linked lists, sentinels, and reversing a list safely.",
+      "lessons": [
+        {
+          "slug": "linked-lists",
+          "title": "Linked lists",
+          "kind": "task",
+          "aliases": [
+            "singly-linked-list-nodes",
+            "linked-list-insert-and-delete"
+          ],
+          "from": [
+            4
+          ],
+          "content": "The kitchen's ticket rail as a chain of nodes (value + next); walking the chain; insert and delete at the front in O(1); why reaching item i is O(n); Python list vs linked list."
+        },
+        {
+          "slug": "doubly-linked-lists",
+          "title": "Doubly linked lists",
+          "kind": "task",
+          "aliases": [
+            "sentinel-nodes-for-edge-cases"
+          ],
+          "from": [
+            4
+          ],
+          "content": "Links both ways so a ticket can leave from the middle in O(1); a sentinel node removes the empty-list special cases; collections.deque is built from linked blocks."
+        },
+        {
+          "slug": "lost-list-tail",
+          "title": "A list that loses its tail",
+          "kind": "troubleshoot",
+          "aliases": [
+            "reversing-a-linked-list"
+          ],
+          "from": [
+            4
+          ],
+          "content": "Reversing the ticket rail leaves one ticket: next was overwritten before it was saved; the fix with three pointers (stepped diagram); the recursive version and its depth limit."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "id": "stacks-queues",
+      "track": "foundations",
+      "title": "Stacks and queues",
+      "blurb": "Last in, first out and first in, first out: undo, brackets, waiting orders and monotonic stacks.",
+      "lessons": [
+        {
+          "slug": "stacks",
+          "title": "Stacks",
+          "kind": "task",
+          "aliases": [
+            "lifo-stack-operations",
+            "balanced-brackets-with-stacks"
+          ],
+          "from": [
+            5
+          ],
+          "content": "Last in, first out: the kiosk's undo button with append and pop; checking the brackets in a promo rule such as (latte and (before 10 or member))."
+        },
+        {
+          "slug": "queues",
+          "title": "Queues",
+          "kind": "task",
+          "aliases": [
+            "fifo-queue-operations",
+            "collections-deque-vs-list-pop0"
+          ],
+          "from": [
+            5
+          ],
+          "content": "First in, first out: orders waiting for the barista; collections.deque vs list.pop(0) measured on 100,000 orders; queue.Queue is for threads (one line)."
+        },
+        {
+          "slug": "monotonic-stacks",
+          "title": "Monotonic stacks",
+          "kind": "task",
+          "aliases": [
+            "monotonic-stack-technique"
+          ],
+          "from": [
+            5
+          ],
+          "content": "\"How many days until sales beat today?\" in O(n) instead of O(n²): a stack kept in order, traced step by step."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "id": "hashing",
+      "track": "foundations",
+      "title": "Hash tables",
+      "blurb": "Hash tables behind dict and set: buckets, collisions, resizing, and what makes them slow.",
+      "lessons": [
+        {
+          "slug": "hash-tables",
+          "title": "Hash tables",
+          "kind": "task",
+          "aliases": [
+            "hash-function-principles"
+          ],
+          "from": [
+            6
+          ],
+          "content": "Price lookup by name in O(1) on average: hash → bucket; dict and set; what can be a key (hashable, __hash__ and __eq__ agree); Counter for best sellers."
+        },
+        {
+          "slug": "hash-collisions",
+          "title": "Collisions",
+          "kind": "task",
+          "aliases": [
+            "collision-resolution-by-chaining",
+            "open-addressing-and-probing",
+            "load-factor-and-dynamic-rehashing"
+          ],
+          "from": [
+            6
+          ],
+          "content": "Two names, one bucket: chaining vs open addressing (a tiny table of each); load factor and resizing; what CPython's dict does (open addressing, grows at 2/3 full, keeps insertion order)."
+        },
+        {
+          "slug": "slow-dictionary",
+          "title": "A dictionary that got slow",
+          "kind": "troubleshoot",
+          "aliases": [
+            "hash-table-worst-case-pitfalls"
+          ],
+          "from": [
+            6
+          ],
+          "content": "Loyalty-card lookups crawl: a __hash__ that returns one value (measured); hash flooding and randomized string hashing (SipHash-1-3, PYTHONHASHSEED); a key that changes after it was stored."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "id": "recursion-basics",
+      "track": "foundations",
+      "title": "Recursion",
+      "blurb": "Functions that call themselves, the call stack behind them, and turning recursion into loops.",
+      "lessons": [
+        {
+          "slug": "recursion",
+          "title": "Recursion",
+          "kind": "task",
+          "aliases": [
+            "anatomy-of-a-recursive-function"
+          ],
+          "from": [
+            7
+          ],
+          "content": "Total price of a nested menu (categories inside categories): base case and recursive case; trusting the recursive call."
+        },
+        {
+          "slug": "call-stack",
+          "title": "The call stack",
+          "kind": "concept",
+          "aliases": [
+            "call-stack-and-activation-frames",
+            "recursion-depth-limits-in-python"
+          ],
+          "from": [
+            7
+          ],
+          "content": "Each call gets a frame: a stepped diagram of total() going down and coming back; RecursionError at the default limit of 1,000; why raising the limit can crash Python."
+        },
+        {
+          "slug": "recursion-and-loops",
+          "title": "Recursion and loops",
+          "kind": "task",
+          "aliases": [
+            "tail-recursion-and-iteration"
+          ],
+          "from": [
+            7
+          ],
+          "content": "Python has no tail-call optimization; turning recursion into a loop, and into a loop with an explicit stack (the nested menu again); when recursion is still clearer."
+        },
+        {
+          "slug": "project-order-counter",
+          "title": "Project: the order counter",
+          "kind": "build",
+          "aliases": [],
+          "from": [],
+          "content": "Orders join a queue, are looked up by number in a dict, the last action is undone with a stack, a nested menu is priced recursively; a test counts steps to show dict lookups stay flat while list search grows."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "id": "searching",
+      "track": "searching-sorting-trees",
+      "title": "Binary search",
+      "blurb": "Binary search, the bugs it is famous for, Python's bisect module and searching for answers.",
+      "lessons": [
+        {
+          "slug": "binary-search",
+          "title": "Binary search",
+          "kind": "task",
+          "aliases": [
+            "binary-search-algorithm"
+          ],
+          "from": [
+            9
+          ],
+          "content": "Finding a price among 1,000 sorted ones by halving: low, high, mid and the invariant; O(log n) (10 steps for 1,000, 20 for 1,000,000); an array strip for each step."
+        },
+        {
+          "slug": "endless-binary-search",
+          "title": "A binary search that never ends",
+          "kind": "troubleshoot",
+          "aliases": [
+            "binary-search-off-by-one-traps"
+          ],
+          "from": [
+            9
+          ],
+          "content": "low = mid loops forever; < vs <= misses the last item; the fix: pick one invariant and keep it; test every position and every gap."
+        },
+        {
+          "slug": "bisect-module",
+          "title": "The bisect module",
+          "kind": "task",
+          "aliases": [
+            "python-bisect-module"
+          ],
+          "from": [
+            9
+          ],
+          "content": "bisect_left vs bisect_right (the first order at or after 10:00), insort to keep a list sorted (and its O(n) insert), the key= parameter."
+        },
+        {
+          "slug": "binary-search-on-answers",
+          "title": "Binary search on answers",
+          "kind": "task",
+          "aliases": [
+            "binary-search-on-answer-spaces"
+          ],
+          "from": [
+            9
+          ],
+          "content": "The fewest baristas who finish the morning rush by 9:00: search the answer and test \"is k enough?\"; when it works (the yes/no flips only once)."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "id": "sorting",
+      "track": "searching-sorting-trees",
+      "title": "Sorting",
+      "blurb": "Sorting in Python, the simple quadratic sorts, merge sort, and the recurrences that measure it.",
+      "lessons": [
+        {
+          "slug": "sorting-in-python",
+          "title": "Sorting in Python",
+          "kind": "task",
+          "aliases": [
+            "sorting-stability-explained",
+            "in-place-sorting-trade-offs"
+          ],
+          "from": [
+            8
+          ],
+          "content": "sorted() vs list.sort(); key= and reverse=; sorting by several fields; stability (by time, then by status); in place vs a new list."
+        },
+        {
+          "slug": "simple-sorts",
+          "title": "Simple sorts",
+          "kind": "task",
+          "aliases": [
+            "bubble-sort-mechanics",
+            "selection-sort-and-write-minimization",
+            "insertion-sort-and-online-processing"
+          ],
+          "from": [
+            8
+          ],
+          "content": "Selection sort (fewest swaps), bubble sort (and why nobody uses it), insertion sort (fast on nearly sorted data, used inside real sorts); O(n²) shown by counting comparisons."
+        },
+        {
+          "slug": "merge-sort",
+          "title": "Merge sort",
+          "kind": "task",
+          "aliases": [
+            "divide-and-conquer-paradigm",
+            "merge-step-mechanics",
+            "merge-sort-implementation",
+            "merge-sort-space-trade-off"
+          ],
+          "from": [
+            10
+          ],
+          "content": "Merging two branches' sorted sales lists in O(n); divide and conquer; O(n log n) from the recursion tree; stable; the extra O(n) memory."
+        },
+        {
+          "slug": "recurrences",
+          "title": "Recurrences",
+          "kind": "concept",
+          "aliases": [
+            "divide-and-conquer-recurrence",
+            "master-theorem-for-divide-and-conquer"
+          ],
+          "from": [
+            7,
+            10
+          ],
+          "content": "Running time written as T(n) = 2T(n/2) + n; solving it with a recursion tree; the master theorem's three cases in plain words (leaves win, levels tie, root wins) and when it doesn't apply."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "id": "quicksort-family",
+      "track": "searching-sorting-trees",
+      "title": "Quicksort",
+      "blurb": "Quicksort, what makes it slow and how to stop that, and quickselect for medians.",
+      "lessons": [
+        {
+          "slug": "quicksort",
+          "title": "Quicksort",
+          "kind": "task",
+          "aliases": [
+            "quicksort-recursion-and-base-cases",
+            "lomuto-partition-scheme"
+          ],
+          "from": [
+            11
+          ],
+          "content": "Partition around a pivot (Lomuto), recurse on both sides, sort in place; O(n log n) on average; traced with an array strip."
+        },
+        {
+          "slug": "slow-quicksort",
+          "title": "A quicksort that slows to a crawl",
+          "kind": "troubleshoot",
+          "aliases": [
+            "quicksort-worst-case-mitigation",
+            "hoare-partition-scheme"
+          ],
+          "from": [
+            11
+          ],
+          "content": "Already sorted orders make it O(n²) and hit the recursion limit; fixes: a random pivot, Hoare's partition, three-way partition for many equal keys, recursing on the smaller side first."
+        },
+        {
+          "slug": "quickselect",
+          "title": "Quickselect",
+          "kind": "task",
+          "aliases": [
+            "quickselect-kth-smallest-element"
+          ],
+          "from": [
+            11
+          ],
+          "content": "The median order value without sorting everything: partition and keep one side, O(n) on average; statistics.median and heapq.nsmallest for everyday use."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "id": "distribution-sorts",
+      "track": "searching-sorting-trees",
+      "title": "Sorting without comparisons",
+      "blurb": "Why comparison sorts stop at n log n, and the counting, radix and bucket sorts that don't compare.",
+      "lessons": [
+        {
+          "slug": "counting-sort",
+          "title": "Counting sort",
+          "kind": "task",
+          "aliases": [
+            "comparison-sort-lower-bound",
+            "counting-sort-algorithm"
+          ],
+          "from": [
+            16
+          ],
+          "content": "Why sorts that compare can't beat n log n (the decision tree, in plain words); sorting orders by table number 1–20 by counting; O(n + k); the stable version."
+        },
+        {
+          "slug": "radix-and-bucket-sort",
+          "title": "Radix sort and bucket sort",
+          "kind": "task",
+          "aliases": [
+            "radix-sort-lsd-and-msd",
+            "bucket-sort-distribution",
+            "when-to-use-non-comparison-sorts"
+          ],
+          "from": [
+            16
+          ],
+          "content": "Six-digit receipt numbers sorted digit by digit (LSD radix sort); bucket sort for evenly spread values; choosing a sort, and what Python's own sort does."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "id": "heaps",
+      "track": "searching-sorting-trees",
+      "title": "Heaps",
+      "blurb": "Binary heaps, their push and pop operations, and priority queues with heapq.",
+      "lessons": [
+        {
+          "slug": "binary-heaps",
+          "title": "Binary heaps",
+          "kind": "task",
+          "aliases": [
+            "binary-heap-properties",
+            "array-representation-of-heaps"
+          ],
+          "from": [
+            12
+          ],
+          "content": "The order with the earliest pickup time always on top: the heap property; a complete tree stored in a list (children at 2i + 1 and 2i + 2); tree drawing ↔ list."
+        },
+        {
+          "slug": "heap-operations",
+          "title": "Heap operations",
+          "kind": "task",
+          "aliases": [
+            "sift-up-and-sift-down",
+            "linear-time-build-heap"
+          ],
+          "from": [
+            12
+          ],
+          "content": "Push (sift up) and pop (sift down) in O(log n), each with a stepped diagram; building a heap from a list in O(n), not O(n log n)."
+        },
+        {
+          "slug": "priority-queues",
+          "title": "Priority queues",
+          "kind": "task",
+          "aliases": [
+            "heapsort-and-heapq-module"
+          ],
+          "from": [
+            12
+          ],
+          "content": "heapq for the kitchen's next order (tuples and tie-breakers); top 3 best sellers with nlargest; heapq.merge; the max-heap functions added in Python 3.14; heapsort in five lines."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "id": "search-trees",
+      "track": "searching-sorting-trees",
+      "title": "Binary search trees",
+      "blurb": "Trees and their walks, binary search trees, deletion, and what happens when a tree loses its balance.",
+      "lessons": [
+        {
+          "slug": "trees",
+          "title": "Trees",
+          "kind": "concept",
+          "aliases": [
+            "tree-traversal-orders"
+          ],
+          "from": [
+            13
+          ],
+          "content": "Root, parent, child, leaf, height, depth; binary trees; preorder, inorder, postorder and level-order walks (the nested menu, then a binary tree)."
+        },
+        {
+          "slug": "binary-search-trees",
+          "title": "Binary search trees",
+          "kind": "task",
+          "aliases": [
+            "binary-search-tree-property",
+            "bst-search-and-insertion"
+          ],
+          "from": [
+            13
+          ],
+          "content": "A menu kept sorted while items are added: smaller left, larger right; search and insert in O(height); an inorder walk gives sorted order; \"items from €3 to €5\"."
+        },
+        {
+          "slug": "bst-deletion",
+          "title": "Deleting from a binary search tree",
+          "kind": "task",
+          "aliases": [
+            "bst-node-deletion"
+          ],
+          "from": [
+            13
+          ],
+          "content": "Removing a menu item: a leaf, a node with one child, a node with two children (the successor), each with a tree diagram."
+        },
+        {
+          "slug": "unbalanced-tree",
+          "title": "A tree that turned into a list",
+          "kind": "troubleshoot",
+          "aliases": [
+            "bst-degeneration-to-linked-list"
+          ],
+          "from": [
+            13
+          ],
+          "content": "Items added in alphabetical order give height n and O(n) searches (measured); fixes: shuffle, rebuild a balanced tree from a sorted list, or a self-balancing tree (next chapter)."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "id": "self-balancing-trees",
+      "track": "searching-sorting-trees",
+      "title": "Balanced trees",
+      "blurb": "Rotations, AVL trees and red-black trees: search trees that stay short.",
+      "lessons": [
+        {
+          "slug": "tree-rotations",
+          "title": "Tree rotations",
+          "kind": "task",
+          "aliases": [
+            "tree-rotations-single-and-double"
+          ],
+          "from": [
+            14
+          ],
+          "content": "Left and right rotations change the shape but keep the sorted order; double rotations; before/after diagrams."
+        },
+        {
+          "slug": "avl-trees",
+          "title": "AVL trees",
+          "kind": "task",
+          "aliases": [
+            "avl-tree-balance-factor",
+            "avl-rebalancing-four-cases"
+          ],
+          "from": [
+            14
+          ],
+          "content": "The two sides' heights differ by at most 1; balance factors; the four cases (LL, RR, LR, RL) fixed by rotations; height stays about 1.44 log₂ n at most."
+        },
+        {
+          "slug": "red-black-trees",
+          "title": "Red-black trees",
+          "kind": "concept",
+          "aliases": [
+            "red-black-tree-invariants",
+            "avl-vs-red-black-trees"
+          ],
+          "from": [
+            14
+          ],
+          "content": "The rules and what they guarantee (height ≤ 2 log₂(n + 1)); AVL vs red-black; where each is used; Python has no built-in sorted map (bisect on a list, or the third-party sortedcontainers)."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "id": "kitchen-project",
+      "track": "searching-sorting-trees",
+      "title": "Searching and sorting project",
+      "blurb": "A project that puts searching, sorting and heaps to work in the café's kitchen.",
+      "lessons": [
+        {
+          "slug": "project-kitchen-queue",
+          "title": "Project: the kitchen queue",
+          "kind": "build",
+          "aliases": [],
+          "from": [],
+          "content": "Orders arrive with pickup times; a heap picks the next one to make; a sorted menu answers price-range questions with bisect; the end-of-day report sorts by several keys; top sellers with heapq; every part tested against a brute-force version on random orders."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "id": "graph-basics",
+      "track": "graphs-and-design",
+      "title": "Graphs",
+      "blurb": "Graphs and how to store them, breadth-first and depth-first search, and topological sort.",
+      "lessons": [
+        {
+          "slug": "graphs",
+          "title": "Graphs",
+          "kind": "task",
+          "aliases": [
+            "adjacency-matrix-vs-adjacency-list"
+          ],
+          "from": [
+            15
+          ],
+          "content": "The café's delivery area as a graph: vertices, edges, directed, weighted; adjacency list (a dict of lists) vs adjacency matrix, with their memory and speed costs."
+        },
+        {
+          "slug": "breadth-first-search",
+          "title": "Breadth-first search",
+          "kind": "task",
+          "aliases": [
+            "breadth-first-search-bfs",
+            "unweighted-shortest-paths-with-bfs"
+          ],
+          "from": [
+            15
+          ],
+          "content": "Visiting the map level by level with a deque; the fewest streets from the café to every customer; rebuilding the route from parent links."
+        },
+        {
+          "slug": "depth-first-search",
+          "title": "Depth-first search",
+          "kind": "task",
+          "aliases": [
+            "depth-first-search-dfs",
+            "cycle-detection-and-connectivity"
+          ],
+          "from": [
+            15
+          ],
+          "content": "Going as deep as possible, with recursion or a stack; the connected parts of the map; finding a cycle."
+        },
+        {
+          "slug": "topological-sort",
+          "title": "Topological sort",
+          "kind": "task",
+          "aliases": [],
+          "from": [],
+          "content": "A catering order's prep steps (grind before brew, bake before slice): an order that respects every arrow; Kahn's algorithm; a cycle means no valid order; graphlib.TopologicalSorter."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "id": "shortest-path-algorithms",
+      "track": "graphs-and-design",
+      "title": "Shortest paths",
+      "blurb": "Fastest routes on a weighted map with Dijkstra's algorithm, and Bellman–Ford for negative weights.",
+      "lessons": [
+        {
+          "slug": "dijkstras-algorithm",
+          "title": "Dijkstra's algorithm",
+          "kind": "task",
+          "aliases": [
+            "single-source-shortest-paths-problem",
+            "dijkstras-algorithm-with-min-heap"
+          ],
+          "from": [
+            20
+          ],
+          "content": "The fastest bike route to each customer, with minutes on every street: relaxation; Dijkstra with heapq (skipping stale entries); O((V + E) log V)."
+        },
+        {
+          "slug": "bellman-ford",
+          "title": "Bellman–Ford",
+          "kind": "task",
+          "aliases": [
+            "why-dijkstra-fails-on-negative-weights",
+            "bellman-ford-algorithm",
+            "negative-cycle-detection"
+          ],
+          "from": [
+            20
+          ],
+          "content": "Why Dijkstra gives a wrong answer once an edge is negative (traced); Bellman–Ford relaxes every edge V − 1 times, O(VE); a round that still improves means a negative cycle."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "id": "spanning-trees",
+      "track": "graphs-and-design",
+      "title": "Spanning trees",
+      "blurb": "Union-find, minimum spanning trees, and Kruskal's and Prim's algorithms.",
+      "lessons": [
+        {
+          "slug": "union-find",
+          "title": "Union-find",
+          "kind": "task",
+          "aliases": [
+            "disjoint-set-union-find-structure",
+            "union-by-rank-and-size",
+            "find-with-path-compression",
+            "inverse-ackermann-complexity",
+            "cycle-detection-with-union-find"
+          ],
+          "from": [
+            22
+          ],
+          "content": "Which branches are already linked? Disjoint sets with find and union; union by size and path compression; near-constant time (the inverse Ackermann function in one sentence); spotting a cycle."
+        },
+        {
+          "slug": "minimum-spanning-trees",
+          "title": "Minimum spanning trees",
+          "kind": "task",
+          "aliases": [
+            "minimum-spanning-tree-properties",
+            "kruskals-algorithm-with-union-find"
+          ],
+          "from": [
+            21
+          ],
+          "content": "Linking five café branches with the least cable: spanning trees and the cut property; Kruskal's algorithm with sorting and union-find."
+        },
+        {
+          "slug": "prims-algorithm",
+          "title": "Prim's algorithm",
+          "kind": "task",
+          "aliases": [
+            "prims-algorithm-vertex-expansion",
+            "kruskal-vs-prim-comparison",
+            "mst-vs-shortest-paths-differences"
+          ],
+          "from": [
+            21
+          ],
+          "content": "Growing one tree from a branch with a heap; Kruskal vs Prim (sparse vs dense graphs); a minimum spanning tree is not a shortest-path tree (example)."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "id": "greedy",
+      "track": "graphs-and-design",
+      "title": "Greedy algorithms",
+      "blurb": "Algorithms that take the best-looking choice: when that works, and when it doesn't.",
+      "lessons": [
+        {
+          "slug": "greedy-algorithms",
+          "title": "Greedy algorithms",
+          "kind": "concept",
+          "aliases": [
+            "greedy-choice-property",
+            "fractional-knapsack-greedy"
+          ],
+          "from": [
+            19
+          ],
+          "content": "Take the best-looking choice and never look back: making change with euro coins; the greedy-choice property and an exchange argument in plain words; the fractional knapsack (filling a bag of beans by value per gram)."
+        },
+        {
+          "slug": "interval-scheduling",
+          "title": "Interval scheduling",
+          "kind": "task",
+          "aliases": [
+            "activity-selection-problem"
+          ],
+          "from": [
+            19
+          ],
+          "content": "Booking the most events in the café's back room: sort by end time and take what fits; why \"shortest first\" and \"earliest start\" fail (counterexamples)."
+        },
+        {
+          "slug": "huffman-coding",
+          "title": "Huffman coding",
+          "kind": "task",
+          "aliases": [
+            "huffman-coding-compression"
+          ],
+          "from": [
+            19
+          ],
+          "content": "Shorter codes for common characters in the order log; building the tree with a heap; prefix-free codes; the saving against 8 bits per character."
+        },
+        {
+          "slug": "greedy-change-fails",
+          "title": "Change that isn't the fewest coins",
+          "kind": "troubleshoot",
+          "aliases": [
+            "when-greedy-fails-vs-dp"
+          ],
+          "from": [
+            19
+          ],
+          "content": "With coins 1, 3 and 4, greedy pays 6 as 4 + 1 + 1 instead of 3 + 3; why the greedy choice breaks here; fixes: prove the greedy choice first, or use dynamic programming (next chapter)."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "id": "dp-basics",
+      "track": "graphs-and-design",
+      "title": "Dynamic programming",
+      "blurb": "Dynamic programming: memoization, tabulation, coin change and the 0/1 knapsack.",
+      "lessons": [
+        {
+          "slug": "dynamic-programming",
+          "title": "Dynamic programming",
+          "kind": "concept",
+          "aliases": [
+            "overlapping-subproblems",
+            "optimal-substructure-explained",
+            "memoization-top-down-dp"
+          ],
+          "from": [
+            17
+          ],
+          "content": "Fewest coins tried recursively asks the same small questions again and again (count the calls); overlapping subproblems and optimal substructure; memoization with a dict and with functools.cache."
+        },
+        {
+          "slug": "tabulation",
+          "title": "Tabulation",
+          "kind": "task",
+          "aliases": [
+            "tabulation-bottom-up-dp",
+            "coin-change-fewest-coins",
+            "reconstructing-dp-solutions"
+          ],
+          "from": [
+            17,
+            18
+          ],
+          "content": "Filling a table from small amounts up: fewest coins bottom-up; rebuilding which coins were used; memoization vs tabulation."
+        },
+        {
+          "slug": "knapsack",
+          "title": "The 0/1 knapsack",
+          "kind": "task",
+          "aliases": [
+            "knapsack-0-1-state-and-space-optimization"
+          ],
+          "from": [
+            17
+          ],
+          "content": "Choosing catering items for the most value within a budget, each item at most once: the 2-D table, then a single row; why greedy fails here but works for the fractional version."
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "id": "dp-sequences",
+      "track": "graphs-and-design",
+      "title": "Dynamic programming on sequences",
+      "blurb": "Dynamic programming on sequences: common subsequences, edit distance and increasing runs.",
+      "lessons": [
+        {
+          "slug": "longest-common-subsequence",
+          "title": "Longest common subsequence",
+          "kind": "task",
+          "aliases": [
+            "longest-common-subsequence-lcs"
+          ],
+          "from": [
+            18
+          ],
+          "content": "What two customers' order histories share, in order: the grid, filling it, rebuilding the subsequence; O(mn)."
+        },
+        {
+          "slug": "edit-distance",
+          "title": "Edit distance",
+          "kind": "task",
+          "aliases": [
+            "edit-distance-levenshtein"
+          ],
+          "from": [
+            18
+          ],
+          "content": "\"capucino\" → \"cappuccino\": the fewest inserts, deletes and replacements; the grid; suggesting the menu item a customer meant."
+        },
+        {
+          "slug": "longest-increasing-subsequence",
+          "title": "Longest increasing subsequence",
+          "kind": "task",
+          "aliases": [
+            "longest-increasing-subsequence-lis"
+          ],
+          "from": [
+            18
+          ],
+          "content": "The longest run of days with rising sales (days may be skipped): an O(n²) table, then O(n log n) with bisect."
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "id": "backtracking-search",
+      "track": "graphs-and-design",
+      "title": "Backtracking",
+      "blurb": "Trying every option in an orderly way: subsets, permutations and pruning.",
+      "lessons": [
+        {
+          "slug": "backtracking",
+          "title": "Backtracking",
+          "kind": "task",
+          "aliases": [
+            "backtracking-search-state-space",
+            "state-restoration-the-unchoose-step",
+            "generate-subsets-and-combinations"
+          ],
+          "from": [
+            23
+          ],
+          "content": "Every combination of extras within €2: choose, explore, un-choose; the state-space tree; the bug when the un-choose step is missing; subsets and itertools.combinations."
+        },
+        {
+          "slug": "permutations-and-pruning",
+          "title": "Permutations and pruning",
+          "kind": "task",
+          "aliases": [
+            "generate-permutations",
+            "n-queens-placement-and-pruning"
+          ],
+          "from": [
+            23
+          ],
+          "content": "Every seating order for four guests; itertools.permutations; cutting dead ends early, shown on N-Queens (boards checked with and without pruning)."
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "id": "strings",
+      "track": "graphs-and-design",
+      "title": "Strings",
+      "blurb": "Finding text inside text quickly, and tries for prefix search.",
+      "lessons": [
+        {
+          "slug": "string-matching",
+          "title": "String matching",
+          "kind": "task",
+          "aliases": [
+            "naive-string-matching-scan"
+          ],
+          "from": [
+            24
+          ],
+          "content": "Finding \"oat milk\" in order notes: the naive scan and its O(nm) worst case; Python's in and str.find for everyday use."
+        },
+        {
+          "slug": "knuth-morris-pratt",
+          "title": "Knuth–Morris–Pratt",
+          "kind": "task",
+          "aliases": [
+            "kmp-prefix-function-pi-array",
+            "kmp-search-linear-time-matching"
+          ],
+          "from": [
+            24
+          ],
+          "content": "Never re-reading the text: the prefix function (π array) built and traced, then the O(n + m) search."
+        },
+        {
+          "slug": "rabin-karp",
+          "title": "Rabin–Karp",
+          "kind": "task",
+          "aliases": [
+            "rabin-karp-rolling-hash",
+            "string-matching-algorithm-selection"
+          ],
+          "from": [
+            24
+          ],
+          "content": "A rolling hash slides along the text; checking real matches after a hash hit; many patterns at once; which string algorithm to use when."
+        },
+        {
+          "slug": "tries",
+          "title": "Tries",
+          "kind": "task",
+          "aliases": [],
+          "from": [],
+          "content": "Kiosk autocomplete (typing \"la\" lists latte and lavender tea): a tree of letters built from dicts; insert, look up, list by prefix; vs sorting plus bisect."
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "id": "hard-problems-and-practice",
+      "track": "graphs-and-design",
+      "title": "Hard problems and practice",
+      "blurb": "Problems with no known fast algorithm, a method for new problems, and the final project.",
+      "lessons": [
+        {
+          "slug": "hard-problems",
+          "title": "Hard problems",
+          "kind": "concept",
+          "aliases": [],
+          "from": [],
+          "content": "The shortest round through every delivery (travelling salesperson): n! routes outgrow any computer; P, NP and NP-complete in plain words; what people do instead (heuristics such as nearest neighbour, approximation, exact search on small inputs)."
+        },
+        {
+          "slug": "solving-new-problems",
+          "title": "Solving a new problem",
+          "kind": "concept",
+          "aliases": [],
+          "from": [],
+          "content": "A method: restate, small examples, brute force first, find the slow part, pick a structure or technique; a \"clue → technique\" table across the course; practice with the Coding Problems course."
+        },
+        {
+          "slug": "project-delivery-planner",
+          "title": "Project: the delivery planner",
+          "kind": "build",
+          "aliases": [],
+          "from": [],
+          "content": "Bike times between customers (Dijkstra), the catering prep order (topological sort), which orders fit the delivery bag (knapsack), a delivery round (brute force for 7 stops vs nearest neighbour); tests for each part."
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "n": 1,
+      "slug": "algorithmic-thinking-and-correctness",
+      "title": "Algorithmic Thinking and Correctness",
+      "lessons": [
+        "what-is-an-algorithm",
+        "correctness"
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "big-o-and-complexity-analysis",
+      "title": "Big-O and Complexity Analysis",
+      "lessons": [
+        "big-o-notation",
+        "growth-rates",
+        "dynamic-arrays"
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "arrays-and-dynamic-arrays",
+      "title": "Arrays and Dynamic Arrays",
+      "lessons": [
+        "arrays",
+        "dynamic-arrays"
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "linked-lists",
+      "title": "Linked Lists",
+      "lessons": [
+        "linked-lists",
+        "doubly-linked-lists",
+        "lost-list-tail"
+      ]
+    },
+    {
+      "n": 5,
+      "slug": "stacks-and-queues",
+      "title": "Stacks and Queues",
+      "lessons": [
+        "stacks",
+        "queues",
+        "monotonic-stacks"
+      ]
+    },
+    {
+      "n": 6,
+      "slug": "hash-tables",
+      "title": "Hash Tables",
+      "lessons": [
+        "hash-tables",
+        "hash-collisions",
+        "slow-dictionary"
+      ]
+    },
+    {
+      "n": 7,
+      "slug": "recursion-and-the-call-stack",
+      "title": "Recursion and the Call Stack",
+      "lessons": [
+        "recursion",
+        "call-stack",
+        "recursion-and-loops",
+        "recurrences"
+      ]
+    },
+    {
+      "n": 8,
+      "slug": "elementary-sorting",
+      "title": "Elementary Sorting: Bubble, Selection, Insertion",
+      "lessons": [
+        "sorting-in-python",
+        "simple-sorts"
+      ]
+    },
+    {
+      "n": 9,
+      "slug": "linear-and-binary-search",
+      "title": "Linear and Binary Search",
+      "lessons": [
+        "counting-steps",
+        "binary-search",
+        "endless-binary-search",
+        "bisect-module",
+        "binary-search-on-answers"
+      ]
+    },
+    {
+      "n": 10,
+      "slug": "divide-and-conquer-merge-sort",
+      "title": "Divide and Conquer and Merge Sort",
+      "lessons": [
+        "merge-sort",
+        "recurrences"
+      ]
+    },
+    {
+      "n": 11,
+      "slug": "quicksort",
+      "title": "Quicksort",
+      "lessons": [
+        "quicksort",
+        "slow-quicksort",
+        "quickselect"
+      ]
+    },
+    {
+      "n": 12,
+      "slug": "heaps-and-heapsort",
+      "title": "Heaps and Heapsort",
+      "lessons": [
+        "binary-heaps",
+        "heap-operations",
+        "priority-queues"
+      ]
+    },
+    {
+      "n": 13,
+      "slug": "binary-search-trees",
+      "title": "Binary Search Trees",
+      "lessons": [
+        "trees",
+        "binary-search-trees",
+        "bst-deletion",
+        "unbalanced-tree"
+      ]
+    },
+    {
+      "n": 14,
+      "slug": "balanced-trees",
+      "title": "Balanced Trees: AVL and Red-Black",
+      "lessons": [
+        "tree-rotations",
+        "avl-trees",
+        "red-black-trees"
+      ]
+    },
+    {
+      "n": 15,
+      "slug": "graph-representations-and-traversal",
+      "title": "Graph Representations and Traversal: BFS and DFS",
+      "lessons": [
+        "graphs",
+        "breadth-first-search",
+        "depth-first-search"
+      ]
+    },
+    {
+      "n": 16,
+      "slug": "non-comparison-sorting",
+      "title": "Non-Comparison Sorting: Counting, Radix, Bucket",
+      "lessons": [
+        "counting-sort",
+        "radix-and-bucket-sort"
+      ]
+    },
+    {
+      "n": 17,
+      "slug": "dynamic-programming-foundations",
+      "title": "Dynamic Programming I: Foundations",
+      "lessons": [
+        "dynamic-programming",
+        "tabulation",
+        "knapsack"
+      ]
+    },
+    {
+      "n": 18,
+      "slug": "dynamic-programming-classic-problems",
+      "title": "Dynamic Programming II: Classic Problems",
+      "lessons": [
+        "tabulation",
+        "longest-common-subsequence",
+        "edit-distance",
+        "longest-increasing-subsequence"
+      ]
+    },
+    {
+      "n": 19,
+      "slug": "greedy-algorithms",
+      "title": "Greedy Algorithms",
+      "lessons": [
+        "greedy-algorithms",
+        "interval-scheduling",
+        "huffman-coding",
+        "greedy-change-fails"
+      ]
+    },
+    {
+      "n": 20,
+      "slug": "shortest-paths",
+      "title": "Shortest Paths: Dijkstra and Bellman-Ford",
+      "lessons": [
+        "dijkstras-algorithm",
+        "bellman-ford"
+      ]
+    },
+    {
+      "n": 21,
+      "slug": "minimum-spanning-trees",
+      "title": "Minimum Spanning Trees: Kruskal and Prim",
+      "lessons": [
+        "minimum-spanning-trees",
+        "prims-algorithm"
+      ]
+    },
+    {
+      "n": 22,
+      "slug": "union-find",
+      "title": "Union-Find (Disjoint Set Union)",
+      "lessons": [
+        "union-find"
+      ]
+    },
+    {
+      "n": 23,
+      "slug": "backtracking",
+      "title": "Backtracking",
+      "lessons": [
+        "backtracking",
+        "permutations-and-pruning"
+      ]
+    },
+    {
+      "n": 24,
+      "slug": "string-matching",
+      "title": "String Matching: Naive and KMP",
+      "lessons": [
+        "string-matching",
+        "knuth-morris-pratt",
+        "rabin-karp"
+      ]
+    }
+  ]
+}

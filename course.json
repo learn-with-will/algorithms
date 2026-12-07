@@ -3,7 +3,54 @@
   "id": "algorithms",
   "name": "Algorithms Learn",
   "subject": "Algorithms and Data Structures",
-  "description": "Learn algorithms and data structures in five-minute bites: Big-O, sorting, graphs, dynamic programming, trees, and string matching.",
+  "format": "guided",
+  "tracks": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "level": "beginner",
+      "blurb": "What an algorithm is, how to measure its cost, and the structures every program leans on: lists, linked lists, stacks, queues, hash tables and recursion."
+    },
+    {
+      "id": "searching-sorting-trees",
+      "title": "Searching, sorting and trees",
+      "level": "intermediate",
+      "blurb": "Finding things fast, putting things in order, and the tree-shaped structures that keep data sorted while it changes."
+    },
+    {
+      "id": "graphs-and-design",
+      "title": "Graphs and algorithm design",
+      "level": "advanced",
+      "blurb": "Graphs for maps and networks, greedy algorithms, dynamic programming, backtracking, text search, and problems with no known fast algorithm."
+    }
+  ],
+  "kinds": [
+    {
+      "id": "concept",
+      "label": "Concept",
+      "hint": "An idea you need before the code: what something is and why it matters",
+      "tone": "violet"
+    },
+    {
+      "id": "task",
+      "label": "Hands-on",
+      "hint": "An algorithm or data structure built, run and measured, with a Try it",
+      "tone": "emerald"
+    },
+    {
+      "id": "build",
+      "label": "Project",
+      "hint": "Put a track together in a small café program",
+      "tone": "orange"
+    },
+    {
+      "id": "troubleshoot",
+      "label": "Fix it",
+      "hint": "A symptom, its cause and the fix",
+      "tone": "blue"
+    }
+  ],
+  "description": "Learn algorithms and data structures step by step in Python: Big-O, lists, hash tables, sorting, trees, graphs, greedy algorithms and dynamic programming, with one running example and code that really runs.",
   "brand": {
     "color": "#4f46e5",
     "scale": {
@@ -31,11 +78,11 @@
     ]
   },
   "home": {
-    "badge": "Foundations, Data Structures & Complexity",
+    "badge": "Rebuilt as a clear path for beginners",
     "headline": [
-      "Master algorithms one ",
-      "five\u2011minute bite",
-      " at a time."
+      "Learn ",
+      "algorithms",
+      " one clear step at a time."
     ],
     "searchExamples": [
       "quicksort",
@@ -52,7 +99,7 @@
       "prompt": "What is the worst-case time complexity of quicksort with naive pivot selection?",
       "options": [
         "O(n log n)",
-        "O(n\u00b2)",
+        "O(n²)",
         "O(n)"
       ],
       "selected": 1

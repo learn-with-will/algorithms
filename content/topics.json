@@ -1,68 +1,291 @@
 [
   {
-    "id": "algorithmic-foundations",
-    "title": "Algorithmic Foundations",
-    "blurb": "Master Knuth's criteria, loop invariants, asymptotic Big-O/Omega/Theta notation, and amortized complexity.",
-    "order": 1
+    "id": "algorithm-basics",
+    "title": "Algorithms",
+    "blurb": "What an algorithm is, how to write one down, and how to know it is right.",
+    "order": 1,
+    "track": "foundations",
+    "lessons": [
+      "what-is-an-algorithm",
+      "correctness"
+    ]
   },
   {
-    "id": "linear-data-structures",
-    "title": "Linear Data Structures",
-    "blurb": "Understand contiguous arrays, dynamic resizing, singly and doubly linked lists, and circular buffers.",
-    "order": 2
+    "id": "running-time",
+    "title": "Running time",
+    "blurb": "Counting the steps an algorithm takes, Big-O notation, and the growth rates you meet most.",
+    "order": 2,
+    "track": "foundations",
+    "lessons": [
+      "counting-steps",
+      "big-o-notation",
+      "growth-rates"
+    ]
   },
   {
-    "id": "stacks-queues-and-hash-tables",
-    "title": "Stacks, Queues & Hash Tables",
-    "blurb": "Explore LIFO/FIFO mechanics, monotonic stacks, collision resolution, open addressing, and load factor rehashing.",
-    "order": 3
+    "id": "arrays-and-lists",
+    "title": "Arrays",
+    "blurb": "Python lists as arrays: what each operation costs, how they grow, and two techniques built on them.",
+    "order": 3,
+    "track": "foundations",
+    "lessons": [
+      "arrays",
+      "dynamic-arrays",
+      "two-pointers-and-sliding-windows"
+    ]
   },
   {
-    "id": "recursion-and-searching",
-    "title": "Recursion & Searching",
-    "blurb": "Analyze call stack execution, recurrence relations, binary search invariants, and bisect search on answer spaces.",
-    "order": 4
+    "id": "linked-structures",
+    "title": "Linked lists",
+    "blurb": "Chains of nodes: singly and doubly linked lists, sentinels, and reversing a list safely.",
+    "order": 4,
+    "track": "foundations",
+    "lessons": [
+      "linked-lists",
+      "doubly-linked-lists",
+      "lost-list-tail"
+    ]
   },
   {
-    "id": "sorting-algorithms",
-    "title": "Sorting Algorithms",
-    "blurb": "Master quadratic sorts, divide-and-conquer mergesort, randomized quicksort, and non-comparison linear sorts.",
-    "order": 5
+    "id": "stacks-queues",
+    "title": "Stacks and queues",
+    "blurb": "Last in, first out and first in, first out: undo, brackets, waiting orders and monotonic stacks.",
+    "order": 5,
+    "track": "foundations",
+    "lessons": [
+      "stacks",
+      "queues",
+      "monotonic-stacks"
+    ]
   },
   {
-    "id": "trees-and-heaps",
-    "title": "Trees & Heaps",
-    "blurb": "Binary search tree invariants, AVL tree rebalancing, binary heap properties, and priority queue mechanics.",
-    "order": 6
+    "id": "hashing",
+    "title": "Hash tables",
+    "blurb": "Hash tables behind dict and set: buckets, collisions, resizing, and what makes them slow.",
+    "order": 6,
+    "track": "foundations",
+    "lessons": [
+      "hash-tables",
+      "hash-collisions",
+      "slow-dictionary"
+    ]
   },
   {
-    "id": "graph-traversals-and-connectivity",
-    "title": "Graph Traversals & Connectivity",
-    "blurb": "Graph representations, BFS and DFS traversals, topological sorting, DAG detection, and Disjoint Set Union.",
-    "order": 7
+    "id": "recursion-basics",
+    "title": "Recursion",
+    "blurb": "Functions that call themselves, the call stack behind them, and turning recursion into loops.",
+    "order": 7,
+    "track": "foundations",
+    "lessons": [
+      "recursion",
+      "call-stack",
+      "recursion-and-loops",
+      "project-order-counter"
+    ]
   },
   {
-    "id": "graph-optimization",
-    "title": "Graph Optimization",
-    "blurb": "Shortest paths with Dijkstra and Bellman-Ford, Minimum Spanning Trees with Kruskal and Prim, and cut properties.",
-    "order": 8
+    "id": "searching",
+    "title": "Binary search",
+    "blurb": "Binary search, the bugs it is famous for, Python's bisect module and searching for answers.",
+    "order": 8,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "binary-search",
+      "endless-binary-search",
+      "bisect-module",
+      "binary-search-on-answers"
+    ]
   },
   {
-    "id": "dynamic-programming",
-    "title": "Dynamic Programming",
-    "blurb": "Memoization vs tabulation, subproblem DAGs, classic 1D/2D DP problems, and space optimization techniques.",
-    "order": 9
+    "id": "sorting",
+    "title": "Sorting",
+    "blurb": "Sorting in Python, the simple quadratic sorts, merge sort, and the recurrences that measure it.",
+    "order": 9,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "sorting-in-python",
+      "simple-sorts",
+      "merge-sort",
+      "recurrences"
+    ]
   },
   {
-    "id": "greedy-and-backtracking",
-    "title": "Greedy & Backtracking",
-    "blurb": "Greedy-choice properties, interval scheduling, state space tree exploration, pruning, and state restoration.",
-    "order": 10
+    "id": "quicksort-family",
+    "title": "Quicksort",
+    "blurb": "Quicksort, what makes it slow and how to stop that, and quickselect for medians.",
+    "order": 10,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "quicksort",
+      "slow-quicksort",
+      "quickselect"
+    ]
   },
   {
-    "id": "string-matching",
-    "title": "String Matching",
-    "blurb": "Naive string scanning, KMP linear-time prefix matching, Rabin-Karp rolling hashes, and algorithm selection.",
-    "order": 11
+    "id": "distribution-sorts",
+    "title": "Sorting without comparisons",
+    "blurb": "Why comparison sorts stop at n log n, and the counting, radix and bucket sorts that don't compare.",
+    "order": 11,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "counting-sort",
+      "radix-and-bucket-sort"
+    ]
+  },
+  {
+    "id": "heaps",
+    "title": "Heaps",
+    "blurb": "Binary heaps, their push and pop operations, and priority queues with heapq.",
+    "order": 12,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "binary-heaps",
+      "heap-operations",
+      "priority-queues"
+    ]
+  },
+  {
+    "id": "search-trees",
+    "title": "Binary search trees",
+    "blurb": "Trees and their walks, binary search trees, deletion, and what happens when a tree loses its balance.",
+    "order": 13,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "trees",
+      "binary-search-trees",
+      "bst-deletion",
+      "unbalanced-tree"
+    ]
+  },
+  {
+    "id": "self-balancing-trees",
+    "title": "Balanced trees",
+    "blurb": "Rotations, AVL trees and red-black trees: search trees that stay short.",
+    "order": 14,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "tree-rotations",
+      "avl-trees",
+      "red-black-trees"
+    ]
+  },
+  {
+    "id": "kitchen-project",
+    "title": "Searching and sorting project",
+    "blurb": "A project that puts searching, sorting and heaps to work in the café's kitchen.",
+    "order": 15,
+    "track": "searching-sorting-trees",
+    "lessons": [
+      "project-kitchen-queue"
+    ]
+  },
+  {
+    "id": "graph-basics",
+    "title": "Graphs",
+    "blurb": "Graphs and how to store them, breadth-first and depth-first search, and topological sort.",
+    "order": 16,
+    "track": "graphs-and-design",
+    "lessons": [
+      "graphs",
+      "breadth-first-search",
+      "depth-first-search",
+      "topological-sort"
+    ]
+  },
+  {
+    "id": "shortest-path-algorithms",
+    "title": "Shortest paths",
+    "blurb": "Fastest routes on a weighted map with Dijkstra's algorithm, and Bellman–Ford for negative weights.",
+    "order": 17,
+    "track": "graphs-and-design",
+    "lessons": [
+      "dijkstras-algorithm",
+      "bellman-ford"
+    ]
+  },
+  {
+    "id": "spanning-trees",
+    "title": "Spanning trees",
+    "blurb": "Union-find, minimum spanning trees, and Kruskal's and Prim's algorithms.",
+    "order": 18,
+    "track": "graphs-and-design",
+    "lessons": [
+      "union-find",
+      "minimum-spanning-trees",
+      "prims-algorithm"
+    ]
+  },
+  {
+    "id": "greedy",
+    "title": "Greedy algorithms",
+    "blurb": "Algorithms that take the best-looking choice: when that works, and when it doesn't.",
+    "order": 19,
+    "track": "graphs-and-design",
+    "lessons": [
+      "greedy-algorithms",
+      "interval-scheduling",
+      "huffman-coding",
+      "greedy-change-fails"
+    ]
+  },
+  {
+    "id": "dp-basics",
+    "title": "Dynamic programming",
+    "blurb": "Dynamic programming: memoization, tabulation, coin change and the 0/1 knapsack.",
+    "order": 20,
+    "track": "graphs-and-design",
+    "lessons": [
+      "dynamic-programming",
+      "tabulation",
+      "knapsack"
+    ]
+  },
+  {
+    "id": "dp-sequences",
+    "title": "Dynamic programming on sequences",
+    "blurb": "Dynamic programming on sequences: common subsequences, edit distance and increasing runs.",
+    "order": 21,
+    "track": "graphs-and-design",
+    "lessons": [
+      "longest-common-subsequence",
+      "edit-distance",
+      "longest-increasing-subsequence"
+    ]
+  },
+  {
+    "id": "backtracking-search",
+    "title": "Backtracking",
+    "blurb": "Trying every option in an orderly way: subsets, permutations and pruning.",
+    "order": 22,
+    "track": "graphs-and-design",
+    "lessons": [
+      "backtracking",
+      "permutations-and-pruning"
+    ]
+  },
+  {
+    "id": "strings",
+    "title": "Strings",
+    "blurb": "Finding text inside text quickly, and tries for prefix search.",
+    "order": 23,
+    "track": "graphs-and-design",
+    "lessons": [
+      "string-matching",
+      "knuth-morris-pratt",
+      "rabin-karp",
+      "tries"
+    ]
+  },
+  {
+    "id": "hard-problems-and-practice",
+    "title": "Hard problems and practice",
+    "blurb": "Problems with no known fast algorithm, a method for new problems, and the final project.",
+    "order": 24,
+    "track": "graphs-and-design",
+    "lessons": [
+      "hard-problems",
+      "solving-new-problems",
+      "project-delivery-planner"
+    ]
   }
 ]
