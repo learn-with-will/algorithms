@@ -1,0 +1,395 @@
+[
+  {
+    "id": "sm-01",
+    "topic": "strings",
+    "lesson": "string-matching",
+    "type": "single-choice",
+    "prompt": "What is the worst-case time of the naive scan for a pattern of m letters in a text of n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(nm)"
+      },
+      {
+        "id": "b",
+        "text": "O(n + m)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log m)"
+      },
+      {
+        "id": "d",
+        "text": "O(m)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Every start can match almost the whole pattern before failing."
+  },
+  {
+    "id": "sm-02",
+    "topic": "strings",
+    "lesson": "string-matching",
+    "type": "single-choice",
+    "prompt": "Which input makes the naive scan slowest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A text with no a's at all"
+      },
+      {
+        "id": "b",
+        "text": "A text of all a's and a pattern of a's ending in b"
+      },
+      {
+        "id": "c",
+        "text": "A pattern of one letter"
+      },
+      {
+        "id": "d",
+        "text": "A pattern longer than the text"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Each start compares m − 1 letters before failing."
+  },
+  {
+    "id": "sm-03",
+    "topic": "strings",
+    "lesson": "string-matching",
+    "type": "single-choice",
+    "prompt": "What does \"cococo\".count(\"coco\") return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "0"
+      },
+      {
+        "id": "c",
+        "text": "1"
+      },
+      {
+        "id": "d",
+        "text": "3"
+      }
+    ],
+    "answer": "c",
+    "explanation": "count skips past each match, so overlapping matches aren't counted."
+  },
+  {
+    "id": "sm-04",
+    "topic": "strings",
+    "lesson": "string-matching",
+    "type": "single-choice",
+    "prompt": "What does text.find(pattern) return when the pattern isn't there?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "It raises ValueError"
+      },
+      {
+        "id": "c",
+        "text": "len(text)"
+      },
+      {
+        "id": "d",
+        "text": "-1"
+      }
+    ],
+    "answer": "d",
+    "explanation": "str.index raises ValueError instead."
+  },
+  {
+    "id": "sm-05",
+    "topic": "strings",
+    "lesson": "knuth-morris-pratt",
+    "type": "single-choice",
+    "prompt": "What is a border of a string?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A proper prefix that is also a suffix"
+      },
+      {
+        "id": "b",
+        "text": "The first and last letters"
+      },
+      {
+        "id": "c",
+        "text": "Any substring"
+      },
+      {
+        "id": "d",
+        "text": "The longest repeated letter"
+      }
+    ],
+    "answer": "a",
+    "explanation": "\"coco\" has the border \"co\"."
+  },
+  {
+    "id": "sm-06",
+    "topic": "strings",
+    "lesson": "knuth-morris-pratt",
+    "type": "fill-blank",
+    "prompt": "The prefix function of \"cocoa\" is [0, 0, 1, ___, 0].",
+    "answer": [
+      "2"
+    ],
+    "explanation": "\"coco\" ends with \"co\", which is also how it starts."
+  },
+  {
+    "id": "sm-07",
+    "topic": "strings",
+    "lesson": "knuth-morris-pratt",
+    "type": "single-choice",
+    "prompt": "After a mismatch with k letters matched, what does KMP set k to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0"
+      },
+      {
+        "id": "b",
+        "text": "pi[k − 1]"
+      },
+      {
+        "id": "c",
+        "text": "k − 1"
+      },
+      {
+        "id": "d",
+        "text": "pi[k]"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The border's letters are already known to match."
+  },
+  {
+    "id": "sm-08",
+    "topic": "strings",
+    "lesson": "knuth-morris-pratt",
+    "type": "single-choice",
+    "prompt": "Why is KMP O(n + m) despite the while loop inside the for loop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The while loop runs at most once per letter"
+      },
+      {
+        "id": "b",
+        "text": "Python optimises nested loops"
+      },
+      {
+        "id": "c",
+        "text": "k rises at most once per text letter, and every while step lowers k, so the while loop runs at most n times in total"
+      },
+      {
+        "id": "d",
+        "text": "The pattern is always short"
+      }
+    ],
+    "answer": "c",
+    "explanation": "This kind of counting is amortized analysis."
+  },
+  {
+    "id": "sm-09",
+    "topic": "strings",
+    "lesson": "rabin-karp",
+    "type": "single-choice",
+    "prompt": "What does Rabin–Karp compare first at each window?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The first letters"
+      },
+      {
+        "id": "b",
+        "text": "The last letters"
+      },
+      {
+        "id": "c",
+        "text": "The window's length"
+      },
+      {
+        "id": "d",
+        "text": "The window's hash with the pattern's hash"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Letters are compared only on a hash hit."
+  },
+  {
+    "id": "sm-10",
+    "topic": "strings",
+    "lesson": "rabin-karp",
+    "type": "single-choice",
+    "prompt": "Why must Rabin–Karp compare letters after a hash hit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Different windows can have the same hash"
+      },
+      {
+        "id": "b",
+        "text": "Hashes are random"
+      },
+      {
+        "id": "c",
+        "text": "Python's % is inexact"
+      },
+      {
+        "id": "d",
+        "text": "To find overlapping matches"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Such a spurious hit is rare with a large prime, but possible."
+  },
+  {
+    "id": "sm-11",
+    "topic": "strings",
+    "lesson": "rabin-karp",
+    "type": "ordering",
+    "prompt": "Put the steps of rolling the hash to the next window in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Take the remainder mod the prime"
+      },
+      {
+        "id": "s3",
+        "text": "Add the new letter"
+      },
+      {
+        "id": "s2",
+        "text": "Multiply by the base to shift every letter up a place"
+      },
+      {
+        "id": "s1",
+        "text": "Subtract the first letter times its place value"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Each step is O(1)."
+  },
+  {
+    "id": "sm-12",
+    "topic": "strings",
+    "lesson": "rabin-karp",
+    "type": "match-pair",
+    "prompt": "Match each situation to the best tool.",
+    "pairs": [
+      {
+        "left": "One search in one string",
+        "right": "in or str.find"
+      },
+      {
+        "left": "Many patterns of the same length",
+        "right": "Rabin–Karp"
+      },
+      {
+        "left": "A guaranteed linear worst case",
+        "right": "KMP"
+      },
+      {
+        "left": "Listing words by prefix",
+        "right": "A trie"
+      }
+    ],
+    "explanation": "Pick the simplest tool that fits."
+  },
+  {
+    "id": "sm-13",
+    "topic": "strings",
+    "lesson": "tries",
+    "type": "single-choice",
+    "prompt": "What does each trie node store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A whole word"
+      },
+      {
+        "id": "b",
+        "text": "A dict from next letter to child, and whether a word ends there"
+      },
+      {
+        "id": "c",
+        "text": "A sorted list of words"
+      },
+      {
+        "id": "d",
+        "text": "A hash of the prefix"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Words are paths from the root."
+  },
+  {
+    "id": "sm-14",
+    "topic": "strings",
+    "lesson": "tries",
+    "type": "single-choice",
+    "prompt": "Why does the trie need an is_word flag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To count the words"
+      },
+      {
+        "id": "b",
+        "text": "To sort the children"
+      },
+      {
+        "id": "c",
+        "text": "A path can be a prefix of a longer word without being a word itself"
+      },
+      {
+        "id": "d",
+        "text": "To mark the root"
+      }
+    ],
+    "answer": "c",
+    "explanation": "\"teac\" leads to a node but was never inserted."
+  },
+  {
+    "id": "sm-15",
+    "topic": "strings",
+    "lesson": "tries",
+    "type": "single-choice",
+    "prompt": "How long does finding the node for a prefix of length p take in a trie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(p log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(p), however many words are stored"
+      }
+    ],
+    "answer": "d",
+    "explanation": "One dict lookup per letter."
+  }
+]

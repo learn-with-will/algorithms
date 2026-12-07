@@ -1,0 +1,59 @@
+[
+  {
+    "term": "string matching",
+    "aliases": [
+      "pattern matching"
+    ],
+    "definition": "Finding every position where a pattern occurs in a text.",
+    "definedIn": "string-matching"
+  },
+  {
+    "term": "border",
+    "aliases": [
+      "borders"
+    ],
+    "definition": "A proper prefix of a string that is also a suffix of it, such as \"co\" in \"coco\".",
+    "definedIn": "knuth-morris-pratt"
+  },
+  {
+    "term": "prefix function",
+    "aliases": [
+      "pi array",
+      "π array"
+    ],
+    "definition": "For each position i of a pattern, the length of the longest border of its first i + 1 letters; written π.",
+    "definedIn": "knuth-morris-pratt"
+  },
+  {
+    "term": "Knuth–Morris–Pratt",
+    "aliases": [
+      "KMP",
+      "Knuth-Morris-Pratt"
+    ],
+    "definition": "A string search that uses the prefix function to avoid re-reading text; O(n + m).",
+    "definedIn": "knuth-morris-pratt"
+  },
+  {
+    "term": "rolling hash",
+    "aliases": [],
+    "definition": "A hash of a text window that is updated in O(1) as the window slides one letter.",
+    "definedIn": "rabin-karp"
+  },
+  {
+    "term": "Rabin–Karp",
+    "aliases": [
+      "Rabin-Karp"
+    ],
+    "definition": "A string search that compares rolling hashes of text windows with the pattern's hash, confirming hits by comparing letters.",
+    "definedIn": "rabin-karp"
+  },
+  {
+    "term": "trie",
+    "aliases": [
+      "tries",
+      "prefix tree"
+    ],
+    "definition": "A tree where each edge is a letter and each word is a path from the root, so words with a shared prefix share nodes.",
+    "definedIn": "tries"
+  }
+]

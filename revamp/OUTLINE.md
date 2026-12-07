@@ -241,10 +241,10 @@ _Finding text inside text quickly, and tries for prefix search._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 23.1 | **String matching** | `string-matching` | Hands-on | Finding "oat milk" in order notes: the naive scan and its O(nm) worst case; Python's in and str.find for everyday use. | `naive-string-matching-scan` | L24 | ⬜ |
-| 23.2 | **Knuth–Morris–Pratt** | `knuth-morris-pratt` | Hands-on | Never re-reading the text: the prefix function (π array) built and traced, then the O(n + m) search. | `kmp-prefix-function-pi-array`, `kmp-search-linear-time-matching` | L24 | ⬜ |
-| 23.3 | **Rabin–Karp** | `rabin-karp` | Hands-on | A rolling hash slides along the text; checking real matches after a hash hit; many patterns at once; which string algorithm to use when. | `rabin-karp-rolling-hash`, `string-matching-algorithm-selection` | L24 | ⬜ |
-| 23.4 | **Tries** | `tries` | Hands-on | Kiosk autocomplete (typing "la" lists latte and lavender tea): a tree of letters built from dicts; insert, look up, list by prefix; vs sorting plus bisect. | *(new)* |  | ⬜ |
+| 23.1 | **String matching** | `string-matching` | Hands-on | Finding "oat milk" in order notes: the naive scan and its O(nm) worst case; Python's in and str.find for everyday use. | `naive-string-matching-scan` | L24 | ✅ |
+| 23.2 | **Knuth–Morris–Pratt** | `knuth-morris-pratt` | Hands-on | Never re-reading the text: the prefix function (π array) built and traced, then the O(n + m) search. | `kmp-prefix-function-pi-array`, `kmp-search-linear-time-matching` | L24 | ✅ |
+| 23.3 | **Rabin–Karp** | `rabin-karp` | Hands-on | A rolling hash slides along the text; checking real matches after a hash hit; many patterns at once; which string algorithm to use when. | `rabin-karp-rolling-hash`, `string-matching-algorithm-selection` | L24 | ✅ |
+| 23.4 | **Tries** | `tries` | Hands-on | Kiosk autocomplete (typing "la" lists latte and lavender tea): a tree of letters built from dicts; insert, look up, list by prefix; vs sorting plus bisect. | *(new)* |  | ✅ |
 
 ### 24. Hard problems and practice
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 66 written.
+**24 chapters, 73 lessons**, 70 written.

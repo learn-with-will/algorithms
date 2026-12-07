@@ -170,6 +170,14 @@
     "definedIn": "bisect-module"
   },
   {
+    "term": "border",
+    "aliases": [
+      "borders"
+    ],
+    "definition": "A proper prefix of a string that is also a suffix of it, such as \"co\" in \"coco\".",
+    "definedIn": "knuth-morris-pratt"
+  },
+  {
     "term": "breadth-first search",
     "aliases": [
       "BFS"
@@ -528,6 +536,15 @@
     "definedIn": "sorting-in-python"
   },
   {
+    "term": "Knuth–Morris–Pratt",
+    "aliases": [
+      "KMP",
+      "Knuth-Morris-Pratt"
+    ],
+    "definition": "A string search that uses the prefix function to avoid re-reading text; O(n + m).",
+    "definedIn": "knuth-morris-pratt"
+  },
+  {
     "term": "Kruskal's algorithm",
     "aliases": [
       "Kruskal"
@@ -747,6 +764,15 @@
     "definedIn": "correctness"
   },
   {
+    "term": "prefix function",
+    "aliases": [
+      "pi array",
+      "π array"
+    ],
+    "definition": "For each position i of a pattern, the length of the longest border of its first i + 1 letters; written π.",
+    "definedIn": "knuth-morris-pratt"
+  },
+  {
     "term": "prefix-free code",
     "aliases": [
       "prefix code",
@@ -825,6 +851,14 @@
     "definedIn": "quicksort"
   },
   {
+    "term": "Rabin–Karp",
+    "aliases": [
+      "Rabin-Karp"
+    ],
+    "definition": "A string search that compares rolling hashes of text windows with the pattern's hash, confirming hits by comparing letters.",
+    "definedIn": "rabin-karp"
+  },
+  {
     "term": "radix sort",
     "aliases": [
       "LSD radix sort"
@@ -884,6 +918,12 @@
     ],
     "definition": "Updating a vertex's best-known cost when a path through a neighbour is cheaper.",
     "definedIn": "dijkstras-algorithm"
+  },
+  {
+    "term": "rolling hash",
+    "aliases": [],
+    "definition": "A hash of a text window that is updated in O(1) as the window slides one letter.",
+    "definedIn": "rabin-karp"
   },
   {
     "term": "rotation",
@@ -988,6 +1028,14 @@
     "definedIn": "backtracking"
   },
   {
+    "term": "string matching",
+    "aliases": [
+      "pattern matching"
+    ],
+    "definition": "Finding every position where a pattern occurs in a text.",
+    "definedIn": "string-matching"
+  },
+  {
     "term": "subsequence",
     "aliases": [
       "subsequences"
@@ -1055,6 +1103,15 @@
     ],
     "definition": "Data where each item (node) has children, with one root at the top and every other node having one parent.",
     "definedIn": "trees"
+  },
+  {
+    "term": "trie",
+    "aliases": [
+      "tries",
+      "prefix tree"
+    ],
+    "definition": "A tree where each edge is a letter and each word is a path from the root, so words with a shared prefix share nodes.",
+    "definedIn": "tries"
   },
   {
     "term": "two pointers",

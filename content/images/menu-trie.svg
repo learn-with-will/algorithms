@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 342" width="560" height="342" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>A trie holding tea, teacake, tart and toast. From the root, one edge leads to t. From t, three paths branch: e, a, c, a, k, e; o, a, s, t; and a, r, t. Green nodes end a whole word: the a of tea, the last e of teacake, the last t of toast and the last t of tart.</title>
+  <rect x="0.5" y="0.5" width="559" height="341" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">A trie: words that start alike share a path</text>
+  <defs><marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a8a29e"/></marker><marker id="arrow-faded" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e7e5e4"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e11d48"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker></defs>
+  <line x1="53.0" y1="170.0" x2="69.0" y2="170.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="107.0" y1="150.6" x2="139.0" y2="109.4" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="177.0" y1="90.0" x2="193.0" y2="90.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="239.0" y1="90.0" x2="255.0" y2="90.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="301.0" y1="90.0" x2="317.0" y2="90.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="363.0" y1="90.0" x2="379.0" y2="90.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="425.0" y1="90.0" x2="441.0" y2="90.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="115.0" y1="170.0" x2="131.0" y2="170.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="177.0" y1="170.0" x2="193.0" y2="170.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="239.0" y1="170.0" x2="255.0" y2="170.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="301.0" y1="170.0" x2="317.0" y2="170.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="107.0" y1="189.4" x2="139.0" y2="230.6" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="177.0" y1="250.0" x2="193.0" y2="250.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="239.0" y1="250.0" x2="255.0" y2="250.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <rect x="10.0" y="153.0" width="40" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="30.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">·</text>
+  <rect x="72.0" y="153.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="92.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">t</text>
+  <rect x="134.0" y="73.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="154.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">e</text>
+  <rect x="196.0" y="73.0" width="40" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="216.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">a</text>
+  <text x="216.0" y="122.0" text-anchor="middle" font-size="12" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">tea</text>
+  <rect x="258.0" y="73.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="278.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">c</text>
+  <rect x="320.0" y="73.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="340.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">a</text>
+  <rect x="382.0" y="73.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="402.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">k</text>
+  <rect x="444.0" y="73.0" width="40" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="464.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">e</text>
+  <text x="464.0" y="122.0" text-anchor="middle" font-size="12" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">teacake</text>
+  <rect x="134.0" y="153.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="154.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">o</text>
+  <rect x="196.0" y="153.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="216.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">a</text>
+  <rect x="258.0" y="153.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="278.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">s</text>
+  <rect x="320.0" y="153.0" width="40" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="340.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">t</text>
+  <text x="340.0" y="202.0" text-anchor="middle" font-size="12" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">toast</text>
+  <rect x="134.0" y="233.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="154.0" y="255.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">a</text>
+  <rect x="196.0" y="233.0" width="40" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="216.0" y="255.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">r</text>
+  <rect x="258.0" y="233.0" width="40" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="278.0" y="255.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">t</text>
+  <text x="278.0" y="282.0" text-anchor="middle" font-size="12" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">tart</text>
+  <text x="24" y="320" font-size="13" fill="#78716c">Green: a whole word ends here. tea and teacake share t, e, a.</text>
+</svg>
