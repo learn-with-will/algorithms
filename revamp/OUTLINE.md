@@ -138,10 +138,10 @@ _Trees and their walks, binary search trees, deletion, and what happens when a t
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 13.1 | **Trees** | `trees` | Concept | Root, parent, child, leaf, height, depth; binary trees; preorder, inorder, postorder and level-order walks (the nested menu, then a binary tree). | `tree-traversal-orders` | L13 | ⬜ |
-| 13.2 | **Binary search trees** | `binary-search-trees` | Hands-on | A menu kept sorted while items are added: smaller left, larger right; search and insert in O(height); an inorder walk gives sorted order; "items from €3 to €5". | `binary-search-tree-property`, `bst-search-and-insertion` | L13 | ⬜ |
-| 13.3 | **Deleting from a binary search tree** | `bst-deletion` | Hands-on | Removing a menu item: a leaf, a node with one child, a node with two children (the successor), each with a tree diagram. | `bst-node-deletion` | L13 | ⬜ |
-| 13.4 | **A tree that turned into a list** | `unbalanced-tree` | Fix it | Items added in alphabetical order give height n and O(n) searches (measured); fixes: shuffle, rebuild a balanced tree from a sorted list, or a self-balancing tree (next chapter). | `bst-degeneration-to-linked-list` | L13 | ⬜ |
+| 13.1 | **Trees** | `trees` | Concept | Root, parent, child, leaf, height, depth; binary trees; preorder, inorder, postorder and level-order walks (the nested menu, then a binary tree). | `tree-traversal-orders` | L13 | ✅ |
+| 13.2 | **Binary search trees** | `binary-search-trees` | Hands-on | A menu kept sorted while items are added: smaller left, larger right; search and insert in O(height); an inorder walk gives sorted order; "items from €3 to €5". | `binary-search-tree-property`, `bst-search-and-insertion` | L13 | ✅ |
+| 13.3 | **Deleting from a binary search tree** | `bst-deletion` | Hands-on | Removing a menu item: a leaf, a node with one child, a node with two children (the successor), each with a tree diagram. | `bst-node-deletion` | L13 | ✅ |
+| 13.4 | **A tree that turned into a list** | `unbalanced-tree` | Fix it | Items added in alphabetical order give height n and O(n) searches (measured); fixes: shuffle, rebuild a balanced tree from a sorted list, or a self-balancing tree (next chapter). | `bst-degeneration-to-linked-list` | L13 | ✅ |
 
 ### 14. Balanced trees
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 37 written.
+**24 chapters, 73 lessons**, 41 written.

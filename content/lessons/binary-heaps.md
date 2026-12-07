@@ -24,7 +24,7 @@ adding an order and taking the next one cost only O(log n) (lesson 12.2).
 > **Key idea:** in a **min-heap**, every parent is **no later** than its children.
 
 A heap is a **binary tree**: each item, called a **node**, has at most two **children** below it,
-and the node at the top is the **root** (chapter 13 covers trees in full). A **min-heap** adds one
+the node at the top is the **root**, and a node with no children is a **leaf** (chapter 13 covers trees in full). A **min-heap** adds one
 rule, the **heap property**: each node is smaller than or equal to its children. So the smallest
 item is always at the root:
 

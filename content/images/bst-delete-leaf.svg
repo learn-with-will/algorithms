@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 218" width="560" height="218" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>Deleting cookie at 1.80, a leaf under tea. It is simply cut off; tea keeps its other child, scone.</title>
+  <rect x="0.5" y="0.5" width="559" height="217" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">Case 1: a leaf is cut off</text>
+  <line x1="145.0" y1="74.0" x2="55.0" y2="136.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <line x1="145.0" y1="74.0" x2="235.0" y2="136.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <rect x="33.0" y="119.0" width="44" height="34" rx="17" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="55.0" y="141.7" text-anchor="middle" font-size="14" font-weight="700" fill="#9f1239">1.80</text>
+  <text x="55.0" y="166.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78716c" stroke="#ffffff" stroke-width="3" paint-order="stroke">cookie</text>
+  <rect x="123.0" y="57.0" width="44" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="145.0" y="79.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">2.50</text>
+  <text x="145.0" y="104.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78716c" stroke="#ffffff" stroke-width="3" paint-order="stroke">tea</text>
+  <rect x="213.0" y="119.0" width="44" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="235.0" y="141.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">2.80</text>
+  <text x="235.0" y="166.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78716c" stroke="#ffffff" stroke-width="3" paint-order="stroke">scone</text>
+  <text x="145.0" y="204.0" text-anchor="middle" font-size="13" font-weight="700" fill="#78716c">delete cookie</text>
+  <line x1="347.5" y1="74.0" x2="482.5" y2="136.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <rect x="325.5" y="57.0" width="44" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="347.5" y="79.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">2.50</text>
+  <text x="347.5" y="104.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78716c" stroke="#ffffff" stroke-width="3" paint-order="stroke">tea</text>
+  <rect x="460.5" y="119.0" width="44" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="482.5" y="141.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">2.80</text>
+  <text x="482.5" y="166.0" text-anchor="middle" font-size="11" font-weight="700" fill="#78716c" stroke="#ffffff" stroke-width="3" paint-order="stroke">scone</text>
+  <text x="415.0" y="204.0" text-anchor="middle" font-size="13" font-weight="700" fill="#78716c">after</text>
+  <line x1="280.0" y1="52" x2="280.0" y2="208" stroke="#e7e5e4" stroke-dasharray="4 4"/>
+</svg>

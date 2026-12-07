@@ -8,7 +8,7 @@ The shell's `tree` block can't show left vs right children, so search trees are 
 
 Several trees in the list are drawn side by side (before / after). Each node is placed by its
 position in an inorder walk, so a missing left or right child still shows on the correct side.
-`sub` is small text under a node (a balance factor, a list index); `edge` colours the line to
+`sub` is small text beside a node (a balance factor, a list index), or under it with sub_below=True; `edge` colours the line to
 the node's parent.
 """
 from html import escape
@@ -31,7 +31,7 @@ def _layout(node, depth, order, out):
     _layout(node['right'], depth + 1, order, out)
 
 
-def svg(trees, alt, heading=None, width=560, level_h=62, note=None, note_tone='ink'):
+def svg(trees, alt, heading=None, width=560, level_h=62, note=None, note_tone='ink', sub_below=False):
     top = 52 if heading else 20
     panels = []
     max_depth = 0
@@ -77,7 +77,11 @@ def svg(trees, alt, heading=None, width=560, level_h=62, note=None, note_tone='i
             fs = 14 if r == 17 else 12
             parts.append(f'<text x="{x:.1f}" y="{y + fs / 3 + 1:.1f}" text-anchor="middle" font-size="{fs}" '
                          f'font-weight="700" fill="{color}">{escape(label)}</text>')
-            if node['sub'] is not None:
+            if node['sub'] is not None and sub_below:
+                parts.append(f'<text x="{x:.1f}" y="{y + r + 13:.1f}" text-anchor="middle" font-size="11" '
+                             f'font-weight="700" fill="{INK["muted"]}" stroke="#ffffff" stroke-width="3" '
+                             f'paint-order="stroke">{escape(str(node["sub"]))}</text>')
+            elif node['sub'] is not None:
                 parts.append(f'<text x="{x + w / 2 + 3:.1f}" y="{y - r + 4:.1f}" font-size="11" font-weight="700" '
                              f'fill="{INK["muted"]}" font-family="{MONO}">{escape(str(node["sub"]))}</text>')
         if t.get('caption'):

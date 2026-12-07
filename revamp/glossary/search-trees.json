@@ -1,0 +1,66 @@
+[
+  {
+    "term": "tree",
+    "aliases": [
+      "trees"
+    ],
+    "definition": "Data where each item (node) has children, with one root at the top and every other node having one parent.",
+    "definedIn": "trees"
+  },
+  {
+    "term": "binary tree",
+    "aliases": [
+      "binary trees"
+    ],
+    "definition": "A tree in which each node has at most two children, a left and a right.",
+    "definedIn": "trees"
+  },
+  {
+    "term": "leaf",
+    "aliases": [
+      "leaves"
+    ],
+    "definition": "A node with no children.",
+    "definedIn": "trees"
+  },
+  {
+    "term": "height",
+    "aliases": [],
+    "definition": "The depth of the deepest node: the number of steps from the root down to it.",
+    "definedIn": "trees"
+  },
+  {
+    "term": "traversal",
+    "aliases": [
+      "inorder",
+      "preorder",
+      "postorder",
+      "level order"
+    ],
+    "definition": "A walk that visits every node of a tree once: preorder, inorder, postorder or level order.",
+    "definedIn": "trees"
+  },
+  {
+    "term": "binary search tree",
+    "aliases": [
+      "search tree",
+      "search trees",
+      "binary search trees",
+      "BST"
+    ],
+    "definition": "A binary tree where every key in a node's left subtree is smaller and every key in its right subtree is bigger.",
+    "definedIn": "binary-search-trees"
+  },
+  {
+    "term": "successor",
+    "aliases": [],
+    "definition": "The next key in sorted order; for a node with a right subtree, the smallest key in it.",
+    "definedIn": "bst-deletion"
+  },
+  {
+    "term": "degenerate tree",
+    "aliases": [],
+    "definition": "A tree in which every node has at most one child, so it behaves like a linked list.",
+    "definedIn": "unbalanced-tree"
+  }
+]

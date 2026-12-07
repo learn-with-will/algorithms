@@ -1,0 +1,338 @@
+[
+  {
+    "id": "st-01",
+    "topic": "search-trees",
+    "lesson": "trees",
+    "type": "match-pair",
+    "prompt": "Match each tree word to its meaning.",
+    "pairs": [
+      {
+        "left": "Root",
+        "right": "The one node with no parent"
+      },
+      {
+        "left": "Leaf",
+        "right": "A node with no children"
+      },
+      {
+        "left": "Depth",
+        "right": "Steps from the root down to a node"
+      },
+      {
+        "left": "Height",
+        "right": "The depth of the deepest node"
+      }
+    ],
+    "explanation": "In this course a single node has height 0 and an empty tree −1."
+  },
+  {
+    "id": "st-02",
+    "topic": "search-trees",
+    "lesson": "trees",
+    "type": "single-choice",
+    "prompt": "Which walk visits a node after both of its subtrees?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Postorder"
+      },
+      {
+        "id": "b",
+        "text": "Preorder"
+      },
+      {
+        "id": "c",
+        "text": "Inorder"
+      },
+      {
+        "id": "d",
+        "text": "Level order"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Postorder suits totals and deleting: the contents are done before the parent."
+  },
+  {
+    "id": "st-03",
+    "topic": "search-trees",
+    "lesson": "trees",
+    "type": "single-choice",
+    "prompt": "What does level order need to visit a tree row by row?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A stack"
+      },
+      {
+        "id": "b",
+        "text": "A queue"
+      },
+      {
+        "id": "c",
+        "text": "A sorted list"
+      },
+      {
+        "id": "d",
+        "text": "Recursion only"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Take a node from the front, add its children at the back."
+  },
+  {
+    "id": "st-04",
+    "topic": "search-trees",
+    "lesson": "binary-search-trees",
+    "type": "single-choice",
+    "prompt": "What is the binary search tree rule?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every parent is smaller than its children"
+      },
+      {
+        "id": "b",
+        "text": "The left child is smaller than the right child"
+      },
+      {
+        "id": "c",
+        "text": "At every node, keys in the left subtree are smaller and keys in the right subtree are bigger"
+      },
+      {
+        "id": "d",
+        "text": "Every level is full"
+      }
+    ],
+    "answer": "c",
+    "explanation": "It covers whole subtrees, not only the two children."
+  },
+  {
+    "id": "st-05",
+    "topic": "search-trees",
+    "lesson": "binary-search-trees",
+    "type": "single-choice",
+    "prompt": "What does an inorder walk of a binary search tree give?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The keys in insertion order"
+      },
+      {
+        "id": "b",
+        "text": "The root first"
+      },
+      {
+        "id": "c",
+        "text": "The keys level by level"
+      },
+      {
+        "id": "d",
+        "text": "The keys in sorted order"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Left (smaller), node, right (bigger), at every level."
+  },
+  {
+    "id": "st-06",
+    "topic": "search-trees",
+    "lesson": "binary-search-trees",
+    "type": "single-choice",
+    "prompt": "Search and insert in a binary search tree with height h cost…",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(h)"
+      },
+      {
+        "id": "b",
+        "text": "O(1)"
+      },
+      {
+        "id": "c",
+        "text": "O(log n) always"
+      },
+      {
+        "id": "d",
+        "text": "O(n log n)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "O(h) is O(log n) only when the tree is well spread out."
+  },
+  {
+    "id": "st-07",
+    "topic": "search-trees",
+    "lesson": "binary-search-trees",
+    "type": "single-choice",
+    "prompt": "Searching the café tree for 3.90 from the root 3.20, which way do you go first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left, because 3.90 is bigger"
+      },
+      {
+        "id": "b",
+        "text": "Right, because 3.90 is bigger than 3.20"
+      },
+      {
+        "id": "c",
+        "text": "Both ways"
+      },
+      {
+        "id": "d",
+        "text": "Down the shorter side"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Bigger keys are always in the right subtree."
+  },
+  {
+    "id": "st-08",
+    "topic": "search-trees",
+    "lesson": "bst-deletion",
+    "type": "ordering",
+    "prompt": "Put the steps for deleting a node with two children in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Delete the successor from the right subtree"
+      },
+      {
+        "id": "s3",
+        "text": "Copy the successor's key into the node"
+      },
+      {
+        "id": "s2",
+        "text": "Go left as far as possible to find the successor"
+      },
+      {
+        "id": "s1",
+        "text": "Go to the right child"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "The successor has no left child, so deleting it is an easy case."
+  },
+  {
+    "id": "st-09",
+    "topic": "search-trees",
+    "lesson": "bst-deletion",
+    "type": "single-choice",
+    "prompt": "Deleting a node with exactly one child…",
+    "options": [
+      {
+        "id": "a",
+        "text": "Needs the successor"
+      },
+      {
+        "id": "b",
+        "text": "Deletes the child too"
+      },
+      {
+        "id": "c",
+        "text": "Replaces the node with its child and the child's subtree"
+      },
+      {
+        "id": "d",
+        "text": "Is impossible without rebuilding"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The child is already on the correct side of the node's parent."
+  },
+  {
+    "id": "st-10",
+    "topic": "search-trees",
+    "lesson": "bst-deletion",
+    "type": "single-choice",
+    "prompt": "Why must you write `menu = delete(menu, 320)` rather than just `delete(menu, 320)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "delete() copies the tree"
+      },
+      {
+        "id": "b",
+        "text": "Python requires it"
+      },
+      {
+        "id": "c",
+        "text": "It makes delete faster"
+      },
+      {
+        "id": "d",
+        "text": "Deleting can replace the root, and the new root is returned"
+      }
+    ],
+    "answer": "d",
+    "explanation": "If the root itself is removed or replaced, only the return value knows the new one."
+  },
+  {
+    "id": "st-11",
+    "topic": "search-trees",
+    "lesson": "unbalanced-tree",
+    "type": "single-choice",
+    "prompt": "Inserting 2,000 prices in sorted order into a plain search tree gives a height of…",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,999"
+      },
+      {
+        "id": "b",
+        "text": "about 11"
+      },
+      {
+        "id": "c",
+        "text": "about 25"
+      },
+      {
+        "id": "d",
+        "text": "2,000 × 11"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Each new key is the biggest so far and goes right every time: a line."
+  },
+  {
+    "id": "st-12",
+    "topic": "search-trees",
+    "lesson": "unbalanced-tree",
+    "type": "multiple-choice",
+    "prompt": "Which fixes keep a search tree's height small? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insert the items in sorted order"
+      },
+      {
+        "id": "b",
+        "text": "Shuffle the items before inserting them"
+      },
+      {
+        "id": "c",
+        "text": "Raise the recursion limit"
+      },
+      {
+        "id": "d",
+        "text": "Rebuild with the middle item as root, recursively"
+      },
+      {
+        "id": "e",
+        "text": "Use a self-balancing tree"
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "explanation": "Raising the limit hides one symptom; the searches stay O(n)."
+  }
+]
