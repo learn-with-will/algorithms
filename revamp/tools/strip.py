@@ -22,6 +22,7 @@ TONES = {
     'amber': ('#fef3c7', '#d97706', '#92400e'),
     'grey': ('#f5f5f4', '#a8a29e', '#1f2937'),
     'faded': ('#ffffff', '#e7e5e4', '#d6d3d1'),
+    'black': ('#292524', '#0c0a09', '#fafaf9'),
 }
 INK = {'ink': '#1f2937', 'muted': '#78716c', 'green': '#166534', 'red': '#be123c', 'blue': '#1d4ed8', 'amber': '#b45309'}
 FONT = 'system-ui, -apple-system, Segoe UI, sans-serif'

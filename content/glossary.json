@@ -27,6 +27,29 @@
     "definedIn": "counting-steps"
   },
   {
+    "term": "AVL tree",
+    "aliases": [
+      "AVL trees",
+      "AVL"
+    ],
+    "definition": "A self-balancing search tree in which the two subtrees of every node differ in height by at most 1.",
+    "definedIn": "avl-trees"
+  },
+  {
+    "term": "B-tree",
+    "aliases": [
+      "B-trees"
+    ],
+    "definition": "A balanced search tree whose nodes hold many keys, used by databases and file systems.",
+    "definedIn": "red-black-trees"
+  },
+  {
+    "term": "balance factor",
+    "aliases": [],
+    "definition": "In an AVL tree, a node's left subtree height minus its right subtree height.",
+    "definedIn": "avl-trees"
+  },
+  {
     "term": "base case",
     "aliases": [],
     "definition": "The part of a recursive function that answers directly, without calling itself.",
@@ -554,6 +577,14 @@
     "definedIn": "recursion"
   },
   {
+    "term": "red-black tree",
+    "aliases": [
+      "red-black trees"
+    ],
+    "definition": "A self-balancing search tree that colours nodes red or black and keeps four rules, holding its height to 2 log₂(n + 1).",
+    "definedIn": "red-black-trees"
+  },
+  {
     "term": "reference",
     "aliases": [
       "object reference"
@@ -562,10 +593,28 @@
     "definedIn": "arrays"
   },
   {
+    "term": "rotation",
+    "aliases": [
+      "rotations",
+      "double rotation"
+    ],
+    "definition": "Lifting a child above its parent and moving one subtree across; changes the shape of a search tree in O(1) and keeps its order.",
+    "definedIn": "tree-rotations"
+  },
+  {
     "term": "selection sort",
     "aliases": [],
     "definition": "A sort that repeatedly finds the smallest remaining item and swaps it into place; always O(n²) comparisons.",
     "definedIn": "simple-sorts"
+  },
+  {
+    "term": "self-balancing tree",
+    "aliases": [
+      "self-balancing trees",
+      "balanced tree"
+    ],
+    "definition": "A search tree that repairs its own shape after inserts and deletes so its height stays O(log n).",
+    "definedIn": "tree-rotations"
   },
   {
     "term": "sentinel node",

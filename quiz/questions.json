@@ -4748,5 +4748,342 @@
       "e"
     ],
     "explanation": "Raising the limit hides one symptom; the searches stay O(n)."
+  },
+  {
+    "id": "sb-01",
+    "topic": "self-balancing-trees",
+    "lesson": "tree-rotations",
+    "type": "single-choice",
+    "prompt": "What does a rotation change in a binary search tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The shape, while the sorted (inorder) order stays the same"
+      },
+      {
+        "id": "b",
+        "text": "The sorted order of the keys"
+      },
+      {
+        "id": "c",
+        "text": "The keys stored in the nodes"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; it only recolours"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Only three links change, so a rotation is O(1)."
+  },
+  {
+    "id": "sb-02",
+    "topic": "self-balancing-trees",
+    "lesson": "tree-rotations",
+    "type": "single-choice",
+    "prompt": "In a right rotation at node y with left child x, what happens to x's right subtree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It becomes x's left subtree"
+      },
+      {
+        "id": "b",
+        "text": "It becomes y's left subtree"
+      },
+      {
+        "id": "c",
+        "text": "It is deleted"
+      },
+      {
+        "id": "d",
+        "text": "It moves to the root"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Its keys are between x and y, so it fits under y on the left."
+  },
+  {
+    "id": "sb-03",
+    "topic": "self-balancing-trees",
+    "lesson": "tree-rotations",
+    "type": "single-choice",
+    "prompt": "A zig-zag (a left child whose only child is on its right) is fixed by…",
+    "options": [
+      {
+        "id": "a",
+        "text": "One right rotation at the top"
+      },
+      {
+        "id": "b",
+        "text": "One left rotation at the top"
+      },
+      {
+        "id": "c",
+        "text": "A left rotation at the child, then a right rotation at the top"
+      },
+      {
+        "id": "d",
+        "text": "Swapping the two keys"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A single rotation just turns it into the mirror-image zig-zag."
+  },
+  {
+    "id": "sb-04",
+    "topic": "self-balancing-trees",
+    "lesson": "avl-trees",
+    "type": "single-choice",
+    "prompt": "What is a node's balance factor in an AVL tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of children it has"
+      },
+      {
+        "id": "b",
+        "text": "Its depth minus its height"
+      },
+      {
+        "id": "c",
+        "text": "Its key minus its parent's key"
+      },
+      {
+        "id": "d",
+        "text": "The height of its left subtree minus the height of its right subtree"
+      }
+    ],
+    "answer": "d",
+    "explanation": "AVL trees keep it at −1, 0 or 1 at every node."
+  },
+  {
+    "id": "sb-05",
+    "topic": "self-balancing-trees",
+    "lesson": "avl-trees",
+    "type": "single-choice",
+    "prompt": "A node has balance factor +2 and its left child has −1. Which case is it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left-right: rotate left at the child, then right at the node"
+      },
+      {
+        "id": "b",
+        "text": "Left-left: rotate right at the node"
+      },
+      {
+        "id": "c",
+        "text": "Right-right: rotate left at the node"
+      },
+      {
+        "id": "d",
+        "text": "Right-left: rotate right at the child, then left at the node"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The left side is too tall, and below it the path zig-zags right."
+  },
+  {
+    "id": "sb-06",
+    "topic": "self-balancing-trees",
+    "lesson": "avl-trees",
+    "type": "ordering",
+    "prompt": "Put the steps of an AVL insert in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Rotate where it reaches +2 or −2"
+      },
+      {
+        "id": "s3",
+        "text": "Check each node's balance factor"
+      },
+      {
+        "id": "s2",
+        "text": "On the way back up, update each node's height"
+      },
+      {
+        "id": "s1",
+        "text": "Walk down and add the new leaf, as in a plain search tree"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Recursion makes the way back up natural; its depth is O(log n)."
+  },
+  {
+    "id": "sb-07",
+    "topic": "self-balancing-trees",
+    "lesson": "avl-trees",
+    "type": "single-choice",
+    "prompt": "Loading 2,000 sorted prices into an AVL tree gives a height of…",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,999"
+      },
+      {
+        "id": "b",
+        "text": "10"
+      },
+      {
+        "id": "c",
+        "text": "2,000"
+      },
+      {
+        "id": "d",
+        "text": "44"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A plain search tree would have height 1,999 (lesson 13.4)."
+  },
+  {
+    "id": "sb-08",
+    "topic": "self-balancing-trees",
+    "lesson": "avl-trees",
+    "type": "single-choice",
+    "prompt": "An AVL tree with n nodes is never taller than about…",
+    "options": [
+      {
+        "id": "a",
+        "text": "log₂ n exactly"
+      },
+      {
+        "id": "b",
+        "text": "2 log₂ n"
+      },
+      {
+        "id": "c",
+        "text": "1.44 log₂ n"
+      },
+      {
+        "id": "d",
+        "text": "n / 2"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The thinnest AVL trees grow like Fibonacci numbers."
+  },
+  {
+    "id": "sb-09",
+    "topic": "self-balancing-trees",
+    "lesson": "red-black-trees",
+    "type": "multiple-choice",
+    "prompt": "Which are red-black tree rules? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every leaf is red"
+      },
+      {
+        "id": "b",
+        "text": "The root is black"
+      },
+      {
+        "id": "c",
+        "text": "Left and right heights differ by at most 1"
+      },
+      {
+        "id": "d",
+        "text": "A red node never has a red child"
+      },
+      {
+        "id": "e",
+        "text": "Every path down to an empty spot passes the same number of black nodes"
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "explanation": "The last wrong option is the AVL rule."
+  },
+  {
+    "id": "sb-10",
+    "topic": "self-balancing-trees",
+    "lesson": "red-black-trees",
+    "type": "single-choice",
+    "prompt": "A red-black tree's height is at most…",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 log₂(n + 1)"
+      },
+      {
+        "id": "b",
+        "text": "log₂ n"
+      },
+      {
+        "id": "c",
+        "text": "1.44 log₂ n"
+      },
+      {
+        "id": "d",
+        "text": "n − 1"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Rule 4 bounds the black nodes per path; rule 3 says reds can't double it more than once."
+  },
+  {
+    "id": "sb-11",
+    "topic": "self-balancing-trees",
+    "lesson": "red-black-trees",
+    "type": "single-choice",
+    "prompt": "Why do many libraries choose red-black trees over AVL trees?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are shorter, so lookups are faster"
+      },
+      {
+        "id": "b",
+        "text": "They need fewer rotations when items are inserted and deleted"
+      },
+      {
+        "id": "c",
+        "text": "They keep items sorted and AVL trees don't"
+      },
+      {
+        "id": "d",
+        "text": "They use less memory per item than a list"
+      }
+    ],
+    "answer": "b",
+    "explanation": "At most 2 rotations per insert and 3 per delete."
+  },
+  {
+    "id": "sb-12",
+    "topic": "self-balancing-trees",
+    "lesson": "red-black-trees",
+    "type": "single-choice",
+    "prompt": "Which is in Python's standard library?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TreeMap"
+      },
+      {
+        "id": "b",
+        "text": "SortedDict"
+      },
+      {
+        "id": "c",
+        "text": "None of these: Python has no built-in sorted tree"
+      },
+      {
+        "id": "d",
+        "text": "RedBlackTree"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Use bisect on a sorted list, a dict, or the third-party sortedcontainers."
   }
 ]

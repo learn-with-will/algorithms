@@ -149,9 +149,9 @@ _Rotations, AVL trees and red-black trees: search trees that stay short._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 14.1 | **Tree rotations** | `tree-rotations` | Hands-on | Left and right rotations change the shape but keep the sorted order; double rotations; before/after diagrams. | `tree-rotations-single-and-double` | L14 | ⬜ |
-| 14.2 | **AVL trees** | `avl-trees` | Hands-on | The two sides' heights differ by at most 1; balance factors; the four cases (LL, RR, LR, RL) fixed by rotations; height stays about 1.44 log₂ n at most. | `avl-tree-balance-factor`, `avl-rebalancing-four-cases` | L14 | ⬜ |
-| 14.3 | **Red-black trees** | `red-black-trees` | Concept | The rules and what they guarantee (height ≤ 2 log₂(n + 1)); AVL vs red-black; where each is used; Python has no built-in sorted map (bisect on a list, or the third-party sortedcontainers). | `red-black-tree-invariants`, `avl-vs-red-black-trees` | L14 | ⬜ |
+| 14.1 | **Tree rotations** | `tree-rotations` | Hands-on | Left and right rotations change the shape but keep the sorted order; double rotations; before/after diagrams. | `tree-rotations-single-and-double` | L14 | ✅ |
+| 14.2 | **AVL trees** | `avl-trees` | Hands-on | The two sides' heights differ by at most 1; balance factors; the four cases (LL, RR, LR, RL) fixed by rotations; height stays about 1.44 log₂ n at most. | `avl-tree-balance-factor`, `avl-rebalancing-four-cases` | L14 | ✅ |
+| 14.3 | **Red-black trees** | `red-black-trees` | Concept | The rules and what they guarantee (height ≤ 2 log₂(n + 1)); AVL vs red-black; where each is used; Python has no built-in sorted map (bisect on a list, or the third-party sortedcontainers). | `red-black-tree-invariants`, `avl-vs-red-black-trees` | L14 | ✅ |
 
 ### 15. Searching and sorting project
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 41 written.
+**24 chapters, 73 lessons**, 44 written.
