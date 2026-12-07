@@ -426,3 +426,15 @@ brand indigo kept; links to the Coding Problems course rather than repeating its
   tree from 2,000 sorted prices has height 1,999 (searches 30–50× slower, recursive walk raises
   RecursionError) while an AVL tree has height 10 (16 for 100,000); heap vs list scan for 5,000
   orders 0.002 s vs 0.75 s (≈ 12 s for 20,000). `heapq` has public `_max` functions from 3.14.
+- **Track 3 written (2026-12-07):** chapters 16–24, 28 lessons, 121 questions (320 in all, 73
+  lessons), one commit per chapter (`bed3dbf` … `dc0e837`). Every code block runs on 3.14.10 and
+  3.15.2 with `mypy --strict`; every page checked at 375px. A random test in the delivery planner
+  caught that `delivery_map.build()` keeps only the last street between two places, which the
+  lesson now explains. Facts measured for the text (3.15.2; 3.14.10 slower but the same shape):
+  adjacency list 0.7 MB vs matrix 32.1 MB; union-find for 5,000 shops 0.002 s vs naive 0.37 s;
+  plain recursion for fewest tokens of 30 makes 2,550,408 calls, memoized 86; LIS on 5,000 days
+  0.34 s (O(n²)) vs 0.0004 s (bisect); ten queens: 3,628,800 boards in 1.75 s vs 348,150 squares
+  in 0.13 s with pruning; naive matching on 100,000 a's with a 500-letter pattern 0.97 s vs KMP
+  0.0053 s vs `str.find` 0.0002 s; brute-force rounds 7–10 stops 0.01 / 0.05 / 0.47 / 4.99 s;
+  voucher pair on 5,000 orders 0.25 s vs 0.0004 s. Euro coins pass the greedy check up to 10 euros;
+  tokens 1, 3, 4 fail at 6 and 1, 5, 10, 20, 25 at 40.
