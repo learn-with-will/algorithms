@@ -415,3 +415,14 @@ brand indigo kept; links to the Coding Problems course rather than repeating its
   key (unhashable type: 'list')"; deep recursion through C code raises "RecursionError: Stack
   overflow" on 3.14+ instead of crashing; pure-Python recursion 200,000 deep works with a raised
   limit.
+- **Track 2 written (2026-12-07):** chapters 8–15, 24 lessons, 103 questions (199 in all), one commit
+  per chapter. Diagram helpers gained a `label` separate from the key (`graph.py`), `sub_below`
+  (`bintree.py`) and a black tone (`strip.py`). Facts measured for the text (3.15.2, 3.14.10 similar):
+  comparisons on 1,000 shuffled items: Lomuto quicksort 10,825, merge sort 8,716, insertion sort
+  243,835; Lomuto quicksort on 2,000 sorted items raises RecursionError; quickselect vs `sorted()` for
+  the median of 1,000,001 values 0.154 s vs 0.256 s; counting sort beats `sorted()` on table numbers
+  1–20 (0.023 s vs 0.049 s for a million) but pure-Python radix sort loses (0.43 s vs 0.12 s);
+  `build_heap` ≈ 1 swap per item vs ≈ 18 for pushing a million descending items; a plain search
+  tree from 2,000 sorted prices has height 1,999 (searches 30–50× slower, recursive walk raises
+  RecursionError) while an AVL tree has height 10 (16 for 100,000); heap vs list scan for 5,000
+  orders 0.002 s vs 0.75 s (≈ 12 s for 20,000). `heapq` has public `_max` functions from 3.14.

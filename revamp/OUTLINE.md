@@ -159,7 +159,7 @@ _A project that puts searching, sorting and heaps to work in the café's kitchen
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 15.1 | **Project: the kitchen queue** | `project-kitchen-queue` | Project | Orders arrive with pickup times; a heap picks the next one to make; a sorted menu answers price-range questions with bisect; the end-of-day report sorts by several keys; top sellers with heapq; every part tested against a brute-force version on random orders. | *(new)* |  | ⬜ |
+| 15.1 | **Project: the kitchen queue** | `project-kitchen-queue` | Project | Orders arrive with pickup times; a heap picks the next one to make; a sorted menu answers price-range questions with bisect; the end-of-day report sorts by several keys; top sellers with heapq; every part tested against a brute-force version on random orders. | *(new)* |  | ✅ |
 
 ## Track: Graphs and algorithm design (advanced)
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 44 written.
+**24 chapters, 73 lessons**, 45 written.

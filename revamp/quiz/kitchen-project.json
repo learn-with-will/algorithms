@@ -1,0 +1,244 @@
+[
+  {
+    "id": "kq-01",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "match-pair",
+    "prompt": "Match each kitchen job to the tool the project uses.",
+    "pairs": [
+      {
+        "left": "Make the order due soonest",
+        "right": "A heap with heapq"
+      },
+      {
+        "left": "Items from 2.80 to 3.20",
+        "right": "bisect on a sorted list"
+      },
+      {
+        "left": "Report: item A–Z, dearest first",
+        "right": "sorted() with a tuple key"
+      },
+      {
+        "left": "The three best sellers",
+        "right": "Counter and heapq.nlargest()"
+      }
+    ],
+    "explanation": "Each job is matched to what that structure does best."
+  },
+  {
+    "id": "kq-02",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "Why does the kitchen push `(pickup, number, order)` rather than `(pickup, order)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number breaks ties on pickup time, so Order objects are never compared"
+      },
+      {
+        "id": "b",
+        "text": "heapq needs exactly three fields"
+      },
+      {
+        "id": "c",
+        "text": "It sorts orders by number first"
+      },
+      {
+        "id": "d",
+        "text": "It makes pushing O(1)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Orders due at the same time are made in the order they were placed."
+  },
+  {
+    "id": "kq-03",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "What does `between(low, high)` cost on a price list of n items, returning k of them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n + k)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Two binary searches find the ends; copying the slice costs k."
+  },
+  {
+    "id": "kq-04",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "`bisect_right(items, high, key=...)` returns…",
+    "options": [
+      {
+        "id": "a",
+        "text": "The position of the last item priced high"
+      },
+      {
+        "id": "b",
+        "text": "The position of the first item priced at least high"
+      },
+      {
+        "id": "c",
+        "text": "The position of the first item priced above high"
+      },
+      {
+        "id": "d",
+        "text": "The number of items priced high"
+      }
+    ],
+    "answer": "c",
+    "explanation": "So items[start:end] includes every item priced exactly high."
+  },
+  {
+    "id": "kq-05",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "How does the report sort dearest first within the same item, but items A to Z?",
+    "options": [
+      {
+        "id": "a",
+        "text": "reverse=True on the whole sort"
+      },
+      {
+        "id": "b",
+        "text": "Two sorts with reverse=True"
+      },
+      {
+        "id": "c",
+        "text": "Sorting by price, then by item"
+      },
+      {
+        "id": "d",
+        "text": "A key of (item, -price, number): negating the price reverses only that field"
+      }
+    ],
+    "answer": "d",
+    "explanation": "reverse=True would flip the item order too."
+  },
+  {
+    "id": "kq-06",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "What does each test compare the fast code against?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A slow, obviously correct version, on 200 random days"
+      },
+      {
+        "id": "b",
+        "text": "The output of the previous run"
+      },
+      {
+        "id": "c",
+        "text": "A hand-written list of answers"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; it only checks for crashes"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Random inputs find edge cases you wouldn't think to write down."
+  },
+  {
+    "id": "kq-07",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "Why may the test compare `top_sellers()` with sorting all counts item for item, ties included?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Counts never tie"
+      },
+      {
+        "id": "b",
+        "text": "The documentation says nlargest() is equivalent to sorted(..., reverse=True)[:k]"
+      },
+      {
+        "id": "c",
+        "text": "Counter sorts its items"
+      },
+      {
+        "id": "d",
+        "text": "nlargest() sorts everything anyway"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Because sorted() is stable, equal counts keep their first-seen order in both."
+  },
+  {
+    "id": "kq-08",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "Scanning a list for the soonest order and removing it, for n orders, costs…",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n²)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Each of n rounds scans and removes in O(n); the heap needs O(log n) per order."
+  },
+  {
+    "id": "kq-09",
+    "topic": "kitchen-project",
+    "lesson": "project-kitchen-queue",
+    "type": "single-choice",
+    "prompt": "In the race, going from 5,000 to 20,000 orders made the list scan about…",
+    "options": [
+      {
+        "id": "a",
+        "text": "4 times slower"
+      },
+      {
+        "id": "b",
+        "text": "2 times slower"
+      },
+      {
+        "id": "c",
+        "text": "No slower"
+      },
+      {
+        "id": "d",
+        "text": "16 times slower"
+      }
+    ],
+    "answer": "d",
+    "explanation": "4 times the orders, squared, is 16 times the work."
+  }
+]
