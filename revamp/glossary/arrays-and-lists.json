@@ -1,0 +1,55 @@
+[
+  {
+    "term": "array",
+    "aliases": [],
+    "definition": "Items stored in one row of equal-sized slots side by side in memory, so any slot can be read by its index in O(1).",
+    "definedIn": "arrays"
+  },
+  {
+    "term": "reference",
+    "aliases": [
+      "object reference"
+    ],
+    "definition": "The address of an object; a Python list slot holds a reference, not the object itself.",
+    "definedIn": "arrays"
+  },
+  {
+    "term": "slice",
+    "aliases": [],
+    "definition": "A new list copied from part of a list, such as `orders[10:20]`; it costs O(k) for k items.",
+    "definedIn": "arrays"
+  },
+  {
+    "term": "dynamic array",
+    "aliases": [],
+    "definition": "An array that keeps spare capacity and moves to a bigger row of slots when it runs out.",
+    "definedIn": "dynamic-arrays"
+  },
+  {
+    "term": "capacity",
+    "aliases": [],
+    "definition": "How many slots a dynamic array has reserved, as opposed to how many it uses.",
+    "definedIn": "dynamic-arrays"
+  },
+  {
+    "term": "amortized cost",
+    "aliases": [
+      "amortized",
+      "amortized analysis"
+    ],
+    "definition": "The total cost of a sequence of operations divided by the number of operations, with no assumption about the input.",
+    "definedIn": "dynamic-arrays"
+  },
+  {
+    "term": "two pointers",
+    "aliases": [],
+    "definition": "A technique where two indexes walk a list, often from both ends of a sorted list, ruling out one item per step.",
+    "definedIn": "two-pointers-and-sliding-windows"
+  },
+  {
+    "term": "sliding window",
+    "aliases": [],
+    "definition": "A run of neighbouring items whose total is updated as it moves: add the item that enters, subtract the one that leaves.",
+    "definedIn": "two-pointers-and-sliding-windows"
+  }
+]

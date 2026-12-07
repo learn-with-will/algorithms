@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" width="560" height="620" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>Seven sorted prices from 1.80 to 4.80 with left and right pointers. Six steps: 6.60 too big so right moves; 6.00 too small so left moves; 6.40 too small, left moves; 6.70 too big, right moves; 6.00 too small, left moves; 3.00 plus 3.50 is 6.50, found.</title>
+  <rect x="0.5" y="0.5" width="559" height="619" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">A 6.50 gift card: move the pointer that can be ruled out</text>
+  <text x="24" y="92.0" font-size="12" font-weight="700" fill="#78716c">step 1</text>
+  <rect x="80" y="68" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="102.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">1.80</text>
+  <rect x="128" y="68" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="150.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">2.20</text>
+  <rect x="176" y="68" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">2.50</text>
+  <rect x="224" y="68" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="246.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.00</text>
+  <rect x="272" y="68" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="294.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.50</text>
+  <rect x="320" y="68" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="342.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">4.20</text>
+  <rect x="368" y="68" width="44" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="390.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">4.80</text>
+  <text x="102.0" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">left</text>
+  <text x="390.0" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">right</text>
+  <text x="80" y="125" font-size="13" fill="#be123c">6.60 is too big, so right steps left.</text>
+  <text x="24" y="186.0" font-size="12" font-weight="700" fill="#78716c">step 2</text>
+  <rect x="80" y="162" width="44" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="102.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1e40af" font-family="ui-monospace, Consolas, monospace">1.80</text>
+  <rect x="128" y="162" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="150.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">2.20</text>
+  <rect x="176" y="162" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">2.50</text>
+  <rect x="224" y="162" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="246.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.00</text>
+  <rect x="272" y="162" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="294.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.50</text>
+  <rect x="320" y="162" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="342.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">4.20</text>
+  <rect x="368" y="162" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="390.0" y="186.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.80</text>
+  <text x="102.0" y="157" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">left</text>
+  <text x="342.0" y="157" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">right</text>
+  <text x="80" y="219" font-size="13" fill="#1d4ed8">6.00 is too small, so left steps right.</text>
+  <text x="24" y="280.0" font-size="12" font-weight="700" fill="#78716c">step 3</text>
+  <rect x="80" y="256" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="102.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">1.80</text>
+  <rect x="128" y="256" width="44" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="150.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1e40af" font-family="ui-monospace, Consolas, monospace">2.20</text>
+  <rect x="176" y="256" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">2.50</text>
+  <rect x="224" y="256" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="246.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.00</text>
+  <rect x="272" y="256" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="294.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.50</text>
+  <rect x="320" y="256" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="342.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">4.20</text>
+  <rect x="368" y="256" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="390.0" y="280.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.80</text>
+  <text x="150.0" y="251" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">left</text>
+  <text x="342.0" y="251" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">right</text>
+  <text x="80" y="313" font-size="13" fill="#1d4ed8">6.40 is too small, so left steps right.</text>
+  <text x="24" y="374.0" font-size="12" font-weight="700" fill="#78716c">step 4</text>
+  <rect x="80" y="350" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="102.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">1.80</text>
+  <rect x="128" y="350" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="150.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">2.20</text>
+  <rect x="176" y="350" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">2.50</text>
+  <rect x="224" y="350" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="246.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.00</text>
+  <rect x="272" y="350" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="294.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.50</text>
+  <rect x="320" y="350" width="44" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="342.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">4.20</text>
+  <rect x="368" y="350" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="390.0" y="374.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.80</text>
+  <text x="198.0" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">left</text>
+  <text x="342.0" y="345" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">right</text>
+  <text x="80" y="407" font-size="13" fill="#be123c">6.70 is too big, so right steps left.</text>
+  <text x="24" y="468.0" font-size="12" font-weight="700" fill="#78716c">step 5</text>
+  <rect x="80" y="444" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="102.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">1.80</text>
+  <rect x="128" y="444" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="150.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">2.20</text>
+  <rect x="176" y="444" width="44" height="38" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="198.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1e40af" font-family="ui-monospace, Consolas, monospace">2.50</text>
+  <rect x="224" y="444" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="246.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.00</text>
+  <rect x="272" y="444" width="44" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="294.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace">3.50</text>
+  <rect x="320" y="444" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="342.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.20</text>
+  <rect x="368" y="444" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="390.0" y="468.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.80</text>
+  <text x="198.0" y="439" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">left</text>
+  <text x="294.0" y="439" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">right</text>
+  <text x="80" y="501" font-size="13" fill="#1d4ed8">6.00 is too small, so left steps right.</text>
+  <text x="24" y="562.0" font-size="12" font-weight="700" fill="#78716c">step 6</text>
+  <rect x="80" y="538" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="102.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">1.80</text>
+  <rect x="128" y="538" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="150.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">2.20</text>
+  <rect x="176" y="538" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="198.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">2.50</text>
+  <rect x="224" y="538" width="44" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="246.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3.00</text>
+  <rect x="272" y="538" width="44" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="294.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3.50</text>
+  <rect x="320" y="538" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="342.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.20</text>
+  <rect x="368" y="538" width="44" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="390.0" y="562.6666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace">4.80</text>
+  <text x="246.0" y="533" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">left</text>
+  <text x="294.0" y="533" text-anchor="middle" font-size="12" font-weight="700" fill="#e11d48">right</text>
+  <text x="80" y="595" font-size="13" fill="#166534">6.50: exactly the card. Found.</text>
+</svg>

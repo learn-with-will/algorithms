@@ -6,6 +6,21 @@
     "definedIn": "what-is-an-algorithm"
   },
   {
+    "term": "amortized cost",
+    "aliases": [
+      "amortized",
+      "amortized analysis"
+    ],
+    "definition": "The total cost of a sequence of operations divided by the number of operations, with no assumption about the input.",
+    "definedIn": "dynamic-arrays"
+  },
+  {
+    "term": "array",
+    "aliases": [],
+    "definition": "Items stored in one row of equal-sized slots side by side in memory, so any slot can be read by its index in O(1).",
+    "definedIn": "arrays"
+  },
+  {
     "term": "average case",
     "aliases": [],
     "definition": "The expected number of steps over inputs of a given size, under an assumption about how likely each input is.",
@@ -49,6 +64,12 @@
     "definedIn": "big-o-notation"
   },
   {
+    "term": "capacity",
+    "aliases": [],
+    "definition": "How many slots a dynamic array has reserved, as opposed to how many it uses.",
+    "definedIn": "dynamic-arrays"
+  },
+  {
     "term": "constant time",
     "aliases": [
       "O(1)"
@@ -63,6 +84,12 @@
     ],
     "definition": "An algorithm is correct when it gives the right output for every instance it promises to handle.",
     "definedIn": "correctness"
+  },
+  {
+    "term": "dynamic array",
+    "aliases": [],
+    "definition": "An array that keeps spare capacity and moves to a bigger row of slots when it runs out.",
+    "definedIn": "dynamic-arrays"
   },
   {
     "term": "greatest common divisor",
@@ -134,12 +161,38 @@
     "definedIn": "what-is-an-algorithm"
   },
   {
+    "term": "reference",
+    "aliases": [
+      "object reference"
+    ],
+    "definition": "The address of an object; a Python list slot holds a reference, not the object itself.",
+    "definedIn": "arrays"
+  },
+  {
+    "term": "slice",
+    "aliases": [],
+    "definition": "A new list copied from part of a list, such as `orders[10:20]`; it costs O(k) for k items.",
+    "definedIn": "arrays"
+  },
+  {
+    "term": "sliding window",
+    "aliases": [],
+    "definition": "A run of neighbouring items whose total is updated as it moves: add the item that enters, subtract the one that leaves.",
+    "definedIn": "two-pointers-and-sliding-windows"
+  },
+  {
     "term": "space complexity",
     "aliases": [
       "extra space"
     ],
     "definition": "How the extra memory an algorithm needs grows with the input size, written in Big-O.",
     "definedIn": "growth-rates"
+  },
+  {
+    "term": "two pointers",
+    "aliases": [],
+    "definition": "A technique where two indexes walk a list, often from both ends of a sorted list, ruling out one item per step.",
+    "definedIn": "two-pointers-and-sliding-windows"
   },
   {
     "term": "worst case",

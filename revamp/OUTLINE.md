@@ -32,9 +32,9 @@ _Python lists as arrays: what each operation costs, how they grow, and two techn
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 3.1 | **Arrays** | `arrays` | Hands-on | The day's orders in a Python list: one block of memory holding references, so indexing is O(1); inserting or deleting in the middle shifts everything after it; slices copy; a cost table for list operations. | `contiguous-memory-and-indexing`, `array-insertion-and-deletion-costs`, `list-slicing-and-copy-overheads` | L3 | ⬜ |
-| 3.2 | **Dynamic arrays** | `dynamic-arrays` | Hands-on | How a list grows when it is full (watch sys.getsizeof jump); why append is O(1) amortized; building lists with append, comprehensions and [0] * n, and the [[0] * n] * m trap. | `dynamic-array-geometric-growth`, `amortized-analysis-fundamentals`, `preallocating-and-building-arrays` | L2, L3 | ⬜ |
-| 3.3 | **Two pointers and sliding windows** | `two-pointers-and-sliding-windows` | Hands-on | Two drinks that use up a gift card exactly (sorted prices, one pointer at each end: O(n²) becomes O(n)); the busiest hour of sales with a window that slides instead of re-adding; links to the Coding Problems course. | *(new)* |  | ⬜ |
+| 3.1 | **Arrays** | `arrays` | Hands-on | The day's orders in a Python list: one block of memory holding references, so indexing is O(1); inserting or deleting in the middle shifts everything after it; slices copy; a cost table for list operations. | `contiguous-memory-and-indexing`, `array-insertion-and-deletion-costs`, `list-slicing-and-copy-overheads` | L3 | ✅ |
+| 3.2 | **Dynamic arrays** | `dynamic-arrays` | Hands-on | How a list grows when it is full (watch sys.getsizeof jump); why append is O(1) amortized; building lists with append, comprehensions and [0] * n, and the [[0] * n] * m trap. | `dynamic-array-geometric-growth`, `amortized-analysis-fundamentals`, `preallocating-and-building-arrays` | L2, L3 | ✅ |
+| 3.3 | **Two pointers and sliding windows** | `two-pointers-and-sliding-windows` | Hands-on | Two drinks that use up a gift card exactly (sorted prices, one pointer at each end: O(n²) becomes O(n)); the busiest hour of sales with a window that slides instead of re-adding; links to the Coding Problems course. | *(new)* |  | ✅ |
 
 ### 4. Linked lists
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 5 written.
+**24 chapters, 73 lessons**, 8 written.

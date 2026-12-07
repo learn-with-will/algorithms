@@ -582,5 +582,355 @@
       "c"
     ],
     "explanation": "Space complexity counts extra memory. A set of seen items trades O(n) memory for faster lookups."
+  },
+  {
+    "id": "ar-01",
+    "topic": "arrays-and-lists",
+    "lesson": "arrays",
+    "type": "single-choice",
+    "prompt": "Why can a Python list read `orders[500]` in O(1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The slots sit side by side and are all the same size, so the address of slot 500 is one calculation away"
+      },
+      {
+        "id": "b",
+        "text": "Python keeps a separate index of every item"
+      },
+      {
+        "id": "c",
+        "text": "The list is sorted"
+      },
+      {
+        "id": "d",
+        "text": "Python caches recently read items"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Address of slot i = start + i × slot size, whatever i is."
+  },
+  {
+    "id": "ar-02",
+    "topic": "arrays-and-lists",
+    "lesson": "arrays",
+    "type": "single-choice",
+    "prompt": "How many items move when you call `insert(0, x)` on a list of n items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None"
+      },
+      {
+        "id": "b",
+        "text": "All n of them"
+      },
+      {
+        "id": "c",
+        "text": "One"
+      },
+      {
+        "id": "d",
+        "text": "About log₂ n"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Every item shifts one slot right to open a gap at the front, so insert(0, x) is O(n)."
+  },
+  {
+    "id": "ar-03",
+    "topic": "arrays-and-lists",
+    "lesson": "arrays",
+    "type": "multiple-choice",
+    "prompt": "Which list operations are O(1)? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "`orders[i]`"
+      },
+      {
+        "id": "b",
+        "text": "`orders.pop(0)`"
+      },
+      {
+        "id": "c",
+        "text": "`orders.pop()`"
+      },
+      {
+        "id": "d",
+        "text": "`x in orders`"
+      },
+      {
+        "id": "e",
+        "text": "`len(orders)`"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "pop(0) shifts every item left and `in` searches the whole list; the others touch one slot or a stored count."
+  },
+  {
+    "id": "ar-04",
+    "topic": "arrays-and-lists",
+    "lesson": "arrays",
+    "type": "fill-blank",
+    "prompt": "A slice such as `orders[10:20]` builds a new list by ______ the references it covers. (one word)",
+    "answer": [
+      "copying"
+    ],
+    "explanation": "Slices are copies, so a slice of k items costs O(k) time and memory."
+  },
+  {
+    "id": "ar-05",
+    "topic": "arrays-and-lists",
+    "lesson": "arrays",
+    "type": "single-choice",
+    "prompt": "Why can one Python list hold an int and a str side by side?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Python converts everything to strings"
+      },
+      {
+        "id": "b",
+        "text": "Lists store each type in a separate array"
+      },
+      {
+        "id": "c",
+        "text": "Lists are linked lists underneath"
+      },
+      {
+        "id": "d",
+        "text": "Each slot holds a reference to an object, and every reference is the same size"
+      }
+    ],
+    "answer": "d",
+    "explanation": "CPython stores a list as an array of references; the objects themselves live elsewhere."
+  },
+  {
+    "id": "ar-06",
+    "topic": "arrays-and-lists",
+    "lesson": "dynamic-arrays",
+    "type": "single-choice",
+    "prompt": "What does a dynamic array do when an append finds every slot full?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reserves a bigger row, copies every reference across, then adds the item"
+      },
+      {
+        "id": "b",
+        "text": "Refuses the append"
+      },
+      {
+        "id": "c",
+        "text": "Links a second array onto the end"
+      },
+      {
+        "id": "d",
+        "text": "Overwrites the oldest item"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The copy is O(n), but it happens rarely, so append stays O(1) amortized."
+  },
+  {
+    "id": "ar-07",
+    "topic": "arrays-and-lists",
+    "lesson": "dynamic-arrays",
+    "type": "single-choice",
+    "prompt": "With doubling, how many copies do n appends cause in total?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About n²"
+      },
+      {
+        "id": "b",
+        "text": "Fewer than 2n"
+      },
+      {
+        "id": "c",
+        "text": "Exactly n log n"
+      },
+      {
+        "id": "d",
+        "text": "None"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Copies happen at sizes 1, 2, 4, …, n, and that sum is below 2n."
+  },
+  {
+    "id": "ar-08",
+    "topic": "arrays-and-lists",
+    "lesson": "dynamic-arrays",
+    "type": "single-choice",
+    "prompt": "A dynamic array grows by 10 slots each time it is full. What do n appends cost in total?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n²)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A fixed increase means about n / 10 resizes, each copying up to n items. Only proportional growth keeps append O(1) amortized."
+  },
+  {
+    "id": "ar-09",
+    "topic": "arrays-and-lists",
+    "lesson": "dynamic-arrays",
+    "type": "fill-blank",
+    "prompt": "A cost that is O(1) when averaged over a whole sequence of operations, with no assumption about the input, is called ______. (one word)",
+    "answer": [
+      "amortized",
+      "amortised"
+    ],
+    "explanation": "Amortized cost is the total cost divided by the number of operations."
+  },
+  {
+    "id": "ar-10",
+    "topic": "arrays-and-lists",
+    "lesson": "dynamic-arrays",
+    "type": "single-choice",
+    "prompt": "What does `tables = [[0] * 3] * 2` followed by `tables[0][0] = 5` give?",
+    "options": [
+      {
+        "id": "a",
+        "text": "[[5, 0, 0], [0, 0, 0]]"
+      },
+      {
+        "id": "b",
+        "text": "[[5, 5, 5], [0, 0, 0]]"
+      },
+      {
+        "id": "c",
+        "text": "An error"
+      },
+      {
+        "id": "d",
+        "text": "[[5, 0, 0], [5, 0, 0]]"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Multiplying the outer list copies the reference to one row, so both rows are the same list."
+  },
+  {
+    "id": "ar-11",
+    "topic": "arrays-and-lists",
+    "lesson": "two-pointers-and-sliding-windows",
+    "type": "single-choice",
+    "prompt": "Two pointers on sorted prices: the sum of the two ends is too small. What next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Move the left pointer one step right"
+      },
+      {
+        "id": "b",
+        "text": "Move the right pointer one step left"
+      },
+      {
+        "id": "c",
+        "text": "Move both pointers"
+      },
+      {
+        "id": "d",
+        "text": "Start again from the middle"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Even the dearest partner is too cheap for the left price, so that price can be ruled out."
+  },
+  {
+    "id": "ar-12",
+    "topic": "arrays-and-lists",
+    "lesson": "two-pointers-and-sliding-windows",
+    "type": "single-choice",
+    "prompt": "Why does the two-pointer pair search need a sorted list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Python cannot index an unsorted list"
+      },
+      {
+        "id": "b",
+        "text": "Ruling out the left or right item is only safe when every price between them lies between them in value"
+      },
+      {
+        "id": "c",
+        "text": "Sorting makes the list shorter"
+      },
+      {
+        "id": "d",
+        "text": "It needs a sorted list to use binary search inside"
+      }
+    ],
+    "answer": "b",
+    "explanation": "On unsorted data, moving a pointer can skip the answer. Use a set of seen prices instead."
+  },
+  {
+    "id": "ar-13",
+    "topic": "arrays-and-lists",
+    "lesson": "two-pointers-and-sliding-windows",
+    "type": "ordering",
+    "prompt": "Put the steps of sliding a sum window one slot right in order.",
+    "items": [
+      {
+        "id": "s3",
+        "text": "Compare the new sum with the best so far"
+      },
+      {
+        "id": "s2",
+        "text": "Subtract the slot that leaves the window"
+      },
+      {
+        "id": "s1",
+        "text": "Add the slot that enters the window"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "explanation": "Two updates per step, then one comparison: O(1) per slide."
+  },
+  {
+    "id": "ar-14",
+    "topic": "arrays-and-lists",
+    "lesson": "two-pointers-and-sliding-windows",
+    "type": "match-pair",
+    "prompt": "Match each clue to the technique.",
+    "pairs": [
+      {
+        "left": "A pair with a given sum in a sorted list",
+        "right": "Two pointers from both ends"
+      },
+      {
+        "left": "The best run of exactly k neighbouring items",
+        "right": "Fixed-size sliding window"
+      },
+      {
+        "left": "The shortest run of items with some property",
+        "right": "Variable-size sliding window"
+      }
+    ],
+    "explanation": "Order points to two pointers; neighbouring ranges point to windows."
   }
 ]
