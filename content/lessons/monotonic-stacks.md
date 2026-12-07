@@ -163,5 +163,5 @@ Check your work: for the eight days above, `days_until_worse(sales)` returns
 - Each item is pushed once and popped at most once, so the whole pass is O(n).
 - Flip the comparison to find the next smaller item instead.
 
-**You now know the monotonic stack technique, and chapter 5 is done.** Next, lesson 6.1 opens the
-structure behind `dict` and `set`: the hash table.
+**You now know the monotonic stack technique, and chapter 5 is done.** Next, lesson 6.1 opens up the
+structure behind `dict` and `set`.

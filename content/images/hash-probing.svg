@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 162" width="560" height="162" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>Eight slots. latte sits in slot 0. tea also hashes to 0, finds it taken, and moves to slot 1. mocha is in slot 2 and scone in slot 6.</title>
+  <rect x="0.5" y="0.5" width="559" height="161" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">Open addressing: one key per slot</text>
+  <text x="24" y="92.0" font-size="12" font-weight="700" fill="#78716c">probing</text>
+  <rect x="80" y="68" width="50" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="105.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">latte</text>
+  <text x="105.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">0</text>
+  <rect x="134" y="68" width="50" height="38" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="159.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#92400e" font-family="ui-monospace, Consolas, monospace">tea</text>
+  <text x="159.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">1</text>
+  <rect x="188" y="68" width="50" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="213.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">mocha</text>
+  <text x="213.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">2</text>
+  <rect x="242" y="68" width="50" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="267.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="267.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">3</text>
+  <rect x="296" y="68" width="50" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="321.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="321.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">4</text>
+  <rect x="350" y="68" width="50" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="375.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="375.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">5</text>
+  <rect x="404" y="68" width="50" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="429.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">scone</text>
+  <text x="429.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">6</text>
+  <rect x="458" y="68" width="50" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="483.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="483.0" y="119" text-anchor="middle" font-size="10" fill="#a8a29e">7</text>
+  <text x="105.0" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">tea home</text>
+  <text x="159.0" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">tea</text>
+  <text x="80" y="137" font-size="13" fill="#b45309">tea hashes to 0, finds latte there, and steps on to slot 1.</text>
+</svg>

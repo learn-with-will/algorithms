@@ -64,10 +64,28 @@
     "definedIn": "big-o-notation"
   },
   {
+    "term": "bucket",
+    "aliases": [],
+    "definition": "One slot of a hash table, chosen by the key's hash modulo the number of slots.",
+    "definedIn": "hash-tables"
+  },
+  {
     "term": "capacity",
     "aliases": [],
     "definition": "How many slots a dynamic array has reserved, as opposed to how many it uses.",
     "definedIn": "dynamic-arrays"
+  },
+  {
+    "term": "chaining",
+    "aliases": [],
+    "definition": "Handling collisions by keeping a small list of key-value pairs in each bucket.",
+    "definedIn": "hash-collisions"
+  },
+  {
+    "term": "collision",
+    "aliases": [],
+    "definition": "Two different keys landing in the same bucket of a hash table.",
+    "definedIn": "hash-tables"
   },
   {
     "term": "constant time",
@@ -114,6 +132,34 @@
     "definedIn": "what-is-an-algorithm"
   },
   {
+    "term": "hash flooding",
+    "aliases": [],
+    "definition": "An attack that sends many keys with colliding hashes to make a hash table slow.",
+    "definedIn": "slow-dictionary"
+  },
+  {
+    "term": "hash function",
+    "aliases": [
+      "hash"
+    ],
+    "definition": "A function that turns a key into a number; the same key always gives the same number.",
+    "definedIn": "hash-tables"
+  },
+  {
+    "term": "hash table",
+    "aliases": [],
+    "definition": "A structure that stores items in buckets chosen by a hash function, giving O(1) lookups on average; dict and set are hash tables.",
+    "definedIn": "hash-tables"
+  },
+  {
+    "term": "hashable",
+    "aliases": [
+      "unhashable"
+    ],
+    "definition": "An object whose hash never changes while it is stored, so it can be a dict key or set member.",
+    "definedIn": "hash-tables"
+  },
+  {
     "term": "head",
     "aliases": [],
     "definition": "The first node of a linked list; the list keeps a reference to it so walks can start there.",
@@ -148,6 +194,12 @@
     "definedIn": "linked-lists"
   },
   {
+    "term": "load factor",
+    "aliases": [],
+    "definition": "The number of keys divided by the number of buckets in a hash table.",
+    "definedIn": "hash-collisions"
+  },
+  {
     "term": "logarithm",
     "aliases": [
       "log",
@@ -175,6 +227,15 @@
     "aliases": [],
     "definition": "A small object in a linked structure that holds one item and links to other nodes.",
     "definedIn": "linked-lists"
+  },
+  {
+    "term": "open addressing",
+    "aliases": [
+      "linear probing",
+      "probing"
+    ],
+    "definition": "Handling collisions by storing one key per slot and probing for another free slot.",
+    "definedIn": "hash-collisions"
   },
   {
     "term": "pop",

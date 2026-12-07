@@ -158,12 +158,14 @@ def check(path, pythons, mypy, keep):
     def type_check(script):
         if not mypy:
             return
-        key = hashlib.sha1(repr(sorted(files.items())).encode()).hexdigest()
+        # Check the script being run (mypy follows its imports), so a class that a later
+        # "(continued)" block finishes doesn't fail while an unrelated script runs.
+        key = hashlib.sha1(repr((script, sorted(files.items()))).encode()).hexdigest()
         if key in mypy_done:
             return
         mypy_done.add(key)
         p = subprocess.run([mypy, '--strict', '--explicit-package-bases', '--no-error-summary', '--cache-dir', str(folder / '.mypy_cache'),
-                            *sorted(files)], cwd=folder, capture_output=True, text=True)
+                            script], cwd=folder, capture_output=True, text=True)
         if p.returncode:
             problems.append(f'mypy --strict:\n{p.stdout.strip()}')
 

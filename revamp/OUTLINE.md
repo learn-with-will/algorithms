@@ -62,9 +62,9 @@ _Hash tables behind dict and set: buckets, collisions, resizing, and what makes 
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 6.1 | **Hash tables** | `hash-tables` | Hands-on | Price lookup by name in O(1) on average: hash → bucket; dict and set; what can be a key (hashable, __hash__ and __eq__ agree); Counter for best sellers. | `hash-function-principles` | L6 | ⬜ |
-| 6.2 | **Collisions** | `hash-collisions` | Hands-on | Two names, one bucket: chaining vs open addressing (a tiny table of each); load factor and resizing; what CPython's dict does (open addressing, grows at 2/3 full, keeps insertion order). | `collision-resolution-by-chaining`, `open-addressing-and-probing`, `load-factor-and-dynamic-rehashing` | L6 | ⬜ |
-| 6.3 | **A dictionary that got slow** | `slow-dictionary` | Fix it | Loyalty-card lookups crawl: a __hash__ that returns one value (measured); hash flooding and randomized string hashing (SipHash-1-3, PYTHONHASHSEED); a key that changes after it was stored. | `hash-table-worst-case-pitfalls` | L6 | ⬜ |
+| 6.1 | **Hash tables** | `hash-tables` | Hands-on | Price lookup by name in O(1) on average: hash → bucket; dict and set; what can be a key (hashable, __hash__ and __eq__ agree); Counter for best sellers. | `hash-function-principles` | L6 | ✅ |
+| 6.2 | **Collisions** | `hash-collisions` | Hands-on | Two names, one bucket: chaining vs open addressing (a tiny table of each); load factor and resizing; what CPython's dict does (open addressing, grows at 2/3 full, keeps insertion order). | `collision-resolution-by-chaining`, `open-addressing-and-probing`, `load-factor-and-dynamic-rehashing` | L6 | ✅ |
+| 6.3 | **A dictionary that got slow** | `slow-dictionary` | Fix it | Loyalty-card lookups crawl: a __hash__ that returns one value (measured); hash flooding and randomized string hashing (SipHash-1-3, PYTHONHASHSEED); a key that changes after it was stored. | `hash-table-worst-case-pitfalls` | L6 | ✅ |
 
 ### 7. Recursion
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 14 written.
+**24 chapters, 73 lessons**, 17 written.

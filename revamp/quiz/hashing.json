@@ -1,0 +1,441 @@
+[
+  {
+    "id": "hs-01",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "single-choice",
+    "prompt": "What does a hash table do with a key to find its bucket?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hashes the key to a number and takes the remainder by the number of buckets"
+      },
+      {
+        "id": "b",
+        "text": "Compares it with every stored key"
+      },
+      {
+        "id": "c",
+        "text": "Sorts the keys and uses binary search"
+      },
+      {
+        "id": "d",
+        "text": "Uses the key's length as the index"
+      }
+    ],
+    "answer": "a",
+    "explanation": "hash(key) % size gives a valid bucket number in O(1)."
+  },
+  {
+    "id": "hs-02",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "multiple-choice",
+    "prompt": "Which properties should a hash function have? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Different keys never give the same number"
+      },
+      {
+        "id": "b",
+        "text": "The same key always gives the same number"
+      },
+      {
+        "id": "c",
+        "text": "The numbers come out sorted"
+      },
+      {
+        "id": "d",
+        "text": "Keys are spread evenly across buckets"
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "explanation": "Collisions cannot be avoided, but a good hash keeps them rare."
+  },
+  {
+    "id": "hs-03",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "single-choice",
+    "prompt": "Why does a hash table store the key next to the value?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To keep the keys sorted"
+      },
+      {
+        "id": "b",
+        "text": "Because Python requires it for printing"
+      },
+      {
+        "id": "c",
+        "text": "So a lookup can check that the entry in the bucket is really for that key"
+      },
+      {
+        "id": "d",
+        "text": "To make the table smaller"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Another key may live in the same bucket, so the lookup must compare keys."
+  },
+  {
+    "id": "hs-04",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "single-choice",
+    "prompt": "What does `{[\"latte\", \"large\"]: 3.80}` do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Creates a dict with one key"
+      },
+      {
+        "id": "b",
+        "text": "Converts the list to a tuple automatically"
+      },
+      {
+        "id": "c",
+        "text": "Creates an empty dict"
+      },
+      {
+        "id": "d",
+        "text": "Raises TypeError, because a list is unhashable"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Use a tuple, (\"latte\", \"large\"), which is hashable."
+  },
+  {
+    "id": "hs-05",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "single-choice",
+    "prompt": "What is the rule linking `__eq__` and `__hash__`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Objects that are equal must have equal hashes"
+      },
+      {
+        "id": "b",
+        "text": "Objects with equal hashes must be equal"
+      },
+      {
+        "id": "c",
+        "text": "The hash must be the object's id"
+      },
+      {
+        "id": "d",
+        "text": "Only one of them may be defined"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Different objects may share a hash (a collision), but equal ones never differ."
+  },
+  {
+    "id": "hs-06",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "single-choice",
+    "prompt": "You check `name in menu` thousands of times. What should `menu` be?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A list"
+      },
+      {
+        "id": "b",
+        "text": "A set"
+      },
+      {
+        "id": "c",
+        "text": "A string"
+      },
+      {
+        "id": "d",
+        "text": "A tuple"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Membership in a set is O(1) on average; in a list it is O(n)."
+  },
+  {
+    "id": "hs-07",
+    "topic": "hashing",
+    "lesson": "hash-tables",
+    "type": "fill-blank",
+    "prompt": "`Counter(orders).most_common(1)` returns the single most ______ item. (one word, as in \"most often seen\")",
+    "answer": [
+      "common",
+      "frequent"
+    ],
+    "explanation": "Counter is a dict that counts; most_common sorts by count."
+  },
+  {
+    "id": "hs-08",
+    "topic": "hashing",
+    "lesson": "hash-collisions",
+    "type": "single-choice",
+    "prompt": "In chaining, what does each bucket hold?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At most one key"
+      },
+      {
+        "id": "b",
+        "text": "A pointer to the next bucket"
+      },
+      {
+        "id": "c",
+        "text": "A small list of every key-value pair that hashed there"
+      },
+      {
+        "id": "d",
+        "text": "A sorted copy of the whole table"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A lookup only scans the short list in one bucket."
+  },
+  {
+    "id": "hs-09",
+    "topic": "hashing",
+    "lesson": "hash-collisions",
+    "type": "single-choice",
+    "prompt": "With linear probing, `tea` hashes to slot 0, which holds `latte`. Where does `tea` go?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces latte"
+      },
+      {
+        "id": "b",
+        "text": "A list inside slot 0"
+      },
+      {
+        "id": "c",
+        "text": "The table raises an error"
+      },
+      {
+        "id": "d",
+        "text": "The next free slot after 0"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Open addressing keeps one key per slot and probes onwards, wrapping round at the end."
+  },
+  {
+    "id": "hs-10",
+    "topic": "hashing",
+    "lesson": "hash-collisions",
+    "type": "single-choice",
+    "prompt": "Why does deleting from an open-addressing table leave a tombstone instead of an empty slot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An empty slot would end probe paths early and hide keys stored further along"
+      },
+      {
+        "id": "b",
+        "text": "To save memory"
+      },
+      {
+        "id": "c",
+        "text": "To keep the keys sorted"
+      },
+      {
+        "id": "d",
+        "text": "Python forbids empty slots"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Lookups stop at an empty slot, so a deleted slot must say \"keep going\"."
+  },
+  {
+    "id": "hs-11",
+    "topic": "hashing",
+    "lesson": "hash-collisions",
+    "type": "fill-blank",
+    "prompt": "Keys divided by buckets is the table's load ______. (one word)",
+    "answer": [
+      "factor"
+    ],
+    "explanation": "When the load factor gets too high, the table grows and rehashes every key."
+  },
+  {
+    "id": "hs-12",
+    "topic": "hashing",
+    "lesson": "hash-collisions",
+    "type": "single-choice",
+    "prompt": "Why must every key be hashed again when a table grows?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hashes expire after a while"
+      },
+      {
+        "id": "b",
+        "text": "The bucket is the hash modulo the size, and the size changed"
+      },
+      {
+        "id": "c",
+        "text": "To sort the keys"
+      },
+      {
+        "id": "d",
+        "text": "They do not need to be"
+      }
+    ],
+    "answer": "b",
+    "explanation": "hash % 8 and hash % 16 are usually different buckets."
+  },
+  {
+    "id": "hs-13",
+    "topic": "hashing",
+    "lesson": "hash-collisions",
+    "type": "multiple-choice",
+    "prompt": "Which statements about CPython's dict are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It uses open addressing"
+      },
+      {
+        "id": "b",
+        "text": "It uses chaining with linked lists"
+      },
+      {
+        "id": "c",
+        "text": "It grows when about two-thirds full"
+      },
+      {
+        "id": "d",
+        "text": "It keeps keys sorted"
+      },
+      {
+        "id": "e",
+        "text": "It remembers insertion order"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "The hash table stores positions into an entries array kept in insertion order."
+  },
+  {
+    "id": "hs-14",
+    "topic": "hashing",
+    "lesson": "slow-dictionary",
+    "type": "single-choice",
+    "prompt": "A class hashes by `tier`, which has three possible values. What happens to a dict of 4,000 such keys?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It raises TypeError"
+      },
+      {
+        "id": "b",
+        "text": "It works at full speed"
+      },
+      {
+        "id": "c",
+        "text": "Keys with the same tier overwrite each other"
+      },
+      {
+        "id": "d",
+        "text": "Almost every key collides, so loading them is O(n²)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Lookups stay correct, because __eq__ still compares numbers, but they crawl."
+  },
+  {
+    "id": "hs-15",
+    "topic": "hashing",
+    "lesson": "slow-dictionary",
+    "type": "single-choice",
+    "prompt": "Doubling the input makes a job take four times as long. Which growth rate does that suggest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n²)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(1)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "(2n)² = 4n²: the signature of quadratic work."
+  },
+  {
+    "id": "hs-16",
+    "topic": "hashing",
+    "lesson": "slow-dictionary",
+    "type": "single-choice",
+    "prompt": "Why does Python randomize string hashes in every process?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make dicts faster"
+      },
+      {
+        "id": "b",
+        "text": "To stop attackers from sending many keys that all collide (hash flooding)"
+      },
+      {
+        "id": "c",
+        "text": "To keep sets sorted"
+      },
+      {
+        "id": "d",
+        "text": "To save memory"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The secret key changes per run, so set order of strings can change too. Never rely on it."
+  },
+  {
+    "id": "hs-17",
+    "topic": "hashing",
+    "lesson": "slow-dictionary",
+    "type": "single-choice",
+    "prompt": "A key's hash uses `number`, and you change `number` after storing the key. What does `key in d` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "True"
+      },
+      {
+        "id": "b",
+        "text": "It raises KeyError"
+      },
+      {
+        "id": "c",
+        "text": "False, because the dict looks in the bucket for the new hash"
+      },
+      {
+        "id": "d",
+        "text": "It moves the key automatically"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Keep keys immutable, for example with @dataclass(frozen=True)."
+  }
+]
