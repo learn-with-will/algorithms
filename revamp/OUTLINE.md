@@ -252,9 +252,9 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 24.1 | **Hard problems** | `hard-problems` | Concept | The shortest round through every delivery (travelling salesperson): n! routes outgrow any computer; P, NP and NP-complete in plain words; what people do instead (heuristics such as nearest neighbour, approximation, exact search on small inputs). | *(new)* |  | ⬜ |
-| 24.2 | **Solving a new problem** | `solving-new-problems` | Concept | A method: restate, small examples, brute force first, find the slow part, pick a structure or technique; a "clue → technique" table across the course; practice with the Coding Problems course. | *(new)* |  | ⬜ |
-| 24.3 | **Project: the delivery planner** | `project-delivery-planner` | Project | Bike times between customers (Dijkstra), the catering prep order (topological sort), which orders fit the delivery bag (knapsack), a delivery round (brute force for 7 stops vs nearest neighbour); tests for each part. | *(new)* |  | ⬜ |
+| 24.1 | **Hard problems** | `hard-problems` | Concept | The shortest round through every delivery (travelling salesperson): n! routes outgrow any computer; P, NP and NP-complete in plain words; what people do instead (heuristics such as nearest neighbour, approximation, exact search on small inputs). | *(new)* |  | ✅ |
+| 24.2 | **Solving a new problem** | `solving-new-problems` | Concept | A method: restate, small examples, brute force first, find the slow part, pick a structure or technique; a "clue → technique" table across the course; practice with the Coding Problems course. | *(new)* |  | ✅ |
+| 24.3 | **Project: the delivery planner** | `project-delivery-planner` | Project | Bike times between customers (Dijkstra), the catering prep order (topological sort), which orders fit the delivery bag (knapsack), a delivery round (brute force for 7 stops vs nearest neighbour); tests for each part. | *(new)* |  | ✅ |
 
 ## Old React lessons
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 70 written.
+**24 chapters, 73 lessons**, 73 written.

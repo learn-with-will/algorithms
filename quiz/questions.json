@@ -8106,5 +8106,424 @@
     ],
     "answer": "d",
     "explanation": "One dict lookup per letter."
+  },
+  {
+    "id": "pr-01",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "How many possible rounds are there for n delivery stops, starting and ending at the café?",
+    "options": [
+      {
+        "id": "a",
+        "text": "n!"
+      },
+      {
+        "id": "b",
+        "text": "n²"
+      },
+      {
+        "id": "c",
+        "text": "2^n"
+      },
+      {
+        "id": "d",
+        "text": "n log n"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Every order of the stops is a different round."
+  },
+  {
+    "id": "pr-02",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "Brute force takes about 5 seconds for 10 stops. Roughly how long for 11?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 5.5 seconds"
+      },
+      {
+        "id": "b",
+        "text": "About 55 seconds"
+      },
+      {
+        "id": "c",
+        "text": "About 10 seconds"
+      },
+      {
+        "id": "d",
+        "text": "About 25 seconds"
+      }
+    ],
+    "answer": "b",
+    "explanation": "One more stop multiplies the number of rounds by 11."
+  },
+  {
+    "id": "pr-03",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "What is a heuristic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An algorithm that is always optimal"
+      },
+      {
+        "id": "b",
+        "text": "A proof that a problem is hard"
+      },
+      {
+        "id": "c",
+        "text": "A method that finds a good answer quickly, with no promise it is the best"
+      },
+      {
+        "id": "d",
+        "text": "A lower bound"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Nearest neighbour is a heuristic: 48 blocks against the best 32."
+  },
+  {
+    "id": "pr-04",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "How was the 32-block round shown to be the best without trying every order?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nearest neighbour also found 32"
+      },
+      {
+        "id": "b",
+        "text": "All rounds have the same length"
+      },
+      {
+        "id": "c",
+        "text": "Dijkstra proved it"
+      },
+      {
+        "id": "d",
+        "text": "Any round must reach 7 blocks east and 9 north and come back, so it is at least 32 blocks"
+      }
+    ],
+    "answer": "d",
+    "explanation": "A round that matches a lower bound is optimal."
+  },
+  {
+    "id": "pr-05",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "Which statement describes NP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes/no problems where a proposed answer can be checked in polynomial time"
+      },
+      {
+        "id": "b",
+        "text": "Problems that can't be solved in polynomial time"
+      },
+      {
+        "id": "c",
+        "text": "Problems that need negative weights"
+      },
+      {
+        "id": "d",
+        "text": "Problems with no answer"
+      }
+    ],
+    "answer": "a",
+    "explanation": "NP does not mean \"not polynomial\"."
+  },
+  {
+    "id": "pr-06",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "What would a polynomial-time algorithm for one NP-complete problem imply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only that problem becomes easy"
+      },
+      {
+        "id": "b",
+        "text": "Every problem in NP could be solved in polynomial time"
+      },
+      {
+        "id": "c",
+        "text": "P would be smaller than NP"
+      },
+      {
+        "id": "d",
+        "text": "Nothing; they are unrelated"
+      }
+    ],
+    "answer": "b",
+    "explanation": "That is what makes NP-complete problems the hardest in NP."
+  },
+  {
+    "id": "pr-07",
+    "topic": "hard-problems-and-practice",
+    "lesson": "hard-problems",
+    "type": "single-choice",
+    "prompt": "Is it known whether P equals NP?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, P equals NP"
+      },
+      {
+        "id": "b",
+        "text": "Yes, P does not equal NP"
+      },
+      {
+        "id": "c",
+        "text": "No, it is an open problem"
+      },
+      {
+        "id": "d",
+        "text": "Yes, but only for small inputs"
+      }
+    ],
+    "answer": "c",
+    "explanation": "It is one of the Millennium Prize Problems."
+  },
+  {
+    "id": "pr-08",
+    "topic": "hard-problems-and-practice",
+    "lesson": "solving-new-problems",
+    "type": "ordering",
+    "prompt": "Put the steps of the problem-solving method in order.",
+    "items": [
+      {
+        "id": "s6",
+        "text": "Test it against the brute force"
+      },
+      {
+        "id": "s5",
+        "text": "Pick a faster tool"
+      },
+      {
+        "id": "s4",
+        "text": "Find the slow part"
+      },
+      {
+        "id": "s3",
+        "text": "Write the brute force"
+      },
+      {
+        "id": "s2",
+        "text": "Try small examples by hand"
+      },
+      {
+        "id": "s1",
+        "text": "Restate the problem"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "explanation": "Brute force first; then speed up only the slow part."
+  },
+  {
+    "id": "pr-09",
+    "topic": "hard-problems-and-practice",
+    "lesson": "solving-new-problems",
+    "type": "single-choice",
+    "prompt": "In the voucher problem, why does a dict make the search O(n)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dict sorts the totals"
+      },
+      {
+        "id": "b",
+        "text": "A dict removes duplicates"
+      },
+      {
+        "id": "c",
+        "text": "A dict uses less memory"
+      },
+      {
+        "id": "d",
+        "text": "Finding the partner total is a lookup, which a dict answers in O(1)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "One pass, asking \"have I seen my partner?\""
+  },
+  {
+    "id": "pr-10",
+    "topic": "hard-problems-and-practice",
+    "lesson": "solving-new-problems",
+    "type": "match-pair",
+    "prompt": "Match each clue to the technique it suggests.",
+    "pairs": [
+      {
+        "left": "\"Must happen before\"",
+        "right": "Topological sort"
+      },
+      {
+        "left": "\"The k largest\"",
+        "right": "A heap"
+      },
+      {
+        "left": "\"List every arrangement\"",
+        "right": "Backtracking"
+      },
+      {
+        "left": "\"Groups that merge\"",
+        "right": "Union-find"
+      }
+    ],
+    "explanation": "Clues are hints, not rules."
+  },
+  {
+    "id": "pr-11",
+    "topic": "hard-problems-and-practice",
+    "lesson": "solving-new-problems",
+    "type": "single-choice",
+    "prompt": "Why write the brute force first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is short, usually right, and lets you test faster versions against it"
+      },
+      {
+        "id": "b",
+        "text": "It is always fast enough"
+      },
+      {
+        "id": "c",
+        "text": "Interviewers require it"
+      },
+      {
+        "id": "d",
+        "text": "It uses the least memory"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It is the test oracle."
+  },
+  {
+    "id": "pr-12",
+    "topic": "hard-problems-and-practice",
+    "lesson": "project-delivery-planner",
+    "type": "single-choice",
+    "prompt": "Which technique does the planner use to choose the parcels for the bag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Topological sort"
+      },
+      {
+        "id": "b",
+        "text": "A 0/1 knapsack"
+      },
+      {
+        "id": "c",
+        "text": "Dijkstra's algorithm"
+      },
+      {
+        "id": "d",
+        "text": "Nearest neighbour"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Grams are the cost, euros the value, 4 kg the capacity."
+  },
+  {
+    "id": "pr-13",
+    "topic": "hard-problems-and-practice",
+    "lesson": "project-delivery-planner",
+    "type": "single-choice",
+    "prompt": "Why does time_table run Dijkstra once from each place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dijkstra only works for one target"
+      },
+      {
+        "id": "b",
+        "text": "To detect negative edges"
+      },
+      {
+        "id": "c",
+        "text": "It needs the fastest minutes between every pair of stops"
+      },
+      {
+        "id": "d",
+        "text": "To sort the stops"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The round then only looks up stop-to-stop minutes."
+  },
+  {
+    "id": "pr-14",
+    "topic": "hard-problems-and-practice",
+    "lesson": "project-delivery-planner",
+    "type": "single-choice",
+    "prompt": "What did the failing random test reveal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dijkstra was wrong"
+      },
+      {
+        "id": "b",
+        "text": "Bellman-Ford was wrong"
+      },
+      {
+        "id": "c",
+        "text": "The random seed was bad"
+      },
+      {
+        "id": "d",
+        "text": "build() keeps only one street per pair of places, while Bellman-Ford used every edge"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The fix was to generate at most one street per pair."
+  },
+  {
+    "id": "pr-15",
+    "topic": "hard-problems-and-practice",
+    "lesson": "project-delivery-planner",
+    "type": "single-choice",
+    "prompt": "How is best_round tested, since trying every order is already the slow method?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By checking properties: each stop once, minutes match the order, never longer than nearest first"
+      },
+      {
+        "id": "b",
+        "text": "Against Dijkstra"
+      },
+      {
+        "id": "c",
+        "text": "It isn't tested"
+      },
+      {
+        "id": "d",
+        "text": "Against a sorted list of stops"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Property checks work when there is no slower method."
   }
 ]

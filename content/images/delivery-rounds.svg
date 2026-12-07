@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 650" width="560" height="650" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>Two delivery rounds on a street grid, starting and ending at the café in the bottom left corner. Top: the best round, ben, gil, ana, cai, dee, eli, fay, 32 blocks, which goes up the left side and down the right. Bottom: always riding to the nearest stop gives ben, fay, eli, cai, ana, gil, dee, 48 blocks, which zig-zags across the map and ends far from the café.</title>
+  <rect x="0.5" y="0.5" width="559" height="649" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">One round, two plans: exact search vs nearest first</text>
+  <defs><marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a8a29e"/></marker><marker id="arrow-faded" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e7e5e4"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e11d48"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker></defs>
+  <line x1="77.6" y1="277.7" x2="70.9" y2="281.6" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="105.1" y1="248.4" x2="126.9" y2="209.6" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="138.0" y1="170.0" x2="138.0" y2="106.0" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="161.5" y1="86.0" x2="246.5" y2="86.0" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="293.4" y1="79.1" x2="334.6" y2="66.9" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="341.7" y1="79.3" x2="286.3" y2="144.7" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="263.3" y1="183.8" x2="232.7" y2="274.2" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="202.5" y1="294.0" x2="78.0" y2="294.0" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/>
+  <line x1="77.6" y1="557.7" x2="70.9" y2="561.6" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="117.4" y1="552.6" x2="202.6" y2="569.4" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="232.7" y1="554.2" x2="263.3" y2="463.8" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="270.0" y1="424.0" x2="270.0" y2="386.0" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="246.5" y1="366.0" x2="161.5" y2="366.0" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="138.0" y1="386.0" x2="138.0" y2="450.0" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="161.1" y1="456.4" x2="334.9" y2="353.6" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="335.1" y1="357.4" x2="74.8" y2="555.2" stroke="#e11d48" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <rect x="25.0" y="277.0" width="50" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="50.0" y="299.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">cafe</text>
+  <rect x="117.5" y="69.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="138.0" y="91.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">ana</text>
+  <rect x="73.5" y="251.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="94.0" y="273.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">ben</text>
+  <rect x="249.5" y="69.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="270.0" y="91.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">cai</text>
+  <rect x="337.5" y="43.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="358.0" y="65.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">dee</text>
+  <rect x="249.5" y="147.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="270.0" y="169.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">eli</text>
+  <rect x="205.5" y="277.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="226.0" y="299.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">fay</text>
+  <rect x="117.5" y="173.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="138.0" y="195.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">gil</text>
+  <rect x="395.5" y="153.0" width="149" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="470.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">best: 32 blocks</text>
+  <rect x="25.0" y="557.0" width="50" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="50.0" y="579.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">cafe</text>
+  <rect x="117.5" y="349.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="138.0" y="371.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">ana</text>
+  <rect x="73.5" y="531.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="94.0" y="553.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">ben</text>
+  <rect x="249.5" y="349.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="270.0" y="371.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">cai</text>
+  <rect x="337.5" y="323.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="358.0" y="345.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">dee</text>
+  <rect x="249.5" y="427.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="270.0" y="449.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">eli</text>
+  <rect x="205.5" y="557.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="226.0" y="579.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">fay</text>
+  <rect x="117.5" y="453.0" width="41" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="138.0" y="475.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">gil</text>
+  <rect x="386.5" y="433.0" width="167" height="34" rx="17" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="470.0" y="455.0" text-anchor="middle" font-size="14" font-weight="700" fill="#9f1239">nearest first: 48</text>
+  <text x="24" y="628" font-size="13" fill="#78716c">Lines show the order of stops; the bike rides along the streets, east-west then north-south.</text>
+</svg>

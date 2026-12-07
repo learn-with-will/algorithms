@@ -1,0 +1,57 @@
+[
+  {
+    "term": "travelling salesperson problem",
+    "aliases": [
+      "TSP",
+      "travelling salesman problem"
+    ],
+    "definition": "Finding the shortest round that visits every stop once and returns to the start; NP-hard.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "heuristic",
+    "aliases": [
+      "heuristics"
+    ],
+    "definition": "A method that finds a good answer quickly without a guarantee that it is the best.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "P",
+    "aliases": [],
+    "definition": "The class of problems that can be solved in polynomial time.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "NP",
+    "aliases": [],
+    "definition": "The class of yes/no problems whose proposed answers can be checked in polynomial time.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "NP-complete",
+    "aliases": [],
+    "definition": "The hardest problems in NP: a polynomial-time algorithm for one would solve every problem in NP in polynomial time.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "NP-hard",
+    "aliases": [],
+    "definition": "At least as hard as every problem in NP, but not necessarily a yes/no problem in NP itself.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "lower bound",
+    "aliases": [
+      "lower bounds"
+    ],
+    "definition": "A value no answer can beat, used to show that an answer is optimal or close to it.",
+    "definedIn": "hard-problems"
+  },
+  {
+    "term": "brute force",
+    "aliases": [],
+    "definition": "Solving a problem by trying every possibility; slow but usually simple and correct.",
+    "definedIn": "solving-new-problems"
+  }
+]
