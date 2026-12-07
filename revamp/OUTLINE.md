@@ -42,9 +42,9 @@ _Chains of nodes: singly and doubly linked lists, sentinels, and reversing a lis
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 4.1 | **Linked lists** | `linked-lists` | Hands-on | The kitchen's ticket rail as a chain of nodes (value + next); walking the chain; insert and delete at the front in O(1); why reaching item i is O(n); Python list vs linked list. | `singly-linked-list-nodes`, `linked-list-insert-and-delete` | L4 | ⬜ |
-| 4.2 | **Doubly linked lists** | `doubly-linked-lists` | Hands-on | Links both ways so a ticket can leave from the middle in O(1); a sentinel node removes the empty-list special cases; collections.deque is built from linked blocks. | `doubly-linked-lists`, `sentinel-nodes-for-edge-cases` | L4 | ⬜ |
-| 4.3 | **A list that loses its tail** | `lost-list-tail` | Fix it | Reversing the ticket rail leaves one ticket: next was overwritten before it was saved; the fix with three pointers (stepped diagram); the recursive version and its depth limit. | `reversing-a-linked-list` | L4 | ⬜ |
+| 4.1 | **Linked lists** | `linked-lists` | Hands-on | The kitchen's ticket rail as a chain of nodes (value + next); walking the chain; insert and delete at the front in O(1); why reaching item i is O(n); Python list vs linked list. | `singly-linked-list-nodes`, `linked-list-insert-and-delete` | L4 | ✅ |
+| 4.2 | **Doubly linked lists** | `doubly-linked-lists` | Hands-on | Links both ways so a ticket can leave from the middle in O(1); a sentinel node removes the empty-list special cases; collections.deque is built from linked blocks. | `doubly-linked-lists`, `sentinel-nodes-for-edge-cases` | L4 | ✅ |
+| 4.3 | **A list that loses its tail** | `lost-list-tail` | Fix it | Reversing the ticket rail leaves one ticket: next was overwritten before it was saved; the fix with three pointers (stepped diagram); the recursive version and its depth limit. | `reversing-a-linked-list` | L4 | ✅ |
 
 ### 5. Stacks and queues
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 8 written.
+**24 chapters, 73 lessons**, 11 written.

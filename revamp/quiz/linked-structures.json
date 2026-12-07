@@ -1,0 +1,384 @@
+[
+  {
+    "id": "ll-01",
+    "topic": "linked-structures",
+    "lesson": "linked-lists",
+    "type": "single-choice",
+    "prompt": "What does each node of a singly linked list store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One item and a link to the next node"
+      },
+      {
+        "id": "b",
+        "text": "One item and its index"
+      },
+      {
+        "id": "c",
+        "text": "A whole array of items"
+      },
+      {
+        "id": "d",
+        "text": "A link to the head and a link to the tail"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The links tie the nodes together; nothing sits side by side in memory."
+  },
+  {
+    "id": "ll-02",
+    "topic": "linked-structures",
+    "lesson": "linked-lists",
+    "type": "single-choice",
+    "prompt": "Why is `push_front()` on a linked list O(1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It shifts every node one place"
+      },
+      {
+        "id": "b",
+        "text": "It changes two links, however long the list is"
+      },
+      {
+        "id": "c",
+        "text": "It walks to the end first"
+      },
+      {
+        "id": "d",
+        "text": "Python caches the head"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The new node points at the old head and becomes the head. No other node is touched."
+  },
+  {
+    "id": "ll-03",
+    "topic": "linked-structures",
+    "lesson": "linked-lists",
+    "type": "single-choice",
+    "prompt": "How long does it take to read the item at position i of a linked list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1), like a Python list"
+      },
+      {
+        "id": "b",
+        "text": "O(log i)"
+      },
+      {
+        "id": "c",
+        "text": "O(i): you follow i links from the head"
+      },
+      {
+        "id": "d",
+        "text": "O(n²)"
+      }
+    ],
+    "answer": "c",
+    "explanation": "There are no slot numbers, so reaching position i means walking i links."
+  },
+  {
+    "id": "ll-04",
+    "topic": "linked-structures",
+    "lesson": "linked-lists",
+    "type": "multiple-choice",
+    "prompt": "Which operations are O(1) on a singly linked list that keeps only a head? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Read the item at position i"
+      },
+      {
+        "id": "b",
+        "text": "Add at the front"
+      },
+      {
+        "id": "c",
+        "text": "Add at the end"
+      },
+      {
+        "id": "d",
+        "text": "Remove from the front"
+      },
+      {
+        "id": "e",
+        "text": "Find a value"
+      },
+      {
+        "id": "f",
+        "text": "Insert after a node you already hold"
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "f"
+    ],
+    "explanation": "Adding at the end needs a walk unless you also keep a tail reference."
+  },
+  {
+    "id": "ll-05",
+    "topic": "linked-structures",
+    "lesson": "linked-lists",
+    "type": "fill-blank",
+    "prompt": "The link of the last node in a singly linked list is ______. (one word)",
+    "answer": [
+      "None"
+    ],
+    "explanation": "None marks the end, so a walk stops when it reaches it."
+  },
+  {
+    "id": "ll-06",
+    "topic": "linked-structures",
+    "lesson": "linked-lists",
+    "type": "single-choice",
+    "prompt": "In everyday Python, what usually replaces a hand-written linked list for O(1) work at both ends?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`collections.deque`"
+      },
+      {
+        "id": "b",
+        "text": "`list`"
+      },
+      {
+        "id": "c",
+        "text": "`dict`"
+      },
+      {
+        "id": "d",
+        "text": "`tuple`"
+      }
+    ],
+    "answer": "a",
+    "explanation": "deque gives O(1) appends and pops at both ends; a list is faster for most other jobs."
+  },
+  {
+    "id": "ll-07",
+    "topic": "linked-structures",
+    "lesson": "doubly-linked-lists",
+    "type": "single-choice",
+    "prompt": "What does the extra `prev` link in a doubly linked list make O(1)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finding a value"
+      },
+      {
+        "id": "b",
+        "text": "Removing a node you already hold"
+      },
+      {
+        "id": "c",
+        "text": "Reading item i"
+      },
+      {
+        "id": "d",
+        "text": "Sorting the list"
+      }
+    ],
+    "answer": "b",
+    "explanation": "With prev you reach the node before in one step, so unlinking takes two link changes."
+  },
+  {
+    "id": "ll-08",
+    "topic": "linked-structures",
+    "lesson": "doubly-linked-lists",
+    "type": "single-choice",
+    "prompt": "What does an empty doubly linked ring with a sentinel look like?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A head of None"
+      },
+      {
+        "id": "b",
+        "text": "A sentinel whose links are None"
+      },
+      {
+        "id": "c",
+        "text": "The sentinel with prev and next both pointing at itself"
+      },
+      {
+        "id": "d",
+        "text": "Two sentinels pointing at each other"
+      }
+    ],
+    "answer": "c",
+    "explanation": "That is why insert and remove need no special case for an empty list."
+  },
+  {
+    "id": "ll-09",
+    "topic": "linked-structures",
+    "lesson": "doubly-linked-lists",
+    "type": "multiple-choice",
+    "prompt": "Which special cases does a sentinel node remove? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Finding a value in O(n)"
+      },
+      {
+        "id": "b",
+        "text": "Removing the first node"
+      },
+      {
+        "id": "c",
+        "text": "Running out of memory"
+      },
+      {
+        "id": "d",
+        "text": "Removing the last node"
+      },
+      {
+        "id": "e",
+        "text": "Adding to an empty list"
+      }
+    ],
+    "answer": [
+      "b",
+      "d",
+      "e"
+    ],
+    "explanation": "Every real node always has a real node on both sides, so no link is ever None."
+  },
+  {
+    "id": "ll-10",
+    "topic": "linked-structures",
+    "lesson": "doubly-linked-lists",
+    "type": "single-choice",
+    "prompt": "The kitchen wants to cancel any order in O(1). What should it keep besides the doubly linked rail?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dict from order number to node"
+      },
+      {
+        "id": "b",
+        "text": "A second rail in reverse"
+      },
+      {
+        "id": "c",
+        "text": "A sorted list of orders"
+      },
+      {
+        "id": "d",
+        "text": "Nothing: the rail finds orders in O(1)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The dict finds the node in O(1) and the ring unlinks it in O(1). Searching the rail would be O(n)."
+  },
+  {
+    "id": "ll-11",
+    "topic": "linked-structures",
+    "lesson": "doubly-linked-lists",
+    "type": "match-pair",
+    "prompt": "Match each standard-library tool to what it uses inside.",
+    "pairs": [
+      {
+        "left": "`collections.deque`",
+        "right": "A doubly linked list of 64-item blocks"
+      },
+      {
+        "left": "Pure-Python `OrderedDict`",
+        "right": "A circular doubly linked list with a sentinel"
+      },
+      {
+        "left": "`list`",
+        "right": "One row of references side by side"
+      }
+    ],
+    "explanation": "deque links blocks; the pure-Python OrderedDict and lru_cache use a sentinel ring."
+  },
+  {
+    "id": "ll-12",
+    "topic": "linked-structures",
+    "lesson": "lost-list-tail",
+    "type": "single-choice",
+    "prompt": "A `reverse()` loop runs `current.next = prev` before saving `current.next`. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It works but is slower"
+      },
+      {
+        "id": "b",
+        "text": "Only the first node is left; every later node is lost"
+      },
+      {
+        "id": "c",
+        "text": "It raises IndexError"
+      },
+      {
+        "id": "d",
+        "text": "It reverses only the second half"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Overwriting the link destroys the only path to the rest of the list."
+  },
+  {
+    "id": "ll-13",
+    "topic": "linked-structures",
+    "lesson": "lost-list-tail",
+    "type": "ordering",
+    "prompt": "Put the steps of one turn of the in-place reversal loop in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Move current to `after`"
+      },
+      {
+        "id": "s3",
+        "text": "Move `prev` to current"
+      },
+      {
+        "id": "s2",
+        "text": "Set `current.next = prev`"
+      },
+      {
+        "id": "s1",
+        "text": "Save `after = current.next`"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Save first, then turn the link, then step both names forward."
+  },
+  {
+    "id": "ll-14",
+    "topic": "linked-structures",
+    "lesson": "lost-list-tail",
+    "type": "single-choice",
+    "prompt": "Why use a loop rather than recursion to reverse a linked list of 5,000 tickets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loops are always O(1)"
+      },
+      {
+        "id": "b",
+        "text": "Recursion cannot change links"
+      },
+      {
+        "id": "c",
+        "text": "Recursion needs one nested call per node and passes the default limit of 1,000"
+      },
+      {
+        "id": "d",
+        "text": "Python has no recursion"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The recursive version stops with RecursionError; the loop uses O(1) extra memory."
+  }
+]

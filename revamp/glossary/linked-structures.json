@@ -1,0 +1,34 @@
+[
+  {
+    "term": "linked list",
+    "aliases": [
+      "singly linked list"
+    ],
+    "definition": "A chain of nodes where each node holds an item and a link to the next node; the list remembers only its first node.",
+    "definedIn": "linked-lists"
+  },
+  {
+    "term": "node",
+    "aliases": [],
+    "definition": "A small object in a linked structure that holds one item and links to other nodes.",
+    "definedIn": "linked-lists"
+  },
+  {
+    "term": "head",
+    "aliases": [],
+    "definition": "The first node of a linked list; the list keeps a reference to it so walks can start there.",
+    "definedIn": "linked-lists"
+  },
+  {
+    "term": "doubly linked list",
+    "aliases": [],
+    "definition": "A linked list whose nodes link both to the next node and to the previous one, so a node you hold can be unlinked in O(1).",
+    "definedIn": "doubly-linked-lists"
+  },
+  {
+    "term": "sentinel node",
+    "aliases": [],
+    "definition": "A dummy node that is always present in a linked list, closing it into a ring so no link is ever None.",
+    "definedIn": "doubly-linked-lists"
+  }
+]

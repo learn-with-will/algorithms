@@ -163,4 +163,4 @@ Check your work: the busiest hour starts at 8:30, with 37 orders.
 - Variable-size windows move both edges forward only, so they stay O(n) too.
 
 **You now know two techniques that turn pair-checking into a single pass.** Next, chapter 4 builds
-a different kind of list, the linked list, starting with lesson 4.1.
+lists out of small linked pieces, starting with lesson 4.1.

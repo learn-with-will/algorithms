@@ -86,6 +86,12 @@
     "definedIn": "correctness"
   },
   {
+    "term": "doubly linked list",
+    "aliases": [],
+    "definition": "A linked list whose nodes link both to the next node and to the previous one, so a node you hold can be unlinked in O(1).",
+    "definedIn": "doubly-linked-lists"
+  },
+  {
     "term": "dynamic array",
     "aliases": [],
     "definition": "An array that keeps spare capacity and moves to a bigger row of slots when it runs out.",
@@ -98,6 +104,12 @@
     ],
     "definition": "The largest whole number that divides two numbers exactly; Euclid's algorithm finds it.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "head",
+    "aliases": [],
+    "definition": "The first node of a linked list; the list keeps a reference to it so walks can start there.",
+    "definedIn": "linked-lists"
   },
   {
     "term": "in place",
@@ -120,6 +132,14 @@
     "definedIn": "counting-steps"
   },
   {
+    "term": "linked list",
+    "aliases": [
+      "singly linked list"
+    ],
+    "definition": "A chain of nodes where each node holds an item and a link to the next node; the list remembers only its first node.",
+    "definedIn": "linked-lists"
+  },
+  {
     "term": "logarithm",
     "aliases": [
       "log",
@@ -135,6 +155,12 @@
     ],
     "definition": "A statement that is true at the top of every pass of a loop and explains why the loop gives the right result.",
     "definedIn": "correctness"
+  },
+  {
+    "term": "node",
+    "aliases": [],
+    "definition": "A small object in a linked structure that holds one item and links to other nodes.",
+    "definedIn": "linked-lists"
   },
   {
     "term": "postcondition",
@@ -167,6 +193,12 @@
     ],
     "definition": "The address of an object; a Python list slot holds a reference, not the object itself.",
     "definedIn": "arrays"
+  },
+  {
+    "term": "sentinel node",
+    "aliases": [],
+    "definition": "A dummy node that is always present in a linked list, closing it into a ring so no link is ever None.",
+    "definedIn": "doubly-linked-lists"
   },
   {
     "term": "slice",

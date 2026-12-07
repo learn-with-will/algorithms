@@ -5,6 +5,7 @@ Used by revamp/tools/diagrams/<name>.py scripts, which write SVGs into content/i
     nodes = {
         'Café': dict(x=60, y=110, tone='blue', sub='0'),   # sub = small text under the node
         'A': dict(x=200, y=50),
+        'A2': dict(x=200, y=150, label='A'),            # label = text shown (keys must be unique)
     }
     edges = [
         ('Café', 'A', 4),                 # weight shown at the middle (None = no label)
@@ -50,8 +51,8 @@ def svg(nodes, edges, alt, heading=None, directed=False, notes=(), width=560, he
         tone = e[3] if len(e) > 3 and e[3] else 'grey'
         (x1, y1), (x2, y2) = pos(a), pos(b)
         # shorten the line so it stops at the node box edges
-        bw, bh = _box(b)
-        aw, ah = _box(a)
+        bw, bh = _box(nodes[b].get('label', b))
+        aw, ah = _box(nodes[a].get('label', a))
         dx, dy = x2 - x1, y2 - y1
         dist = math.hypot(dx, dy) or 1
 
@@ -82,12 +83,13 @@ def svg(nodes, edges, alt, heading=None, directed=False, notes=(), width=560, he
     for name, n in nodes.items():
         x, y = pos(name)
         fill, stroke, color = TONES[n.get('tone', 'grey')]
-        w, h = _box(name)
+        shown = n.get('label', name)
+        w, h = _box(shown)
         sw = 2 if n.get('tone') in ('green', 'red', 'blue', 'amber') else 1
         parts.append(f'<rect x="{x - w / 2:.1f}" y="{y - h / 2:.1f}" width="{w}" height="{h}" rx="17" '
                      f'fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>')
         parts.append(f'<text x="{x:.1f}" y="{y + 5:.1f}" text-anchor="middle" font-size="14" font-weight="700" '
-                     f'fill="{color}">{escape(name)}</text>')
+                     f'fill="{color}">{escape(shown)}</text>')
         if n.get('sub') is not None:
             parts.append(f'<text x="{x:.1f}" y="{y + h / 2 + 15:.1f}" text-anchor="middle" font-size="12" '
                          f'font-weight="700" fill="{INK[n.get("sub_tone", "muted")]}" font-family="{MONO}">'

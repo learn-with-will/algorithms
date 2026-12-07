@@ -16,6 +16,9 @@ How a lesson is read, block by block:
   `python name.py` in the prose or ```bash block since the previous ```text/```python block.
   A ```text block with no run command before it is reported as "not checked".
 - Every file that was written is also run at least once, so a crash is never missed.
+- Files written by the lessons in the front matter's `requires:` list (and their requires) are put
+  in the folder first, so a lesson can import `rail.py` from an earlier lesson without repeating it.
+  The lesson's own files win; borrowed files are not run on their own.
 
 Comparison: trailing spaces and blank lines are ignored; a line that is just `...` matches any
 number of lines; numbers followed by s / ms / µs / seconds are timings and match any number; a
@@ -91,6 +94,43 @@ def run_doctest(py, folder, source):
     return ('PASSED' in out.splitlines()[-1] if out.strip() else False), out
 
 
+def lesson_files(path):
+    """The files a lesson writes (final contents), ignoring excerpts and sketches."""
+    text = pathlib.Path(path).read_text(encoding='utf-8')
+    body = re.sub(r'^---\n.*?\n---\n', '', text, count=1, flags=re.S)
+    files = {}
+    for m in FENCE.finditer(body):
+        if m.group(1) != 'python':
+            continue
+        first, _, rest = m.group(2).partition('\n')
+        h = HEADER.match(first)
+        if not h or h.group(2) in ('excerpt', 'sketch'):
+            continue
+        if h.group(2) == 'continued' and h.group(1) in files:
+            files[h.group(1)] = files[h.group(1)].rstrip('\n') + '\n\n' + rest
+        else:
+            files[h.group(1)] = m.group(2)
+    return files
+
+
+def borrowed_files(path, seen=None):
+    """Files written by the lessons this one requires, nearest prerequisite first."""
+    seen = seen if seen is not None else {pathlib.Path(path).stem}
+    text = pathlib.Path(path).read_text(encoding='utf-8')
+    m = re.search(r'^requires:\s*\[(.*?)\]', text, re.M)
+    found = {}
+    for slug in [x.strip() for x in m.group(1).split(',') if x.strip()] if m else []:
+        if slug in seen:
+            continue
+        seen.add(slug)
+        other = pathlib.Path(path).parent / f'{slug}.md'
+        if not other.exists():
+            continue
+        for name, src in {**borrowed_files(other, seen), **lesson_files(other)}.items():
+            found.setdefault(name, src)
+    return found
+
+
 def check(path, pythons, mypy, keep):
     text = pathlib.Path(path).read_text(encoding='utf-8')
     body = re.sub(r'^---\n.*?\n---\n', '', text, count=1, flags=re.S)
@@ -107,8 +147,10 @@ def check(path, pythons, mypy, keep):
     runs = doctests = 0
     mypy_done = set()
 
+    borrowed = borrowed_files(path)
+
     def write_files():
-        for name, src in files.items():
+        for name, src in {**borrowed, **files}.items():
             f = folder / name
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(src, encoding='utf-8', newline='\n')
@@ -204,7 +246,11 @@ def check(path, pythons, mypy, keep):
     if not keep:
         shutil.rmtree(folder, ignore_errors=True)
     status = 'FAIL' if problems else 'ok'
-    print(f'[{status}] {slug}: {len(files)} files, {runs} checked outputs, {doctests} REPL blocks')
+    own = '\n'.join(files.values())
+    used = sorted(n for n in borrowed if n not in files and n.endswith('.py') and re.search(
+        rf'^\s*(?:from|import)\s+{re.escape(n[:-3].replace("/", "."))}\b', own, re.M))
+    extra = f' (+ borrowed {", ".join(used)})' if used else ''
+    print(f'[{status}] {slug}: {len(files)} files{extra}, {runs} checked outputs, {doctests} REPL blocks')
     for n in notes:
         print(f'   note: {n}')
     for p in problems:
