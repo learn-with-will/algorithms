@@ -1,0 +1,62 @@
+[
+  {
+    "term": "algorithm",
+    "aliases": [],
+    "definition": "A finite list of exact steps that turns an input into an output and always stops.",
+    "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "problem",
+    "aliases": [],
+    "definition": "A general question an algorithm answers, stated as its input and its expected output.",
+    "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "instance",
+    "aliases": [],
+    "definition": "One particular input to a problem, such as one list and one name to look for.",
+    "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "pseudocode",
+    "aliases": [],
+    "definition": "A short, code-like way to write an algorithm that ignores the details of any one programming language.",
+    "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "greatest common divisor",
+    "aliases": [
+      "GCD"
+    ],
+    "definition": "The largest whole number that divides two numbers exactly; Euclid's algorithm finds it.",
+    "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "precondition",
+    "aliases": [],
+    "definition": "What must be true before an algorithm runs, such as \"the list is not empty\".",
+    "definedIn": "correctness"
+  },
+  {
+    "term": "postcondition",
+    "aliases": [],
+    "definition": "What an algorithm promises is true when it returns, such as \"the result is the smallest price\".",
+    "definedIn": "correctness"
+  },
+  {
+    "term": "loop invariant",
+    "aliases": [
+      "invariant"
+    ],
+    "definition": "A statement that is true at the top of every pass of a loop and explains why the loop gives the right result.",
+    "definedIn": "correctness"
+  },
+  {
+    "term": "correctness",
+    "aliases": [
+      "correct"
+    ],
+    "definition": "An algorithm is correct when it gives the right output for every instance it promises to handle.",
+    "definedIn": "correctness"
+  }
+]
