@@ -1,5 +1,13 @@
 [
   {
+    "term": "0/1 knapsack",
+    "aliases": [
+      "knapsack"
+    ],
+    "definition": "Choosing whole items, each at most once, for the most value within a capacity.",
+    "definedIn": "knapsack"
+  },
+  {
     "term": "adjacency list",
     "aliases": [],
     "definition": "A graph stored as each vertex's list (or dict) of neighbours; O(V + E) memory.",
@@ -317,6 +325,14 @@
     "definedIn": "dynamic-arrays"
   },
   {
+    "term": "dynamic programming",
+    "aliases": [
+      "DP"
+    ],
+    "definition": "Solving a problem by solving each overlapping subproblem once and reusing the answers.",
+    "definedIn": "dynamic-programming"
+  },
+  {
     "term": "edge",
     "aliases": [
       "edges"
@@ -569,6 +585,16 @@
     "definedIn": "quickselect"
   },
   {
+    "term": "memoization",
+    "aliases": [
+      "memoize",
+      "memoized",
+      "memo"
+    ],
+    "definition": "Storing each function result the first time it is computed and looking it up on later calls.",
+    "definedIn": "dynamic-programming"
+  },
+  {
     "term": "merge sort",
     "aliases": [],
     "definition": "A divide-and-conquer sort: split in half, sort each half, merge; O(n log n), stable, O(n) extra memory.",
@@ -625,6 +651,14 @@
     "aliases": [],
     "definition": "A best solution is built from best solutions to smaller copies of the problem.",
     "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "overlapping subproblems",
+    "aliases": [
+      "overlapping subproblem"
+    ],
+    "definition": "Smaller problems that come up again and again while solving a bigger one.",
+    "definedIn": "dynamic-programming"
   },
   {
     "term": "partition",
@@ -694,6 +728,12 @@
     "aliases": [],
     "definition": "A general question an algorithm answers, stated as its input and its expected output.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "pseudo-polynomial",
+    "aliases": [],
+    "definition": "Polynomial in the numeric value of an input, such as a budget, rather than in the input's length.",
+    "definedIn": "knapsack"
   },
   {
     "term": "pseudocode",
@@ -889,6 +929,14 @@
     "aliases": [],
     "definition": "The next key in sorted order; for a node with a right subtree, the smallest key in it.",
     "definedIn": "bst-deletion"
+  },
+  {
+    "term": "tabulation",
+    "aliases": [
+      "bottom-up"
+    ],
+    "definition": "Filling a table of subproblem answers from the smallest up, in loops; bottom-up dynamic programming.",
+    "definedIn": "tabulation"
   },
   {
     "term": "tail call",

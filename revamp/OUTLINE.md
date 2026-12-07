@@ -212,9 +212,9 @@ _Dynamic programming: memoization, tabulation, coin change and the 0/1 knapsack.
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 20.1 | **Dynamic programming** | `dynamic-programming` | Concept | Fewest coins tried recursively asks the same small questions again and again (count the calls); overlapping subproblems and optimal substructure; memoization with a dict and with functools.cache. | `overlapping-subproblems`, `optimal-substructure-explained`, `memoization-top-down-dp` | L17 | ⬜ |
-| 20.2 | **Tabulation** | `tabulation` | Hands-on | Filling a table from small amounts up: fewest coins bottom-up; rebuilding which coins were used; memoization vs tabulation. | `tabulation-bottom-up-dp`, `coin-change-fewest-coins`, `reconstructing-dp-solutions` | L17, L18 | ⬜ |
-| 20.3 | **The 0/1 knapsack** | `knapsack` | Hands-on | Choosing catering items for the most value within a budget, each item at most once: the 2-D table, then a single row; why greedy fails here but works for the fractional version. | `knapsack-0-1-state-and-space-optimization` | L17 | ⬜ |
+| 20.1 | **Dynamic programming** | `dynamic-programming` | Concept | Fewest coins tried recursively asks the same small questions again and again (count the calls); overlapping subproblems and optimal substructure; memoization with a dict and with functools.cache. | `overlapping-subproblems`, `optimal-substructure-explained`, `memoization-top-down-dp` | L17 | ✅ |
+| 20.2 | **Tabulation** | `tabulation` | Hands-on | Filling a table from small amounts up: fewest coins bottom-up; rebuilding which coins were used; memoization vs tabulation. | `tabulation-bottom-up-dp`, `coin-change-fewest-coins`, `reconstructing-dp-solutions` | L17, L18 | ✅ |
+| 20.3 | **The 0/1 knapsack** | `knapsack` | Hands-on | Choosing catering items for the most value within a budget, each item at most once: the 2-D table, then a single row; why greedy fails here but works for the fractional version. | `knapsack-0-1-state-and-space-optimization` | L17 | ✅ |
 
 ### 21. Dynamic programming on sequences
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 58 written.
+**24 chapters, 73 lessons**, 61 written.

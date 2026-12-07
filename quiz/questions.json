@@ -6693,5 +6693,344 @@
     ],
     "answer": "b",
     "explanation": "BFS reaches 0 in the fewest steps."
+  },
+  {
+    "id": "dp-01",
+    "topic": "dp-basics",
+    "lesson": "dynamic-programming",
+    "type": "multiple-choice",
+    "prompt": "Which two ingredients make a problem a good fit for dynamic programming?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overlapping subproblems"
+      },
+      {
+        "id": "b",
+        "text": "A sorted input"
+      },
+      {
+        "id": "c",
+        "text": "Optimal substructure"
+      },
+      {
+        "id": "d",
+        "text": "A greedy choice that is always safe"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Repeated small questions, and best answers built from best smaller answers."
+  },
+  {
+    "id": "dp-02",
+    "topic": "dp-basics",
+    "lesson": "dynamic-programming",
+    "type": "single-choice",
+    "prompt": "Why does plain recursion for fewest(30) make about 2.5 million calls?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Python recursion is slow"
+      },
+      {
+        "id": "b",
+        "text": "It works out the same small amounts again and again"
+      },
+      {
+        "id": "c",
+        "text": "It tries every order of 30 tokens"
+      },
+      {
+        "id": "d",
+        "text": "math.inf is slow to compare"
+      }
+    ],
+    "answer": "b",
+    "explanation": "There are only 31 different amounts from 0 to 30."
+  },
+  {
+    "id": "dp-03",
+    "topic": "dp-basics",
+    "lesson": "dynamic-programming",
+    "type": "single-choice",
+    "prompt": "What does memoization do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sorts the subproblems first"
+      },
+      {
+        "id": "b",
+        "text": "Removes the recursion"
+      },
+      {
+        "id": "c",
+        "text": "Stores each subproblem's answer the first time and looks it up afterwards"
+      },
+      {
+        "id": "d",
+        "text": "Picks the greedy choice"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A dict from argument to answer."
+  },
+  {
+    "id": "dp-04",
+    "topic": "dp-basics",
+    "lesson": "dynamic-programming",
+    "type": "single-choice",
+    "prompt": "Why are the tokens passed to fewest_cached as a tuple, not a list?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tuples are faster to loop over"
+      },
+      {
+        "id": "b",
+        "text": "Lists can't hold ints"
+      },
+      {
+        "id": "c",
+        "text": "cache only works with one argument"
+      },
+      {
+        "id": "d",
+        "text": "functools.cache uses the arguments as dict keys, so they must be hashable"
+      }
+    ],
+    "answer": "d",
+    "explanation": "A list argument raises TypeError."
+  },
+  {
+    "id": "dp-05",
+    "topic": "dp-basics",
+    "lesson": "dynamic-programming",
+    "type": "single-choice",
+    "prompt": "fewest_memo(10_000, [1, 3, 4]) fails. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The recursion goes about 10,000 calls deep, past the limit of 1,000"
+      },
+      {
+        "id": "b",
+        "text": "The memo runs out of memory"
+      },
+      {
+        "id": "c",
+        "text": "10,000 can't be paid"
+      },
+      {
+        "id": "d",
+        "text": "math.inf overflows"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Memoization saves work, not depth."
+  },
+  {
+    "id": "dp-06",
+    "topic": "dp-basics",
+    "lesson": "tabulation",
+    "type": "single-choice",
+    "prompt": "In fewest_table, why can best[a] read best[a - token] safely?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The list starts full of answers"
+      },
+      {
+        "id": "b",
+        "text": "a - token is smaller, so it was filled in earlier"
+      },
+      {
+        "id": "c",
+        "text": "Python fills lists backwards"
+      },
+      {
+        "id": "d",
+        "text": "Tokens are sorted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Smallest first is the whole point of tabulation."
+  },
+  {
+    "id": "dp-07",
+    "topic": "dp-basics",
+    "lesson": "tabulation",
+    "type": "single-choice",
+    "prompt": "What is last[a] used for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Counting the calls"
+      },
+      {
+        "id": "b",
+        "text": "Speeding up the loop"
+      },
+      {
+        "id": "c",
+        "text": "Walking back from the target to list the tokens actually paid"
+      },
+      {
+        "id": "d",
+        "text": "Storing the recursion depth"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Store how each cell got its value, then follow the choices back."
+  },
+  {
+    "id": "dp-08",
+    "topic": "dp-basics",
+    "lesson": "tabulation",
+    "type": "ordering",
+    "prompt": "Put the walk back for 6 with tokens 1, 3 and 4 in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Stop: the tokens are 3 and 3"
+      },
+      {
+        "id": "s3",
+        "text": "last[3] is 3: pay a 3, go to 0"
+      },
+      {
+        "id": "s2",
+        "text": "last[6] is 3: pay a 3, go to 3"
+      },
+      {
+        "id": "s1",
+        "text": "Start at amount 6"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Each step pays the token stored for the current amount."
+  },
+  {
+    "id": "dp-09",
+    "topic": "dp-basics",
+    "lesson": "tabulation",
+    "type": "match-pair",
+    "prompt": "Match each description to the approach.",
+    "pairs": [
+      {
+        "left": "Stores answers in a dict as the recursion reaches them",
+        "right": "Memoization"
+      },
+      {
+        "left": "Fills a list smallest first, in loops",
+        "right": "Tabulation"
+      },
+      {
+        "left": "Works out the same amounts again and again",
+        "right": "Plain recursion"
+      }
+    ],
+    "explanation": "Same answers, different order of work."
+  },
+  {
+    "id": "dp-10",
+    "topic": "dp-basics",
+    "lesson": "knapsack",
+    "type": "single-choice",
+    "prompt": "Why does greedy by guests per euro fail for the 0/1 knapsack?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It sorts in the wrong direction"
+      },
+      {
+        "id": "b",
+        "text": "It only works for negative scores"
+      },
+      {
+        "id": "c",
+        "text": "It uses too much memory"
+      },
+      {
+        "id": "d",
+        "text": "Dishes come whole, so it can leave budget it can't fill"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Cake + sandwich tray = 110 with 10 euros unused; cake + cheese board = 120."
+  },
+  {
+    "id": "dp-11",
+    "topic": "dp-basics",
+    "lesson": "knapsack",
+    "type": "single-choice",
+    "prompt": "What does table[i][b] hold?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The best score using the first i dishes within budget b"
+      },
+      {
+        "id": "b",
+        "text": "The cost of dish i"
+      },
+      {
+        "id": "c",
+        "text": "Whether dish i was taken"
+      },
+      {
+        "id": "d",
+        "text": "The score of dish i alone"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The answer is in the bottom-right cell."
+  },
+  {
+    "id": "dp-12",
+    "topic": "dp-basics",
+    "lesson": "knapsack",
+    "type": "single-choice",
+    "prompt": "In the single-row version, why does the inner loop go from the largest budget down?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is faster downwards"
+      },
+      {
+        "id": "b",
+        "text": "So row[b - cost] still holds the value from before this dish, and each dish is used once"
+      },
+      {
+        "id": "c",
+        "text": "Python ranges must count down"
+      },
+      {
+        "id": "d",
+        "text": "So the dishes are sorted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Upwards, a dish could be taken twice: 122 for this menu."
+  },
+  {
+    "id": "dp-13",
+    "topic": "dp-basics",
+    "lesson": "knapsack",
+    "type": "fill-blank",
+    "prompt": "The 0/1 knapsack table takes O(n × ___) time, where the blank is the budget.",
+    "answer": [
+      "B",
+      "budget"
+    ],
+    "explanation": "It grows with the budget's value, not the input's length."
   }
 ]

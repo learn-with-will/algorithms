@@ -1,0 +1,50 @@
+[
+  {
+    "term": "dynamic programming",
+    "aliases": [
+      "DP"
+    ],
+    "definition": "Solving a problem by solving each overlapping subproblem once and reusing the answers.",
+    "definedIn": "dynamic-programming"
+  },
+  {
+    "term": "overlapping subproblems",
+    "aliases": [
+      "overlapping subproblem"
+    ],
+    "definition": "Smaller problems that come up again and again while solving a bigger one.",
+    "definedIn": "dynamic-programming"
+  },
+  {
+    "term": "memoization",
+    "aliases": [
+      "memoize",
+      "memoized",
+      "memo"
+    ],
+    "definition": "Storing each function result the first time it is computed and looking it up on later calls.",
+    "definedIn": "dynamic-programming"
+  },
+  {
+    "term": "tabulation",
+    "aliases": [
+      "bottom-up"
+    ],
+    "definition": "Filling a table of subproblem answers from the smallest up, in loops; bottom-up dynamic programming.",
+    "definedIn": "tabulation"
+  },
+  {
+    "term": "0/1 knapsack",
+    "aliases": [
+      "knapsack"
+    ],
+    "definition": "Choosing whole items, each at most once, for the most value within a capacity.",
+    "definedIn": "knapsack"
+  },
+  {
+    "term": "pseudo-polynomial",
+    "aliases": [],
+    "definition": "Polynomial in the numeric value of an input, such as a budget, rather than in the input's length.",
+    "definedIn": "knapsack"
+  }
+]
