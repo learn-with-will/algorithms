@@ -1,0 +1,57 @@
+[
+  {
+    "term": "union-find",
+    "aliases": [
+      "disjoint set",
+      "disjoint-set union",
+      "DSU"
+    ],
+    "definition": "A structure that tracks groups that merge, answering \"same group?\" in effectively O(1); also called a disjoint-set union.",
+    "definedIn": "union-find"
+  },
+  {
+    "term": "path compression",
+    "aliases": [],
+    "definition": "During find, pointing every item on the way straight at the root, so later finds are faster.",
+    "definedIn": "union-find"
+  },
+  {
+    "term": "spanning tree",
+    "aliases": [
+      "spanning trees"
+    ],
+    "definition": "A set of V − 1 edges that links every vertex of a connected graph with no cycle.",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
+    "term": "minimum spanning tree",
+    "aliases": [
+      "MST",
+      "minimum spanning trees"
+    ],
+    "definition": "A spanning tree whose total weight is as small as possible.",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
+    "term": "cut property",
+    "aliases": [],
+    "definition": "The cheapest edge across any split of the vertices into two sides belongs to some minimum spanning tree.",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
+    "term": "Kruskal's algorithm",
+    "aliases": [
+      "Kruskal"
+    ],
+    "definition": "Builds an MST by taking edges cheapest first, skipping any whose ends are already linked; O(E log E).",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
+    "term": "Prim's algorithm",
+    "aliases": [
+      "Prim"
+    ],
+    "definition": "Builds an MST by growing one tree, always adding the cheapest edge to a new vertex; O(E log V) with a heap.",
+    "definedIn": "prims-algorithm"
+  }
+]

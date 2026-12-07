@@ -249,6 +249,12 @@
     "definedIn": "counting-sort"
   },
   {
+    "term": "cut property",
+    "aliases": [],
+    "definition": "The cheapest edge across any split of the vertices into two sides belongs to some minimum spanning tree.",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
     "term": "DAG",
     "aliases": [],
     "definition": "A directed acyclic graph: a directed graph with no cycles.",
@@ -438,6 +444,14 @@
     "definedIn": "sorting-in-python"
   },
   {
+    "term": "Kruskal's algorithm",
+    "aliases": [
+      "Kruskal"
+    ],
+    "definition": "Builds an MST by taking edges cheapest first, skipping any whose ends are already linked; O(E log E).",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
     "term": "leaf",
     "aliases": [
       "leaves"
@@ -509,6 +523,15 @@
     "definedIn": "merge-sort"
   },
   {
+    "term": "minimum spanning tree",
+    "aliases": [
+      "MST",
+      "minimum spanning trees"
+    ],
+    "definition": "A spanning tree whose total weight is as small as possible.",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
     "term": "monotonic stack",
     "aliases": [],
     "definition": "A stack whose values stay in order from bottom to top; it answers \"next bigger item\" questions in one O(n) pass.",
@@ -554,6 +577,12 @@
     "definedIn": "quicksort"
   },
   {
+    "term": "path compression",
+    "aliases": [],
+    "definition": "During find, pointing every item on the way straight at the root, so later finds are faster.",
+    "definedIn": "union-find"
+  },
+  {
     "term": "pivot",
     "aliases": [],
     "definition": "The item a partition compares every other item against; it ends up in its final sorted position.",
@@ -576,6 +605,14 @@
     "aliases": [],
     "definition": "What must be true before an algorithm runs, such as \"the list is not empty\".",
     "definedIn": "correctness"
+  },
+  {
+    "term": "Prim's algorithm",
+    "aliases": [
+      "Prim"
+    ],
+    "definition": "Builds an MST by growing one tree, always adding the cheapest edge to a new vertex; O(E log V) with a heap.",
+    "definedIn": "prims-algorithm"
   },
   {
     "term": "priority queue",
@@ -756,6 +793,14 @@
     "definedIn": "growth-rates"
   },
   {
+    "term": "spanning tree",
+    "aliases": [
+      "spanning trees"
+    ],
+    "definition": "A set of V − 1 edges that links every vertex of a connected graph with no cycle.",
+    "definedIn": "minimum-spanning-trees"
+  },
+  {
     "term": "stable sort",
     "aliases": [
       "stable",
@@ -830,6 +875,16 @@
     "aliases": [],
     "definition": "A technique where two indexes walk a list, often from both ends of a sorted list, ruling out one item per step.",
     "definedIn": "two-pointers-and-sliding-windows"
+  },
+  {
+    "term": "union-find",
+    "aliases": [
+      "disjoint set",
+      "disjoint-set union",
+      "DSU"
+    ],
+    "definition": "A structure that tracks groups that merge, answering \"same group?\" in effectively O(1); also called a disjoint-set union.",
+    "definedIn": "union-find"
   },
   {
     "term": "vertex",

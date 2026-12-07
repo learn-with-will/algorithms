@@ -191,9 +191,9 @@ _Union-find, minimum spanning trees, and Kruskal's and Prim's algorithms._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 18.1 | **Union-find** | `union-find` | Hands-on | Which branches are already linked? Disjoint sets with find and union; union by size and path compression; near-constant time (the inverse Ackermann function in one sentence); spotting a cycle. | `disjoint-set-union-find-structure`, `union-by-rank-and-size`, `find-with-path-compression`, `inverse-ackermann-complexity`, `cycle-detection-with-union-find` | L22 | ⬜ |
-| 18.2 | **Minimum spanning trees** | `minimum-spanning-trees` | Hands-on | Linking five café branches with the least cable: spanning trees and the cut property; Kruskal's algorithm with sorting and union-find. | `minimum-spanning-tree-properties`, `kruskals-algorithm-with-union-find` | L21 | ⬜ |
-| 18.3 | **Prim's algorithm** | `prims-algorithm` | Hands-on | Growing one tree from a branch with a heap; Kruskal vs Prim (sparse vs dense graphs); a minimum spanning tree is not a shortest-path tree (example). | `prims-algorithm-vertex-expansion`, `kruskal-vs-prim-comparison`, `mst-vs-shortest-paths-differences` | L21 | ⬜ |
+| 18.1 | **Union-find** | `union-find` | Hands-on | Which branches are already linked? Disjoint sets with find and union; union by size and path compression; near-constant time (the inverse Ackermann function in one sentence); spotting a cycle. | `disjoint-set-union-find-structure`, `union-by-rank-and-size`, `find-with-path-compression`, `inverse-ackermann-complexity`, `cycle-detection-with-union-find` | L22 | ✅ |
+| 18.2 | **Minimum spanning trees** | `minimum-spanning-trees` | Hands-on | Linking five café branches with the least cable: spanning trees and the cut property; Kruskal's algorithm with sorting and union-find. | `minimum-spanning-tree-properties`, `kruskals-algorithm-with-union-find` | L21 | ✅ |
+| 18.3 | **Prim's algorithm** | `prims-algorithm` | Hands-on | Growing one tree from a branch with a heap; Kruskal vs Prim (sparse vs dense graphs); a minimum spanning tree is not a shortest-path tree (example). | `prims-algorithm-vertex-expansion`, `kruskal-vs-prim-comparison`, `mst-vs-shortest-paths-differences` | L21 | ✅ |
 
 ### 19. Greedy algorithms
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 51 written.
+**24 chapters, 73 lessons**, 54 written.

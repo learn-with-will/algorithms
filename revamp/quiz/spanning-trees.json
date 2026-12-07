@@ -1,0 +1,340 @@
+[
+  {
+    "id": "mst-01",
+    "topic": "spanning-trees",
+    "lesson": "union-find",
+    "type": "single-choice",
+    "prompt": "What question does union-find answer quickly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Are these two items already in the same group?"
+      },
+      {
+        "id": "b",
+        "text": "What is the shortest path between two items?"
+      },
+      {
+        "id": "c",
+        "text": "Which item is smallest?"
+      },
+      {
+        "id": "d",
+        "text": "In what order should items be processed?"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It tracks groups that only ever merge."
+  },
+  {
+    "id": "mst-02",
+    "topic": "spanning-trees",
+    "lesson": "union-find",
+    "type": "single-choice",
+    "prompt": "In union-find, what does find(x) return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "x's parent"
+      },
+      {
+        "id": "b",
+        "text": "The root that represents x's group"
+      },
+      {
+        "id": "c",
+        "text": "The size of x's group"
+      },
+      {
+        "id": "d",
+        "text": "A list of every item in x's group"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Two items are in the same group exactly when their roots are the same."
+  },
+  {
+    "id": "mst-03",
+    "topic": "spanning-trees",
+    "lesson": "union-find",
+    "type": "multiple-choice",
+    "prompt": "Which two tricks make union-find effectively O(1) per call?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Path compression"
+      },
+      {
+        "id": "b",
+        "text": "Sorting the items first"
+      },
+      {
+        "id": "c",
+        "text": "Union by size (or rank)"
+      },
+      {
+        "id": "d",
+        "text": "Storing each group as a list"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Together they keep the trees almost flat."
+  },
+  {
+    "id": "mst-04",
+    "topic": "spanning-trees",
+    "lesson": "union-find",
+    "type": "single-choice",
+    "prompt": "union(a, b) returns False. What does that tell you?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a or b doesn't exist"
+      },
+      {
+        "id": "b",
+        "text": "The union failed and must be retried"
+      },
+      {
+        "id": "c",
+        "text": "a and b are now in different groups"
+      },
+      {
+        "id": "d",
+        "text": "a and b were already in the same group"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Kruskal's algorithm uses this to spot a cable that would close a loop."
+  },
+  {
+    "id": "mst-05",
+    "topic": "spanning-trees",
+    "lesson": "minimum-spanning-trees",
+    "type": "single-choice",
+    "prompt": "How many edges does every spanning tree of a connected graph with V vertices have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "V − 1"
+      },
+      {
+        "id": "b",
+        "text": "V"
+      },
+      {
+        "id": "c",
+        "text": "E"
+      },
+      {
+        "id": "d",
+        "text": "V − 2"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Fewer can't link everything; more closes a cycle."
+  },
+  {
+    "id": "mst-06",
+    "topic": "spanning-trees",
+    "lesson": "minimum-spanning-trees",
+    "type": "single-choice",
+    "prompt": "What does the cut property say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The most expensive edge is never in an MST"
+      },
+      {
+        "id": "b",
+        "text": "The cheapest edge across any split of the vertices belongs to some minimum spanning tree"
+      },
+      {
+        "id": "c",
+        "text": "Every MST contains the cheapest edge out of each vertex in order"
+      },
+      {
+        "id": "d",
+        "text": "Cutting any edge of an MST disconnects the graph into equal halves"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Both Kruskal and Prim take only edges this property says are safe."
+  },
+  {
+    "id": "mst-07",
+    "topic": "spanning-trees",
+    "lesson": "minimum-spanning-trees",
+    "type": "ordering",
+    "prompt": "Put the steps of Kruskal's algorithm in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Stop once V − 1 edges are taken"
+      },
+      {
+        "id": "s3",
+        "text": "Take each edge whose ends are in different groups, and merge them"
+      },
+      {
+        "id": "s2",
+        "text": "Sort the edges by weight"
+      },
+      {
+        "id": "s1",
+        "text": "Put every vertex in its own group"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Cheapest first, skipping any edge that would close a loop."
+  },
+  {
+    "id": "mst-08",
+    "topic": "spanning-trees",
+    "lesson": "minimum-spanning-trees",
+    "type": "single-choice",
+    "prompt": "In the branch network, why is the harbour–park cable (cost 6) skipped?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is the most expensive cable"
+      },
+      {
+        "id": "b",
+        "text": "Park is not a branch"
+      },
+      {
+        "id": "c",
+        "text": "harbour → market → park already links them, so it would close a loop"
+      },
+      {
+        "id": "d",
+        "text": "Prim reached park first"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Kruskal had taken 2, 3 and 4 by then."
+  },
+  {
+    "id": "mst-09",
+    "topic": "spanning-trees",
+    "lesson": "minimum-spanning-trees",
+    "type": "fill-blank",
+    "prompt": "Kruskal's algorithm runs in O(E log ___), mostly for the sort.",
+    "answer": [
+      "E"
+    ],
+    "explanation": "Sorting E edges dominates; union-find adds almost nothing."
+  },
+  {
+    "id": "mst-10",
+    "topic": "spanning-trees",
+    "lesson": "prims-algorithm",
+    "type": "single-choice",
+    "prompt": "Which edge does Prim's algorithm add at each step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The cheapest edge anywhere in the graph"
+      },
+      {
+        "id": "b",
+        "text": "The edge to the vertex closest to the start"
+      },
+      {
+        "id": "c",
+        "text": "Any edge that doesn't close a cycle"
+      },
+      {
+        "id": "d",
+        "text": "The cheapest edge from a vertex in the tree to a vertex outside it"
+      }
+    ],
+    "answer": "d",
+    "explanation": "\"Closest to the start\" is Dijkstra's rule, not Prim's."
+  },
+  {
+    "id": "mst-11",
+    "topic": "spanning-trees",
+    "lesson": "prims-algorithm",
+    "type": "single-choice",
+    "prompt": "When is Prim's algorithm the more natural choice over Kruskal's?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The graph is already stored as an adjacency list"
+      },
+      {
+        "id": "b",
+        "text": "The edges come as one sorted list"
+      },
+      {
+        "id": "c",
+        "text": "Some weights are negative"
+      },
+      {
+        "id": "d",
+        "text": "You need the shortest route between two vertices"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Kruskal wants an edge list; Prim walks neighbours."
+  },
+  {
+    "id": "mst-12",
+    "topic": "spanning-trees",
+    "lesson": "prims-algorithm",
+    "type": "single-choice",
+    "prompt": "In the branch network, the MST costs 14 and the shortest-path tree from the harbour costs 26. Why the difference?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dijkstra made a mistake"
+      },
+      {
+        "id": "b",
+        "text": "The shortest-path tree makes each route from the harbour short; the MST makes the total cheap"
+      },
+      {
+        "id": "c",
+        "text": "Prim skipped a cable"
+      },
+      {
+        "id": "d",
+        "text": "The MST is wrong when costs tie"
+      }
+    ],
+    "answer": "b",
+    "explanation": "In the MST, harbour to campus costs 14; the direct cable costs 9."
+  },
+  {
+    "id": "mst-13",
+    "topic": "spanning-trees",
+    "lesson": "prims-algorithm",
+    "type": "match-pair",
+    "prompt": "Match each question to the right tool.",
+    "pairs": [
+      {
+        "left": "Cheapest network linking every branch",
+        "right": "Minimum spanning tree"
+      },
+      {
+        "left": "Fastest route from the harbour to each branch",
+        "right": "Shortest-path tree"
+      },
+      {
+        "left": "Are two branches already linked?",
+        "right": "Union-find"
+      }
+    ],
+    "explanation": "Same graph, three different questions."
+  }
+]
