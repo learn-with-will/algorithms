@@ -341,6 +341,14 @@
     "definedIn": "graphs"
   },
   {
+    "term": "edit distance",
+    "aliases": [
+      "Levenshtein distance"
+    ],
+    "definition": "The fewest single-letter inserts, deletes and replacements that turn one string into another.",
+    "definedIn": "edit-distance"
+  },
+  {
     "term": "exchange argument",
     "aliases": [],
     "definition": "A proof that swapping the greedy choice into any best solution never makes it worse.",
@@ -563,6 +571,22 @@
     ],
     "definition": "A partition scheme that uses the last item as pivot and one boundary index that grows as smaller items are swapped forward.",
     "definedIn": "quicksort"
+  },
+  {
+    "term": "longest common subsequence",
+    "aliases": [
+      "LCS"
+    ],
+    "definition": "The longest sequence that is a subsequence of two given sequences; found with an O(mn) grid.",
+    "definedIn": "longest-common-subsequence"
+  },
+  {
+    "term": "longest increasing subsequence",
+    "aliases": [
+      "LIS"
+    ],
+    "definition": "The longest strictly rising subsequence of a sequence; O(n²) with a table, O(n log n) with bisect.",
+    "definedIn": "longest-increasing-subsequence"
   },
   {
     "term": "loop invariant",
@@ -923,6 +947,14 @@
     ],
     "definition": "A collection where the last item added is the first one taken out (LIFO); in Python, a list used with append() and pop().",
     "definedIn": "stacks"
+  },
+  {
+    "term": "subsequence",
+    "aliases": [
+      "subsequences"
+    ],
+    "definition": "What is left of a sequence after deleting some items, keeping the rest in order.",
+    "definedIn": "longest-common-subsequence"
   },
   {
     "term": "successor",

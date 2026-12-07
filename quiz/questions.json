@@ -7032,5 +7032,378 @@
       "budget"
     ],
     "explanation": "It grows with the budget's value, not the input's length."
+  },
+  {
+    "id": "dq-01",
+    "topic": "dp-sequences",
+    "lesson": "longest-common-subsequence",
+    "type": "single-choice",
+    "prompt": "Which of these is a subsequence of \"LTCLSMT\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LCM"
+      },
+      {
+        "id": "b",
+        "text": "ML"
+      },
+      {
+        "id": "c",
+        "text": "MTL"
+      },
+      {
+        "id": "d",
+        "text": "SLC"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Keep items in order, skipping any you like; M comes after the last L."
+  },
+  {
+    "id": "dq-02",
+    "topic": "dp-sequences",
+    "lesson": "longest-common-subsequence",
+    "type": "single-choice",
+    "prompt": "How is a subsequence different from a substring?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A substring may skip items; a subsequence may not"
+      },
+      {
+        "id": "b",
+        "text": "A subsequence may skip items; a substring may not"
+      },
+      {
+        "id": "c",
+        "text": "They are the same thing"
+      },
+      {
+        "id": "d",
+        "text": "A subsequence must be reversed"
+      }
+    ],
+    "answer": "b",
+    "explanation": "\"LCM\" is a subsequence of \"LTCLSMT\" but not a substring."
+  },
+  {
+    "id": "dq-03",
+    "topic": "dp-sequences",
+    "lesson": "longest-common-subsequence",
+    "type": "single-choice",
+    "prompt": "In the LCS grid, a[i − 1] equals b[j − 1]. What is table[i][j]?",
+    "options": [
+      {
+        "id": "a",
+        "text": "max(table[i − 1][j], table[i][j − 1])"
+      },
+      {
+        "id": "b",
+        "text": "table[i − 1][j] + 1"
+      },
+      {
+        "id": "c",
+        "text": "table[i − 1][j − 1] + 1"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A match extends the diagonal."
+  },
+  {
+    "id": "dq-04",
+    "topic": "dp-sequences",
+    "lesson": "longest-common-subsequence",
+    "type": "single-choice",
+    "prompt": "Why are the letters reversed at the end of the LCS walk back?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strings are stored backwards"
+      },
+      {
+        "id": "b",
+        "text": "To break ties"
+      },
+      {
+        "id": "c",
+        "text": "The grid is filled from the bottom"
+      },
+      {
+        "id": "d",
+        "text": "The walk starts at the bottom-right corner and finds them last to first"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Collect, then reverse once."
+  },
+  {
+    "id": "dq-05",
+    "topic": "dp-sequences",
+    "lesson": "longest-common-subsequence",
+    "type": "fill-blank",
+    "prompt": "The LCS grid for strings of length m and n takes O(___) time.",
+    "answer": [
+      "mn",
+      "m × n",
+      "m*n",
+      "nm"
+    ],
+    "explanation": "One O(1) step per cell."
+  },
+  {
+    "id": "dq-06",
+    "topic": "dp-sequences",
+    "lesson": "edit-distance",
+    "type": "multiple-choice",
+    "prompt": "Which edits does the Levenshtein edit distance count, at cost 1 each?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Insert a letter"
+      },
+      {
+        "id": "b",
+        "text": "Swap two neighbouring letters"
+      },
+      {
+        "id": "c",
+        "text": "Delete a letter"
+      },
+      {
+        "id": "d",
+        "text": "Reverse the word"
+      },
+      {
+        "id": "e",
+        "text": "Replace a letter"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "A swap costs 2 in Levenshtein distance."
+  },
+  {
+    "id": "dq-07",
+    "topic": "dp-sequences",
+    "lesson": "edit-distance",
+    "type": "single-choice",
+    "prompt": "What is the edit distance from \"mocha\" to \"matcha\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "For example: insert a after the m, then replace o with t."
+  },
+  {
+    "id": "dq-08",
+    "topic": "dp-sequences",
+    "lesson": "edit-distance",
+    "type": "single-choice",
+    "prompt": "Why does row 0 of the edit-distance grid read 0, 1, 2, 3, …?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every cell starts at its column number"
+      },
+      {
+        "id": "b",
+        "text": "Each letter is replaced once"
+      },
+      {
+        "id": "c",
+        "text": "Building j letters from nothing takes j inserts"
+      },
+      {
+        "id": "d",
+        "text": "It is the LCS of an empty string"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Column 0 likewise counts deletes."
+  },
+  {
+    "id": "dq-09",
+    "topic": "dp-sequences",
+    "lesson": "edit-distance",
+    "type": "single-choice",
+    "prompt": "In the walk back, a step to the left means…",
+    "options": [
+      {
+        "id": "a",
+        "text": "delete a letter"
+      },
+      {
+        "id": "b",
+        "text": "keep a letter"
+      },
+      {
+        "id": "c",
+        "text": "replace a letter"
+      },
+      {
+        "id": "d",
+        "text": "insert a letter"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Up is a delete; diagonal keeps or replaces."
+  },
+  {
+    "id": "dq-10",
+    "topic": "dp-sequences",
+    "lesson": "edit-distance",
+    "type": "single-choice",
+    "prompt": "Why should suggest() have a distance limit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "There is always a nearest item, even for a word nobody meant as a menu item"
+      },
+      {
+        "id": "b",
+        "text": "Edit distance is slow above 2"
+      },
+      {
+        "id": "c",
+        "text": "The grid overflows"
+      },
+      {
+        "id": "d",
+        "text": "Python limits min() to small numbers"
+      }
+    ],
+    "answer": "a",
+    "explanation": "\"pizza\" is 4 edits from mocha."
+  },
+  {
+    "id": "dq-11",
+    "topic": "dp-sequences",
+    "lesson": "longest-increasing-subsequence",
+    "type": "single-choice",
+    "prompt": "In the O(n²) LIS table, what is length[i]?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The longest rising run that starts at values[i]"
+      },
+      {
+        "id": "b",
+        "text": "The longest rising run that ends at values[i]"
+      },
+      {
+        "id": "c",
+        "text": "The number of values smaller than values[i]"
+      },
+      {
+        "id": "d",
+        "text": "The length of the whole list"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Take the maximum over all i for the answer."
+  },
+  {
+    "id": "dq-12",
+    "topic": "dp-sequences",
+    "lesson": "longest-increasing-subsequence",
+    "type": "single-choice",
+    "prompt": "Why can the fast LIS use binary search on tails?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The input is sorted"
+      },
+      {
+        "id": "b",
+        "text": "tails holds the real run"
+      },
+      {
+        "id": "c",
+        "text": "tails is always sorted"
+      },
+      {
+        "id": "d",
+        "text": "bisect works on any list"
+      }
+    ],
+    "answer": "c",
+    "explanation": "A longer run always ends on a bigger value than the best shorter one."
+  },
+  {
+    "id": "dq-13",
+    "topic": "dp-sequences",
+    "lesson": "longest-increasing-subsequence",
+    "type": "single-choice",
+    "prompt": "After processing all ten sales days, tails is [9, 10, 13, 16, 20]. What does that tell you?",
+    "options": [
+      {
+        "id": "a",
+        "text": "9, 10, 13, 16, 20 is a rising run in date order"
+      },
+      {
+        "id": "b",
+        "text": "There are 5 days with sales below 20"
+      },
+      {
+        "id": "c",
+        "text": "Sales rose 5 days in a row"
+      },
+      {
+        "id": "d",
+        "text": "The longest rising run has 5 days"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Only the length is guaranteed; 13 came after 16."
+  },
+  {
+    "id": "dq-14",
+    "topic": "dp-sequences",
+    "lesson": "longest-increasing-subsequence",
+    "type": "single-choice",
+    "prompt": "How fast is the tails method?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n²)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "One binary search per value."
   }
 ]

@@ -222,9 +222,9 @@ _Dynamic programming on sequences: common subsequences, edit distance and increa
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 21.1 | **Longest common subsequence** | `longest-common-subsequence` | Hands-on | What two customers' order histories share, in order: the grid, filling it, rebuilding the subsequence; O(mn). | `longest-common-subsequence-lcs` | L18 | ⬜ |
-| 21.2 | **Edit distance** | `edit-distance` | Hands-on | "capucino" → "cappuccino": the fewest inserts, deletes and replacements; the grid; suggesting the menu item a customer meant. | `edit-distance-levenshtein` | L18 | ⬜ |
-| 21.3 | **Longest increasing subsequence** | `longest-increasing-subsequence` | Hands-on | The longest run of days with rising sales (days may be skipped): an O(n²) table, then O(n log n) with bisect. | `longest-increasing-subsequence-lis` | L18 | ⬜ |
+| 21.1 | **Longest common subsequence** | `longest-common-subsequence` | Hands-on | What two customers' order histories share, in order: the grid, filling it, rebuilding the subsequence; O(mn). | `longest-common-subsequence-lcs` | L18 | ✅ |
+| 21.2 | **Edit distance** | `edit-distance` | Hands-on | "capucino" → "cappuccino": the fewest inserts, deletes and replacements; the grid; suggesting the menu item a customer meant. | `edit-distance-levenshtein` | L18 | ✅ |
+| 21.3 | **Longest increasing subsequence** | `longest-increasing-subsequence` | Hands-on | The longest run of days with rising sales (days may be skipped): an O(n²) table, then O(n log n) with bisect. | `longest-increasing-subsequence-lis` | L18 | ✅ |
 
 ### 22. Backtracking
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 61 written.
+**24 chapters, 73 lessons**, 64 written.
