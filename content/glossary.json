@@ -186,6 +186,14 @@
     "definedIn": "call-stack"
   },
   {
+    "term": "canonical coin system",
+    "aliases": [
+      "canonical"
+    ],
+    "definition": "A set of coins for which greedy change always gives the fewest coins, such as the euro.",
+    "definedIn": "greedy-change-fails"
+  },
+  {
     "term": "capacity",
     "aliases": [],
     "definition": "How many slots a dynamic array has reserved, as opposed to how many it uses.",
@@ -317,10 +325,22 @@
     "definedIn": "graphs"
   },
   {
+    "term": "exchange argument",
+    "aliases": [],
+    "definition": "A proof that swapping the greedy choice into any best solution never makes it worse.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
     "term": "explicit stack",
     "aliases": [],
     "definition": "A list the program manages itself to hold pending work, replacing the call stack in a loop.",
     "definedIn": "recursion-and-loops"
+  },
+  {
+    "term": "fractional knapsack",
+    "aliases": [],
+    "definition": "Filling a weight limit with the most value when parts of items may be taken; solved greedily by value per unit weight.",
+    "definedIn": "greedy-algorithms"
   },
   {
     "term": "frame",
@@ -345,6 +365,21 @@
     ],
     "definition": "The largest whole number that divides two numbers exactly; Euclid's algorithm finds it.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "greedy algorithm",
+    "aliases": [
+      "greedy algorithms",
+      "greedy"
+    ],
+    "definition": "An algorithm that takes the best-looking choice at each step and never undoes it.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "greedy-choice property",
+    "aliases": [],
+    "definition": "Some best solution starts with the choice a greedy algorithm makes.",
+    "definedIn": "greedy-algorithms"
   },
   {
     "term": "hash flooding",
@@ -418,6 +453,15 @@
     "definedIn": "slow-quicksort"
   },
   {
+    "term": "Huffman coding",
+    "aliases": [
+      "Huffman code",
+      "Huffman tree"
+    ],
+    "definition": "A prefix-free code built by repeatedly merging the two rarest trees, giving common characters shorter codes.",
+    "definedIn": "huffman-coding"
+  },
+  {
     "term": "in place",
     "aliases": [
       "in-place"
@@ -436,6 +480,14 @@
     "aliases": [],
     "definition": "One particular input to a problem, such as one list and one name to look for.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "interval scheduling",
+    "aliases": [
+      "activity selection"
+    ],
+    "definition": "Choosing the most intervals that don't overlap; solved greedily by earliest end time. Also called activity selection.",
+    "definedIn": "interval-scheduling"
   },
   {
     "term": "key function",
@@ -569,6 +621,12 @@
     "definedIn": "hash-collisions"
   },
   {
+    "term": "optimal substructure",
+    "aliases": [],
+    "definition": "A best solution is built from best solutions to smaller copies of the problem.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
     "term": "partition",
     "aliases": [
       "partitioning"
@@ -605,6 +663,15 @@
     "aliases": [],
     "definition": "What must be true before an algorithm runs, such as \"the list is not empty\".",
     "definedIn": "correctness"
+  },
+  {
+    "term": "prefix-free code",
+    "aliases": [
+      "prefix code",
+      "prefix-free"
+    ],
+    "definition": "A set of codes where no code is the beginning of another, so bits decode without separators.",
+    "definedIn": "huffman-coding"
   },
   {
     "term": "Prim's algorithm",

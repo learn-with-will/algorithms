@@ -201,10 +201,10 @@ _Algorithms that take the best-looking choice: when that works, and when it does
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 19.1 | **Greedy algorithms** | `greedy-algorithms` | Concept | Take the best-looking choice and never look back: making change with euro coins; the greedy-choice property and an exchange argument in plain words; the fractional knapsack (filling a bag of beans by value per gram). | `greedy-choice-property`, `fractional-knapsack-greedy` | L19 | ⬜ |
-| 19.2 | **Interval scheduling** | `interval-scheduling` | Hands-on | Booking the most events in the café's back room: sort by end time and take what fits; why "shortest first" and "earliest start" fail (counterexamples). | `activity-selection-problem` | L19 | ⬜ |
-| 19.3 | **Huffman coding** | `huffman-coding` | Hands-on | Shorter codes for common characters in the order log; building the tree with a heap; prefix-free codes; the saving against 8 bits per character. | `huffman-coding-compression` | L19 | ⬜ |
-| 19.4 | **Change that isn't the fewest coins** | `greedy-change-fails` | Fix it | With coins 1, 3 and 4, greedy pays 6 as 4 + 1 + 1 instead of 3 + 3; why the greedy choice breaks here; fixes: prove the greedy choice first, or use dynamic programming (next chapter). | `when-greedy-fails-vs-dp` | L19 | ⬜ |
+| 19.1 | **Greedy algorithms** | `greedy-algorithms` | Concept | Take the best-looking choice and never look back: making change with euro coins; the greedy-choice property and an exchange argument in plain words; the fractional knapsack (filling a bag of beans by value per gram). | `greedy-choice-property`, `fractional-knapsack-greedy` | L19 | ✅ |
+| 19.2 | **Interval scheduling** | `interval-scheduling` | Hands-on | Booking the most events in the café's back room: sort by end time and take what fits; why "shortest first" and "earliest start" fail (counterexamples). | `activity-selection-problem` | L19 | ✅ |
+| 19.3 | **Huffman coding** | `huffman-coding` | Hands-on | Shorter codes for common characters in the order log; building the tree with a heap; prefix-free codes; the saving against 8 bits per character. | `huffman-coding-compression` | L19 | ✅ |
+| 19.4 | **Change that isn't the fewest coins** | `greedy-change-fails` | Fix it | With coins 1, 3 and 4, greedy pays 6 as 4 + 1 + 1 instead of 3 + 3; why the greedy choice breaks here; fixes: prove the greedy choice first, or use dynamic programming (next chapter). | `when-greedy-fails-vs-dp` | L19 | ✅ |
 
 ### 20. Dynamic programming
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 54 written.
+**24 chapters, 73 lessons**, 58 written.

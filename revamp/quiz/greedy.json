@@ -1,0 +1,406 @@
+[
+  {
+    "id": "gr-01",
+    "topic": "greedy",
+    "lesson": "greedy-algorithms",
+    "type": "single-choice",
+    "prompt": "What makes an algorithm greedy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It takes the best-looking choice at each step and never undoes it"
+      },
+      {
+        "id": "b",
+        "text": "It tries every possible answer"
+      },
+      {
+        "id": "c",
+        "text": "It always uses the most memory"
+      },
+      {
+        "id": "d",
+        "text": "It solves smaller copies of the problem and combines them"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Dijkstra, Kruskal and Prim all work this way."
+  },
+  {
+    "id": "gr-02",
+    "topic": "greedy",
+    "lesson": "greedy-algorithms",
+    "type": "multiple-choice",
+    "prompt": "Which two properties make a greedy algorithm correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The input is sorted"
+      },
+      {
+        "id": "b",
+        "text": "The greedy-choice property"
+      },
+      {
+        "id": "c",
+        "text": "Every choice costs O(1)"
+      },
+      {
+        "id": "d",
+        "text": "Optimal substructure"
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "explanation": "Some best answer starts with the greedy choice, and the rest is a best answer to what's left."
+  },
+  {
+    "id": "gr-03",
+    "topic": "greedy",
+    "lesson": "greedy-algorithms",
+    "type": "single-choice",
+    "prompt": "What does an exchange argument show?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Greedy is faster than every other method"
+      },
+      {
+        "id": "b",
+        "text": "Two greedy rules give the same answer"
+      },
+      {
+        "id": "c",
+        "text": "Swapping the greedy choice into a best answer doesn't make it worse"
+      },
+      {
+        "id": "d",
+        "text": "The input can be sorted in O(n)"
+      }
+    ],
+    "answer": "c",
+    "explanation": "So some best answer starts with the greedy choice."
+  },
+  {
+    "id": "gr-04",
+    "topic": "greedy",
+    "lesson": "greedy-algorithms",
+    "type": "single-choice",
+    "prompt": "In the fractional knapsack, which beans go in the bag first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The most expensive kind"
+      },
+      {
+        "id": "b",
+        "text": "The kind with the most stock"
+      },
+      {
+        "id": "c",
+        "text": "The lightest kind"
+      },
+      {
+        "id": "d",
+        "text": "The kind with the best value per gram"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Kenya, at 7 cents a gram, goes in first."
+  },
+  {
+    "id": "gr-05",
+    "topic": "greedy",
+    "lesson": "greedy-algorithms",
+    "type": "fill-blank",
+    "prompt": "make_change(370, EURO_COINS) pays with ___ coins.",
+    "answer": [
+      "4",
+      "four"
+    ],
+    "explanation": "200 + 100 + 50 + 20."
+  },
+  {
+    "id": "gr-06",
+    "topic": "greedy",
+    "lesson": "interval-scheduling",
+    "type": "single-choice",
+    "prompt": "Which greedy rule books the most events in one room?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earliest end time first"
+      },
+      {
+        "id": "b",
+        "text": "Shortest event first"
+      },
+      {
+        "id": "c",
+        "text": "Earliest start time first"
+      },
+      {
+        "id": "d",
+        "text": "Longest event first"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It leaves the room free as early as possible."
+  },
+  {
+    "id": "gr-07",
+    "topic": "greedy",
+    "lesson": "interval-scheduling",
+    "type": "single-choice",
+    "prompt": "Events A 9–13, B 12–14 and C 13–17. What does \"shortest first\" book?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A and C"
+      },
+      {
+        "id": "b",
+        "text": "Only B, because it overlaps both A and C"
+      },
+      {
+        "id": "c",
+        "text": "A, B and C"
+      },
+      {
+        "id": "d",
+        "text": "Only A"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Earliest end first books A and C: two events."
+  },
+  {
+    "id": "gr-08",
+    "topic": "greedy",
+    "lesson": "interval-scheduling",
+    "type": "single-choice",
+    "prompt": "Why does book_room only compare each event with the last one taken?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Events never overlap more than one other"
+      },
+      {
+        "id": "b",
+        "text": "Python compares them all for you"
+      },
+      {
+        "id": "c",
+        "text": "Events are sorted by end time, so the last one taken ends latest"
+      },
+      {
+        "id": "d",
+        "text": "It is a bug that happens to work"
+      }
+    ],
+    "answer": "c",
+    "explanation": "In any other order you'd have to check every chosen event."
+  },
+  {
+    "id": "gr-09",
+    "topic": "greedy",
+    "lesson": "interval-scheduling",
+    "type": "single-choice",
+    "prompt": "An event ends at 12 and another starts at 12. Do they clash?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, they share the hour 12"
+      },
+      {
+        "id": "b",
+        "text": "Only if they are in the same room"
+      },
+      {
+        "id": "c",
+        "text": "It depends on the sort order"
+      },
+      {
+        "id": "d",
+        "text": "No, the first is over when the second starts"
+      }
+    ],
+    "answer": "d",
+    "explanation": "That's why the test is start >= free_from."
+  },
+  {
+    "id": "gr-10",
+    "topic": "greedy",
+    "lesson": "huffman-coding",
+    "type": "single-choice",
+    "prompt": "What does \"prefix-free\" mean for a set of codes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No code is the beginning of another code"
+      },
+      {
+        "id": "b",
+        "text": "Every code has the same length"
+      },
+      {
+        "id": "c",
+        "text": "No code starts with 0"
+      },
+      {
+        "id": "d",
+        "text": "Codes are sorted alphabetically"
+      }
+    ],
+    "answer": "a",
+    "explanation": "So bits decode without separators."
+  },
+  {
+    "id": "gr-11",
+    "topic": "greedy",
+    "lesson": "huffman-coding",
+    "type": "single-choice",
+    "prompt": "Which two trees does Huffman's algorithm merge at each step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The two with the largest counts"
+      },
+      {
+        "id": "b",
+        "text": "The two with the smallest counts"
+      },
+      {
+        "id": "c",
+        "text": "The two most recently made"
+      },
+      {
+        "id": "d",
+        "text": "Any two leaves"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Rare characters are merged first and end up deepest."
+  },
+  {
+    "id": "gr-12",
+    "topic": "greedy",
+    "lesson": "huffman-coding",
+    "type": "single-choice",
+    "prompt": "Why is a counter stored in each heap entry next to the count?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To count the characters"
+      },
+      {
+        "id": "b",
+        "text": "To make the heap a max-heap"
+      },
+      {
+        "id": "c",
+        "text": "So ties never make Python compare two trees"
+      },
+      {
+        "id": "d",
+        "text": "To keep the codes prefix-free"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Comparing a str with a tuple raises TypeError."
+  },
+  {
+    "id": "gr-13",
+    "topic": "greedy",
+    "lesson": "huffman-coding",
+    "type": "fill-blank",
+    "prompt": "The 20-letter order log takes 160 bits at 8 bits per letter and ___ bits with Huffman codes.",
+    "answer": [
+      "37"
+    ],
+    "explanation": "L gets 1 bit, T 2, C 3, S and M 4 each."
+  },
+  {
+    "id": "gr-14",
+    "topic": "greedy",
+    "lesson": "greedy-change-fails",
+    "type": "single-choice",
+    "prompt": "With tokens 1, 3 and 4, what does greedy pay for 6?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 + 3"
+      },
+      {
+        "id": "b",
+        "text": "4 + 2"
+      },
+      {
+        "id": "c",
+        "text": "1 + 1 + 1 + 3"
+      },
+      {
+        "id": "d",
+        "text": "4 + 1 + 1"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Two 3s would be fewer."
+  },
+  {
+    "id": "gr-15",
+    "topic": "greedy",
+    "lesson": "greedy-change-fails",
+    "type": "single-choice",
+    "prompt": "Why does greedy fail for tokens 1, 3 and 4?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No best way to pay 6 starts with the 4, so the greedy-choice property fails"
+      },
+      {
+        "id": "b",
+        "text": "The tokens are not sorted"
+      },
+      {
+        "id": "c",
+        "text": "There is no 2-point token"
+      },
+      {
+        "id": "d",
+        "text": "make_change has a bug"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The code is fine; the coin set isn't canonical."
+  },
+  {
+    "id": "gr-16",
+    "topic": "greedy",
+    "lesson": "greedy-change-fails",
+    "type": "single-choice",
+    "prompt": "How does fewest_coins find the true fewest tokens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It sorts the tokens largest first"
+      },
+      {
+        "id": "b",
+        "text": "Breadth-first search over amounts, where each token is one step down"
+      },
+      {
+        "id": "c",
+        "text": "It tries greedy twice"
+      },
+      {
+        "id": "d",
+        "text": "It divides the amount by the largest token"
+      }
+    ],
+    "answer": "b",
+    "explanation": "BFS reaches 0 in the fewest steps."
+  }
+]

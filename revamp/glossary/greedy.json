@@ -1,0 +1,69 @@
+[
+  {
+    "term": "greedy algorithm",
+    "aliases": [
+      "greedy algorithms",
+      "greedy"
+    ],
+    "definition": "An algorithm that takes the best-looking choice at each step and never undoes it.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "greedy-choice property",
+    "aliases": [],
+    "definition": "Some best solution starts with the choice a greedy algorithm makes.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "optimal substructure",
+    "aliases": [],
+    "definition": "A best solution is built from best solutions to smaller copies of the problem.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "exchange argument",
+    "aliases": [],
+    "definition": "A proof that swapping the greedy choice into any best solution never makes it worse.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "fractional knapsack",
+    "aliases": [],
+    "definition": "Filling a weight limit with the most value when parts of items may be taken; solved greedily by value per unit weight.",
+    "definedIn": "greedy-algorithms"
+  },
+  {
+    "term": "interval scheduling",
+    "aliases": [
+      "activity selection"
+    ],
+    "definition": "Choosing the most intervals that don't overlap; solved greedily by earliest end time. Also called activity selection.",
+    "definedIn": "interval-scheduling"
+  },
+  {
+    "term": "Huffman coding",
+    "aliases": [
+      "Huffman code",
+      "Huffman tree"
+    ],
+    "definition": "A prefix-free code built by repeatedly merging the two rarest trees, giving common characters shorter codes.",
+    "definedIn": "huffman-coding"
+  },
+  {
+    "term": "prefix-free code",
+    "aliases": [
+      "prefix code",
+      "prefix-free"
+    ],
+    "definition": "A set of codes where no code is the beginning of another, so bits decode without separators.",
+    "definedIn": "huffman-coding"
+  },
+  {
+    "term": "canonical coin system",
+    "aliases": [
+      "canonical"
+    ],
+    "definition": "A set of coins for which greedy change always gives the fewest coins, such as the euro.",
+    "definedIn": "greedy-change-fails"
+  }
+]
