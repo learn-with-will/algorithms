@@ -182,8 +182,8 @@ _Fastest routes on a weighted map with Dijkstra's algorithm, and Bellman–Ford 
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 17.1 | **Dijkstra's algorithm** | `dijkstras-algorithm` | Hands-on | The fastest bike route to each customer, with minutes on every street: relaxation; Dijkstra with heapq (skipping stale entries); O((V + E) log V). | `single-source-shortest-paths-problem`, `dijkstras-algorithm-with-min-heap` | L20 | ⬜ |
-| 17.2 | **Bellman–Ford** | `bellman-ford` | Hands-on | Why Dijkstra gives a wrong answer once an edge is negative (traced); Bellman–Ford relaxes every edge V − 1 times, O(VE); a round that still improves means a negative cycle. | `why-dijkstra-fails-on-negative-weights`, `bellman-ford-algorithm`, `negative-cycle-detection` | L20 | ⬜ |
+| 17.1 | **Dijkstra's algorithm** | `dijkstras-algorithm` | Hands-on | The fastest bike route to each customer, with minutes on every street: relaxation; Dijkstra with heapq (skipping stale entries); O((V + E) log V). | `single-source-shortest-paths-problem`, `dijkstras-algorithm-with-min-heap` | L20 | ✅ |
+| 17.2 | **Bellman–Ford** | `bellman-ford` | Hands-on | Why Dijkstra gives a wrong answer once an edge is negative (traced); Bellman–Ford relaxes every edge V − 1 times, O(VE); a round that still improves means a negative cycle. | `why-dijkstra-fails-on-negative-weights`, `bellman-ford-algorithm`, `negative-cycle-detection` | L20 | ✅ |
 
 ### 18. Spanning trees
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 49 written.
+**24 chapters, 73 lessons**, 51 written.

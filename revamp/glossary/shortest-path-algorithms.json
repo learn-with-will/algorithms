@@ -1,0 +1,44 @@
+[
+  {
+    "term": "relaxation",
+    "aliases": [
+      "relaxing",
+      "relax"
+    ],
+    "definition": "Updating a vertex's best-known cost when a path through a neighbour is cheaper.",
+    "definedIn": "dijkstras-algorithm"
+  },
+  {
+    "term": "Dijkstra's algorithm",
+    "aliases": [
+      "Dijkstra"
+    ],
+    "definition": "Finds cheapest paths from one start in a graph with non-negative weights, using a priority queue; O((V + E) log V).",
+    "definedIn": "dijkstras-algorithm"
+  },
+  {
+    "term": "shortest path",
+    "aliases": [
+      "shortest paths",
+      "cheapest path"
+    ],
+    "definition": "A path between two vertices with the smallest total weight (or fewest edges, if unweighted).",
+    "definedIn": "dijkstras-algorithm"
+  },
+  {
+    "term": "Bellman–Ford",
+    "aliases": [
+      "Bellman-Ford"
+    ],
+    "definition": "Finds cheapest paths from one start even with negative weights by relaxing every edge V − 1 times; O(VE).",
+    "definedIn": "bellman-ford"
+  },
+  {
+    "term": "negative cycle",
+    "aliases": [
+      "negative cycles"
+    ],
+    "definition": "A cycle whose weights add up to less than zero, so no cheapest path through it exists.",
+    "definedIn": "bellman-ford"
+  }
+]

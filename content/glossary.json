@@ -74,6 +74,14 @@
     "definedIn": "counting-steps"
   },
   {
+    "term": "Bellman–Ford",
+    "aliases": [
+      "Bellman-Ford"
+    ],
+    "definition": "Finds cheapest paths from one start even with negative weights by relaxing every edge V − 1 times; O(VE).",
+    "definedIn": "bellman-ford"
+  },
+  {
     "term": "best case",
     "aliases": [],
     "definition": "The smallest number of steps an algorithm takes on any input of a given size.",
@@ -267,6 +275,14 @@
     ],
     "definition": "collections.deque, a double-ended queue with O(1) adds and removals at both ends.",
     "definedIn": "queues"
+  },
+  {
+    "term": "Dijkstra's algorithm",
+    "aliases": [
+      "Dijkstra"
+    ],
+    "definition": "Finds cheapest paths from one start in a graph with non-negative weights, using a priority queue; O((V + E) log V).",
+    "definedIn": "dijkstras-algorithm"
   },
   {
     "term": "divide and conquer",
@@ -499,6 +515,14 @@
     "definedIn": "monotonic-stacks"
   },
   {
+    "term": "negative cycle",
+    "aliases": [
+      "negative cycles"
+    ],
+    "definition": "A cycle whose weights add up to less than zero, so no cheapest path through it exists.",
+    "definedIn": "bellman-ford"
+  },
+  {
     "term": "node",
     "aliases": [],
     "definition": "A small object in a linked structure that holds one item and links to other nodes.",
@@ -652,6 +676,15 @@
     "definedIn": "arrays"
   },
   {
+    "term": "relaxation",
+    "aliases": [
+      "relaxing",
+      "relax"
+    ],
+    "definition": "Updating a vertex's best-known cost when a path through a neighbour is cheaper.",
+    "definedIn": "dijkstras-algorithm"
+  },
+  {
     "term": "rotation",
     "aliases": [
       "rotations",
@@ -680,6 +713,15 @@
     "aliases": [],
     "definition": "A dummy node that is always present in a linked list, closing it into a ring so no link is ever None.",
     "definedIn": "doubly-linked-lists"
+  },
+  {
+    "term": "shortest path",
+    "aliases": [
+      "shortest paths",
+      "cheapest path"
+    ],
+    "definition": "A path between two vertices with the smallest total weight (or fewest edges, if unweighted).",
+    "definedIn": "dijkstras-algorithm"
   },
   {
     "term": "sift down",

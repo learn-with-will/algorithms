@@ -5655,5 +5655,301 @@
     ],
     "answer": "b",
     "explanation": "The same format as the lesson's prep_order(); a cycle raises CycleError."
+  },
+  {
+    "id": "sp-01",
+    "topic": "shortest-path-algorithms",
+    "lesson": "dijkstras-algorithm",
+    "type": "single-choice",
+    "prompt": "What does \"relaxing\" a street from place p to neighbour n mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "If going through p is faster than n's best-known time, update n's time and parent"
+      },
+      {
+        "id": "b",
+        "text": "Removing the street from the graph"
+      },
+      {
+        "id": "c",
+        "text": "Making the street's weight smaller"
+      },
+      {
+        "id": "d",
+        "text": "Marking n as done"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It's the one update every shortest-path algorithm repeats."
+  },
+  {
+    "id": "sp-02",
+    "topic": "shortest-path-algorithms",
+    "lesson": "dijkstras-algorithm",
+    "type": "single-choice",
+    "prompt": "What does Dijkstra's algorithm use in place of BFS's queue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A stack"
+      },
+      {
+        "id": "b",
+        "text": "A priority queue (heap) ordered by time from the start"
+      },
+      {
+        "id": "c",
+        "text": "A sorted list of streets"
+      },
+      {
+        "id": "d",
+        "text": "Recursion"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It always finishes the closest unfinished place next."
+  },
+  {
+    "id": "sp-03",
+    "topic": "shortest-path-algorithms",
+    "lesson": "dijkstras-algorithm",
+    "type": "single-choice",
+    "prompt": "Why can a place popped from Dijkstra's heap never get a better time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The heap sorts every route"
+      },
+      {
+        "id": "b",
+        "text": "Each place is pushed only once"
+      },
+      {
+        "id": "c",
+        "text": "Any other route passes a place already at least as far, and no street is negative"
+      },
+      {
+        "id": "d",
+        "text": "BFS checked it first"
+      }
+    ],
+    "answer": "c",
+    "explanation": "This is the promise a negative edge breaks."
+  },
+  {
+    "id": "sp-04",
+    "topic": "shortest-path-algorithms",
+    "lesson": "dijkstras-algorithm",
+    "type": "single-choice",
+    "prompt": "What is a \"stale entry\" in the heap?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An entry for an unreachable place"
+      },
+      {
+        "id": "b",
+        "text": "The start place"
+      },
+      {
+        "id": "c",
+        "text": "A street with weight 0"
+      },
+      {
+        "id": "d",
+        "text": "An older, larger time for a place that has since been pushed with a smaller one"
+      }
+    ],
+    "answer": "d",
+    "explanation": "heapq can't lower a time in place, so the old entry is skipped when popped."
+  },
+  {
+    "id": "sp-05",
+    "topic": "shortest-path-algorithms",
+    "lesson": "dijkstras-algorithm",
+    "type": "single-choice",
+    "prompt": "With a binary heap, Dijkstra's algorithm runs in…",
+    "options": [
+      {
+        "id": "a",
+        "text": "O((V + E) log V)"
+      },
+      {
+        "id": "b",
+        "text": "O(V + E)"
+      },
+      {
+        "id": "c",
+        "text": "O(VE)"
+      },
+      {
+        "id": "d",
+        "text": "O(V²) always"
+      }
+    ],
+    "answer": "a",
+    "explanation": "At most E pushes and pops, each O(log V)."
+  },
+  {
+    "id": "sp-06",
+    "topic": "shortest-path-algorithms",
+    "lesson": "dijkstras-algorithm",
+    "type": "single-choice",
+    "prompt": "On the delivery map, BFS reaches eli in 3 streets taking 14 minutes. Dijkstra's route takes…",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 streets and 11 minutes"
+      },
+      {
+        "id": "b",
+        "text": "5 streets and 11 minutes"
+      },
+      {
+        "id": "c",
+        "text": "2 streets and 9 minutes"
+      },
+      {
+        "id": "d",
+        "text": "the same route"
+      }
+    ],
+    "answer": "b",
+    "explanation": "cafe → ben → ana → cai → dee → eli: 2 + 3 + 2 + 1 + 3."
+  },
+  {
+    "id": "sp-07",
+    "topic": "shortest-path-algorithms",
+    "lesson": "bellman-ford",
+    "type": "single-choice",
+    "prompt": "Why does Dijkstra give a wrong cost for ana when the leg ben → ana costs −4?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It crashes on negative numbers"
+      },
+      {
+        "id": "b",
+        "text": "heapq can't store negative numbers"
+      },
+      {
+        "id": "c",
+        "text": "It finishes ana at 2 before it sees the −4 leg, then ignores it"
+      },
+      {
+        "id": "d",
+        "text": "It loops forever"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The true cheapest cost is 1, through ben."
+  },
+  {
+    "id": "sp-08",
+    "topic": "shortest-path-algorithms",
+    "lesson": "bellman-ford",
+    "type": "single-choice",
+    "prompt": "Why are V − 1 rounds of relaxing every edge enough for Bellman–Ford?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each round fixes one place"
+      },
+      {
+        "id": "b",
+        "text": "There are V − 1 negative edges at most"
+      },
+      {
+        "id": "c",
+        "text": "It is a guess that usually works"
+      },
+      {
+        "id": "d",
+        "text": "A cheapest path visits no place twice, so it has at most V − 1 edges"
+      }
+    ],
+    "answer": "d",
+    "explanation": "After round k, every cheapest path with k edges is found."
+  },
+  {
+    "id": "sp-09",
+    "topic": "shortest-path-algorithms",
+    "lesson": "bellman-ford",
+    "type": "single-choice",
+    "prompt": "How does Bellman–Ford detect a negative cycle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "After V − 1 rounds, one more pass still improves some cost"
+      },
+      {
+        "id": "b",
+        "text": "A cost becomes math.inf"
+      },
+      {
+        "id": "c",
+        "text": "The heap becomes empty"
+      },
+      {
+        "id": "d",
+        "text": "Two places have the same cost"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Correct costs can't improve any more; only a negative cycle keeps lowering them."
+  },
+  {
+    "id": "sp-10",
+    "topic": "shortest-path-algorithms",
+    "lesson": "bellman-ford",
+    "type": "match-pair",
+    "prompt": "Match each situation to the right algorithm.",
+    "pairs": [
+      {
+        "left": "Unweighted map, fewest streets",
+        "right": "BFS"
+      },
+      {
+        "left": "Minutes on every street",
+        "right": "Dijkstra"
+      },
+      {
+        "left": "Some legs have negative costs",
+        "right": "Bellman–Ford"
+      },
+      {
+        "left": "Is there any route at all?",
+        "right": "DFS or BFS"
+      }
+    ],
+    "explanation": "Pick the simplest algorithm that is correct for the weights you have."
+  },
+  {
+    "id": "sp-11",
+    "topic": "shortest-path-algorithms",
+    "lesson": "bellman-ford",
+    "type": "single-choice",
+    "prompt": "How fast is Bellman–Ford?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O((V + E) log V)"
+      },
+      {
+        "id": "b",
+        "text": "O(VE)"
+      },
+      {
+        "id": "c",
+        "text": "O(V + E)"
+      },
+      {
+        "id": "d",
+        "text": "O(E log E)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Up to V − 1 rounds over all E edges; the early stop often helps."
   }
 ]
