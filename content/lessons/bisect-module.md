@@ -102,8 +102,8 @@ better (chapter 12).
 
 > **Key idea:** with **`key=`**, bisect compares a field of each item, and `x` is that field's value.
 
-Usually the list holds whole records, sorted by one field. Give `bisect` a key function that pulls
-that field out:
+Usually the list holds whole records, sorted by one field. Give `bisect` a function that pulls that
+field out:
 
 ```python
 # orders.py

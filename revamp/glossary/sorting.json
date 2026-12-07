@@ -1,0 +1,59 @@
+[
+  {
+    "term": "stable sort",
+    "aliases": [
+      "stable",
+      "stability"
+    ],
+    "definition": "A sort that keeps items with equal keys in their original order.",
+    "definedIn": "sorting-in-python"
+  },
+  {
+    "term": "key function",
+    "aliases": [],
+    "definition": "A function passed as key= that turns each item into the value to compare; called once per item.",
+    "definedIn": "sorting-in-python"
+  },
+  {
+    "term": "selection sort",
+    "aliases": [],
+    "definition": "A sort that repeatedly finds the smallest remaining item and swaps it into place; always O(n²) comparisons.",
+    "definedIn": "simple-sorts"
+  },
+  {
+    "term": "bubble sort",
+    "aliases": [],
+    "definition": "A sort that swaps neighbouring items that are out of order until a pass makes no swaps; O(n²).",
+    "definedIn": "simple-sorts"
+  },
+  {
+    "term": "insertion sort",
+    "aliases": [],
+    "definition": "A sort that slides each item left into place among the sorted items before it; O(n²), close to O(n) on nearly sorted data.",
+    "definedIn": "simple-sorts"
+  },
+  {
+    "term": "merge sort",
+    "aliases": [],
+    "definition": "A divide-and-conquer sort: split in half, sort each half, merge; O(n log n), stable, O(n) extra memory.",
+    "definedIn": "merge-sort"
+  },
+  {
+    "term": "divide and conquer",
+    "aliases": [],
+    "definition": "Solving a problem by splitting it into smaller parts, solving each the same way, and combining the answers.",
+    "definedIn": "merge-sort"
+  },
+  {
+    "term": "recurrence",
+    "aliases": [],
+    "definition": "An equation giving an algorithm's time for size n in terms of its time on smaller sizes, such as T(n) = 2T(n/2) + n.",
+    "definedIn": "recurrences"
+  },
+  {
+    "term": "master theorem",
+    "aliases": [],
+    "definition": "A rule that solves recurrences of the form T(n) = a·T(n/b) + f(n) by comparing f(n) with n^(log_b a).",
+    "definedIn": "recurrences"
+  }
+]

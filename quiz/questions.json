@@ -2951,5 +2951,476 @@
     ],
     "answer": "d",
     "explanation": "About log₂ t checks, each O(n)."
+  },
+  {
+    "id": "so-01",
+    "topic": "sorting",
+    "lesson": "sorting-in-python",
+    "type": "single-choice",
+    "prompt": "What does `orders.sort()` return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "None: it sorts the list in place"
+      },
+      {
+        "id": "b",
+        "text": "A new sorted list"
+      },
+      {
+        "id": "c",
+        "text": "The number of items moved"
+      },
+      {
+        "id": "d",
+        "text": "The original list unchanged"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Write `orders.sort()` on its own line, or use `sorted(orders)` for a new list."
+  },
+  {
+    "id": "so-02",
+    "topic": "sorting",
+    "lesson": "sorting-in-python",
+    "type": "single-choice",
+    "prompt": "How many times does Python call the `key=` function when sorting n items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Once per comparison"
+      },
+      {
+        "id": "b",
+        "text": "Once per item: n times"
+      },
+      {
+        "id": "c",
+        "text": "n² times"
+      },
+      {
+        "id": "d",
+        "text": "Only once"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The keys are computed once and then compared."
+  },
+  {
+    "id": "so-03",
+    "topic": "sorting",
+    "lesson": "sorting-in-python",
+    "type": "single-choice",
+    "prompt": "You want status A to Z, and within each status the biggest total first. Which key works?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`lambda o: (o.status, o.total)` with reverse=True"
+      },
+      {
+        "id": "b",
+        "text": "`lambda o: o.total`"
+      },
+      {
+        "id": "c",
+        "text": "`lambda o: (o.status, -o.total)`"
+      },
+      {
+        "id": "d",
+        "text": "`lambda o: -o.status`"
+      }
+    ],
+    "answer": "c",
+    "explanation": "reverse=True would flip both fields; negating the number flips just one."
+  },
+  {
+    "id": "so-04",
+    "topic": "sorting",
+    "lesson": "sorting-in-python",
+    "type": "single-choice",
+    "prompt": "What does it mean that Python's sort is stable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It never raises an error"
+      },
+      {
+        "id": "b",
+        "text": "It always takes the same time"
+      },
+      {
+        "id": "c",
+        "text": "It never changes the input"
+      },
+      {
+        "id": "d",
+        "text": "Items with equal keys keep their original order"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Stability makes sorting in several passes work."
+  },
+  {
+    "id": "so-05",
+    "topic": "sorting",
+    "lesson": "sorting-in-python",
+    "type": "single-choice",
+    "prompt": "You sort in two passes to get \"by status, then by time\". Which pass comes first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By time, the less important field"
+      },
+      {
+        "id": "b",
+        "text": "By status, the more important field"
+      },
+      {
+        "id": "c",
+        "text": "Either order gives the same result"
+      },
+      {
+        "id": "d",
+        "text": "Both at once with reverse=True"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The last pass decides the main order; stability keeps the earlier order for ties."
+  },
+  {
+    "id": "so-06",
+    "topic": "sorting",
+    "lesson": "simple-sorts",
+    "type": "single-choice",
+    "prompt": "How many comparisons does selection sort make on a list of n items that is already sorted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "n − 1"
+      },
+      {
+        "id": "b",
+        "text": "n(n − 1)/2"
+      },
+      {
+        "id": "c",
+        "text": "n log n"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It always scans the rest of the list for the smallest item."
+  },
+  {
+    "id": "so-07",
+    "topic": "sorting",
+    "lesson": "simple-sorts",
+    "type": "single-choice",
+    "prompt": "What is selection sort's one real strength?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "It is fast on nearly sorted data"
+      },
+      {
+        "id": "c",
+        "text": "It makes at most n − 1 swaps"
+      },
+      {
+        "id": "d",
+        "text": "It is stable"
+      }
+    ],
+    "answer": "c",
+    "explanation": "That matters only when writing an item is much dearer than comparing."
+  },
+  {
+    "id": "so-08",
+    "topic": "sorting",
+    "lesson": "simple-sorts",
+    "type": "single-choice",
+    "prompt": "On a list that is already nearly sorted, which simple sort is close to O(n)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selection sort"
+      },
+      {
+        "id": "b",
+        "text": "Bubble sort without the early exit"
+      },
+      {
+        "id": "c",
+        "text": "None of them"
+      },
+      {
+        "id": "d",
+        "text": "Insertion sort"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Each item only moves as far as it needs to; most don't move at all."
+  },
+  {
+    "id": "so-09",
+    "topic": "sorting",
+    "lesson": "simple-sorts",
+    "type": "multiple-choice",
+    "prompt": "Which statements about insertion sort are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It can sort items as they arrive (online)"
+      },
+      {
+        "id": "b",
+        "text": "It is O(n log n) on shuffled data"
+      },
+      {
+        "id": "c",
+        "text": "It is stable when it stops at an equal item"
+      },
+      {
+        "id": "d",
+        "text": "It makes at most n − 1 moves"
+      },
+      {
+        "id": "e",
+        "text": "Python's own sort uses a form of it for short stretches"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "On shuffled data it is O(n²), with about n²/4 comparisons."
+  },
+  {
+    "id": "so-10",
+    "topic": "sorting",
+    "lesson": "merge-sort",
+    "type": "single-choice",
+    "prompt": "Merging two sorted lists with n items in total takes how long?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n²)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Each comparison moves one item into the result."
+  },
+  {
+    "id": "so-11",
+    "topic": "sorting",
+    "lesson": "merge-sort",
+    "type": "ordering",
+    "prompt": "Put the steps of merge sort in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Merge the two sorted halves"
+      },
+      {
+        "id": "s3",
+        "text": "Merge sort each half"
+      },
+      {
+        "id": "s2",
+        "text": "Split the list in half"
+      },
+      {
+        "id": "s1",
+        "text": "If the list has one item, return it"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Divide, conquer each part the same way, then combine."
+  },
+  {
+    "id": "so-12",
+    "topic": "sorting",
+    "lesson": "merge-sort",
+    "type": "single-choice",
+    "prompt": "Why is merge sort stable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It never compares equal items"
+      },
+      {
+        "id": "b",
+        "text": "It sorts in place"
+      },
+      {
+        "id": "c",
+        "text": "On a tie, merge takes the item from the left list, which came first"
+      },
+      {
+        "id": "d",
+        "text": "It uses Python's sorted() inside"
+      }
+    ],
+    "answer": "c",
+    "explanation": "With < instead of <=, right items would jump ahead and stability would be lost."
+  },
+  {
+    "id": "so-13",
+    "topic": "sorting",
+    "lesson": "merge-sort",
+    "type": "single-choice",
+    "prompt": "What is merge sort's main cost compared with insertion sort?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n²) time on sorted data"
+      },
+      {
+        "id": "b",
+        "text": "It is not stable"
+      },
+      {
+        "id": "c",
+        "text": "It cannot sort numbers"
+      },
+      {
+        "id": "d",
+        "text": "O(n) extra memory for the merged lists"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Its time is O(n log n) in every case."
+  },
+  {
+    "id": "so-14",
+    "topic": "sorting",
+    "lesson": "recurrences",
+    "type": "single-choice",
+    "prompt": "Which recurrence describes merge sort?",
+    "options": [
+      {
+        "id": "a",
+        "text": "T(n) = 2T(n/2) + n"
+      },
+      {
+        "id": "b",
+        "text": "T(n) = T(n/2) + 1"
+      },
+      {
+        "id": "c",
+        "text": "T(n) = T(n − 1) + n"
+      },
+      {
+        "id": "d",
+        "text": "T(n) = 2T(n − 1) + 1"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Two calls on halves plus a linear merge."
+  },
+  {
+    "id": "so-15",
+    "topic": "sorting",
+    "lesson": "recurrences",
+    "type": "single-choice",
+    "prompt": "In the recursion tree for T(n) = 2T(n/2) + n, what does each level add up to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "n/2"
+      },
+      {
+        "id": "b",
+        "text": "n"
+      },
+      {
+        "id": "c",
+        "text": "log n"
+      },
+      {
+        "id": "d",
+        "text": "n²"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Level k has 2ᵏ calls of size n/2ᵏ, and there are about log₂ n levels."
+  },
+  {
+    "id": "so-16",
+    "topic": "sorting",
+    "lesson": "recurrences",
+    "type": "match-pair",
+    "prompt": "Match each recurrence to its solution.",
+    "pairs": [
+      {
+        "left": "T(n) = T(n/2) + 1",
+        "right": "O(log n)"
+      },
+      {
+        "left": "T(n) = 2T(n/2) + n",
+        "right": "O(n log n)"
+      },
+      {
+        "left": "T(n) = T(n − 1) + n",
+        "right": "O(n²)"
+      },
+      {
+        "left": "T(n) = 4T(n/2) + n",
+        "right": "O(n²), leaves win"
+      }
+    ],
+    "explanation": "The first two are ties in the master theorem; the third needs the tree; the fourth is a \"leaves win\" case."
+  },
+  {
+    "id": "so-17",
+    "topic": "sorting",
+    "lesson": "recurrences",
+    "type": "single-choice",
+    "prompt": "Why can't the master theorem solve T(n) = T(n − 1) + n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It has no base case"
+      },
+      {
+        "id": "b",
+        "text": "a is 1"
+      },
+      {
+        "id": "c",
+        "text": "The size shrinks by subtraction, not by dividing by b"
+      },
+      {
+        "id": "d",
+        "text": "f(n) is zero"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Draw the tree: n + (n − 1) + … + 1 is about n²/2."
   }
 ]

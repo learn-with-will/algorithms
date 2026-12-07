@@ -98,10 +98,10 @@ _Sorting in Python, the simple quadratic sorts, merge sort, and the recurrences 
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 9.1 | **Sorting in Python** | `sorting-in-python` | Hands-on | sorted() vs list.sort(); key= and reverse=; sorting by several fields; stability (by time, then by status); in place vs a new list. | `sorting-stability-explained`, `in-place-sorting-trade-offs` | L8 | ⬜ |
-| 9.2 | **Simple sorts** | `simple-sorts` | Hands-on | Selection sort (fewest swaps), bubble sort (and why nobody uses it), insertion sort (fast on nearly sorted data, used inside real sorts); O(n²) shown by counting comparisons. | `bubble-sort-mechanics`, `selection-sort-and-write-minimization`, `insertion-sort-and-online-processing` | L8 | ⬜ |
-| 9.3 | **Merge sort** | `merge-sort` | Hands-on | Merging two branches' sorted sales lists in O(n); divide and conquer; O(n log n) from the recursion tree; stable; the extra O(n) memory. | `divide-and-conquer-paradigm`, `merge-step-mechanics`, `merge-sort-implementation`, `merge-sort-space-trade-off` | L10 | ⬜ |
-| 9.4 | **Recurrences** | `recurrences` | Concept | Running time written as T(n) = 2T(n/2) + n; solving it with a recursion tree; the master theorem's three cases in plain words (leaves win, levels tie, root wins) and when it doesn't apply. | `divide-and-conquer-recurrence`, `master-theorem-for-divide-and-conquer` | L7, L10 | ⬜ |
+| 9.1 | **Sorting in Python** | `sorting-in-python` | Hands-on | sorted() vs list.sort(); key= and reverse=; sorting by several fields; stability (by time, then by status); in place vs a new list. | `sorting-stability-explained`, `in-place-sorting-trade-offs` | L8 | ✅ |
+| 9.2 | **Simple sorts** | `simple-sorts` | Hands-on | Selection sort (fewest swaps), bubble sort (and why nobody uses it), insertion sort (fast on nearly sorted data, used inside real sorts); O(n²) shown by counting comparisons. | `bubble-sort-mechanics`, `selection-sort-and-write-minimization`, `insertion-sort-and-online-processing` | L8 | ✅ |
+| 9.3 | **Merge sort** | `merge-sort` | Hands-on | Merging two branches' sorted sales lists in O(n); divide and conquer; O(n log n) from the recursion tree; stable; the extra O(n) memory. | `divide-and-conquer-paradigm`, `merge-step-mechanics`, `merge-sort-implementation`, `merge-sort-space-trade-off` | L10 | ✅ |
+| 9.4 | **Recurrences** | `recurrences` | Concept | Running time written as T(n) = 2T(n/2) + n; solving it with a recursion tree; the master theorem's three cases in plain words (leaves win, levels tie, root wins) and when it doesn't apply. | `divide-and-conquer-recurrence`, `master-theorem-for-divide-and-conquer` | L7, L10 | ✅ |
 
 ### 10. Quicksort
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 25 written.
+**24 chapters, 73 lessons**, 29 written.

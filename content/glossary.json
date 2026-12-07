@@ -92,6 +92,12 @@
     "definedIn": "bisect-module"
   },
   {
+    "term": "bubble sort",
+    "aliases": [],
+    "definition": "A sort that swaps neighbouring items that are out of order until a pass makes no swaps; O(n²).",
+    "definedIn": "simple-sorts"
+  },
+  {
     "term": "bucket",
     "aliases": [],
     "definition": "One slot of a hash table, chosen by the key's hash modulo the number of slots.",
@@ -144,6 +150,12 @@
     ],
     "definition": "collections.deque, a double-ended queue with O(1) adds and removals at both ends.",
     "definedIn": "queues"
+  },
+  {
+    "term": "divide and conquer",
+    "aliases": [],
+    "definition": "Solving a problem by splitting it into smaller parts, solving each the same way, and combining the answers.",
+    "definedIn": "merge-sort"
   },
   {
     "term": "doubly linked list",
@@ -222,10 +234,22 @@
     "definedIn": "growth-rates"
   },
   {
+    "term": "insertion sort",
+    "aliases": [],
+    "definition": "A sort that slides each item left into place among the sorted items before it; O(n²), close to O(n) on nearly sorted data.",
+    "definedIn": "simple-sorts"
+  },
+  {
     "term": "instance",
     "aliases": [],
     "definition": "One particular input to a problem, such as one list and one name to look for.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "key function",
+    "aliases": [],
+    "definition": "A function passed as key= that turns each item into the value to compare; called once per item.",
+    "definedIn": "sorting-in-python"
   },
   {
     "term": "linear search",
@@ -263,6 +287,18 @@
     ],
     "definition": "A statement that is true at the top of every pass of a loop and explains why the loop gives the right result.",
     "definedIn": "correctness"
+  },
+  {
+    "term": "master theorem",
+    "aliases": [],
+    "definition": "A rule that solves recurrences of the form T(n) = a·T(n/b) + f(n) by comparing f(n) with n^(log_b a).",
+    "definedIn": "recurrences"
+  },
+  {
+    "term": "merge sort",
+    "aliases": [],
+    "definition": "A divide-and-conquer sort: split in half, sort each half, merge; O(n log n), stable, O(n) extra memory.",
+    "definedIn": "merge-sort"
   },
   {
     "term": "monotonic stack",
@@ -338,6 +374,12 @@
     "definedIn": "queues"
   },
   {
+    "term": "recurrence",
+    "aliases": [],
+    "definition": "An equation giving an algorithm's time for size n in terms of its time on smaller sizes, such as T(n) = 2T(n/2) + n.",
+    "definedIn": "recurrences"
+  },
+  {
     "term": "recursion",
     "aliases": [
       "recursive"
@@ -368,6 +410,12 @@
     "definedIn": "arrays"
   },
   {
+    "term": "selection sort",
+    "aliases": [],
+    "definition": "A sort that repeatedly finds the smallest remaining item and swaps it into place; always O(n²) comparisons.",
+    "definedIn": "simple-sorts"
+  },
+  {
     "term": "sentinel node",
     "aliases": [],
     "definition": "A dummy node that is always present in a linked list, closing it into a ring so no link is ever None.",
@@ -392,6 +440,15 @@
     ],
     "definition": "How the extra memory an algorithm needs grows with the input size, written in Big-O.",
     "definedIn": "growth-rates"
+  },
+  {
+    "term": "stable sort",
+    "aliases": [
+      "stable",
+      "stability"
+    ],
+    "definition": "A sort that keeps items with equal keys in their original order.",
+    "definedIn": "sorting-in-python"
   },
   {
     "term": "stack",
