@@ -271,4 +271,4 @@ straight to its slot, and compares once: Python only calls `__eq__` when the sto
 - Counting comparisons proves the growth rates: n for the list, 1 for the dict.
 
 **You now know how to choose and combine the basic structures, and Track 1 is done.** Next,
-lesson 8.1 starts Track 2 with binary search: finding things fast in sorted data.
+lesson 8.1 starts Track 2 by finding things fast in sorted data.

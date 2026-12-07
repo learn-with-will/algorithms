@@ -70,6 +70,28 @@
     "definedIn": "big-o-notation"
   },
   {
+    "term": "binary search",
+    "aliases": [],
+    "definition": "Searching a sorted list by checking the middle and discarding the half that cannot hold the target; O(log n).",
+    "definedIn": "binary-search"
+  },
+  {
+    "term": "binary search on answers",
+    "aliases": [],
+    "definition": "Finding the best value of something by binary searching over candidate values with a yes/no check that flips only once.",
+    "definedIn": "binary-search-on-answers"
+  },
+  {
+    "term": "bisect",
+    "aliases": [
+      "bisect_left",
+      "bisect_right",
+      "insort"
+    ],
+    "definition": "Python's standard-library module for binary search: bisect_left, bisect_right and insort.",
+    "definedIn": "bisect-module"
+  },
+  {
     "term": "bucket",
     "aliases": [],
     "definition": "One slot of a hash table, chosen by the key's hash modulo the number of slots.",
@@ -253,6 +275,14 @@
     "aliases": [],
     "definition": "A small object in a linked structure that holds one item and links to other nodes.",
     "definedIn": "linked-lists"
+  },
+  {
+    "term": "off-by-one error",
+    "aliases": [
+      "off-by-one"
+    ],
+    "definition": "A bug where a boundary, index or count is one place wrong.",
+    "definedIn": "endless-binary-search"
   },
   {
     "term": "open addressing",

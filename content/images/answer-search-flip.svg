@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>Limits from 14 to 25 minutes. For 14 to 17 the check says no, four baristas are needed. From 18 upwards it says yes, three are enough. The first yes, 18, is the answer.</title>
+  <rect x="0.5" y="0.5" width="559" height="209" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">Is the limit enough for 3 baristas?</text>
+  <text x="24" y="92.0" font-size="12" font-weight="700" fill="#78716c">limit</text>
+  <rect x="80" y="68" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="97.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">14</text>
+  <rect x="118" y="68" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="135.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">15</text>
+  <rect x="156" y="68" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="173.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">16</text>
+  <rect x="194" y="68" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="211.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">17</text>
+  <rect x="232" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="249.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">18</text>
+  <rect x="270" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="287.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">19</text>
+  <rect x="308" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="325.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">20</text>
+  <rect x="346" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="363.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">21</text>
+  <rect x="384" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="401.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">22</text>
+  <rect x="422" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="439.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">23</text>
+  <rect x="460" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="477.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">24</text>
+  <rect x="498" y="68" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="515.0" y="92.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">25</text>
+  <text x="249.0" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">answer</text>
+  <text x="24" y="152.0" font-size="12" font-weight="700" fill="#78716c">needed</text>
+  <rect x="80" y="128" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="97.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">4</text>
+  <rect x="118" y="128" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="135.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">4</text>
+  <rect x="156" y="128" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="173.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">4</text>
+  <rect x="194" y="128" width="34" height="38" rx="6" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/>
+  <text x="211.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#9f1239" font-family="ui-monospace, Consolas, monospace">4</text>
+  <rect x="232" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="249.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="270" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="287.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="308" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="325.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="346" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="363.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="384" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="401.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="422" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="439.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="460" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="477.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <rect x="498" y="128" width="34" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="515.0" y="152.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#166534" font-family="ui-monospace, Consolas, monospace">3</text>
+  <text x="80" y="185" font-size="13" fill="#78716c">Red: more than 3 baristas needed. Green: 3 are enough. It flips once.</text>
+</svg>

@@ -1,0 +1,448 @@
+[
+  {
+    "id": "bs-01",
+    "topic": "searching",
+    "lesson": "binary-search",
+    "type": "single-choice",
+    "prompt": "What must be true of a list before you binary search it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It must be sorted"
+      },
+      {
+        "id": "b",
+        "text": "It must have an even length"
+      },
+      {
+        "id": "c",
+        "text": "It must contain no duplicates"
+      },
+      {
+        "id": "d",
+        "text": "It must be a tuple"
+      }
+    ],
+    "answer": "a",
+    "explanation": "On unsorted data binary search silently gives wrong answers."
+  },
+  {
+    "id": "bs-02",
+    "topic": "searching",
+    "lesson": "binary-search",
+    "type": "single-choice",
+    "prompt": "About how many comparisons does binary search need for 1,000,000 sorted items in the worst case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,000"
+      },
+      {
+        "id": "b",
+        "text": "20"
+      },
+      {
+        "id": "c",
+        "text": "1,000,000"
+      },
+      {
+        "id": "d",
+        "text": "500,000"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Each step halves the range: log₂ 1,000,000 is about 20."
+  },
+  {
+    "id": "bs-03",
+    "topic": "searching",
+    "lesson": "binary-search",
+    "type": "single-choice",
+    "prompt": "The middle price is smaller than the target. What does the closed-style search do next?",
+    "options": [
+      {
+        "id": "a",
+        "text": "high = mid - 1"
+      },
+      {
+        "id": "b",
+        "text": "low = mid"
+      },
+      {
+        "id": "c",
+        "text": "low = mid + 1"
+      },
+      {
+        "id": "d",
+        "text": "Return None"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Everything up to and including mid is too small, so the target can only be to the right."
+  },
+  {
+    "id": "bs-04",
+    "topic": "searching",
+    "lesson": "binary-search",
+    "type": "fill-blank",
+    "prompt": "Binary search takes O(log ______) steps on n items. (one letter)",
+    "answer": [
+      "n"
+    ],
+    "explanation": "Halving n items until one is left takes about log₂ n steps."
+  },
+  {
+    "id": "bs-05",
+    "topic": "searching",
+    "lesson": "binary-search",
+    "type": "single-choice",
+    "prompt": "What is the loop invariant of binary search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "low is always 0"
+      },
+      {
+        "id": "b",
+        "text": "mid always holds the target"
+      },
+      {
+        "id": "c",
+        "text": "The list gets sorted as it goes"
+      },
+      {
+        "id": "d",
+        "text": "If the target is in the list, it lies between low and high"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Every move of low or high must keep this true."
+  },
+  {
+    "id": "bs-06",
+    "topic": "searching",
+    "lesson": "endless-binary-search",
+    "type": "single-choice",
+    "prompt": "With `while low < high` and `low = mid`, the range is low=13, high=14. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "mid is 13 every time, so the loop never ends"
+      },
+      {
+        "id": "b",
+        "text": "It returns 13"
+      },
+      {
+        "id": "c",
+        "text": "It returns None"
+      },
+      {
+        "id": "d",
+        "text": "It raises IndexError"
+      }
+    ],
+    "answer": "a",
+    "explanation": "low = mid leaves the range unchanged when high is low + 1."
+  },
+  {
+    "id": "bs-07",
+    "topic": "searching",
+    "lesson": "endless-binary-search",
+    "type": "single-choice",
+    "prompt": "Why does `while low < high` with an inclusive high miss some targets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It checks every item twice"
+      },
+      {
+        "id": "b",
+        "text": "It stops when one candidate is left, without checking it"
+      },
+      {
+        "id": "c",
+        "text": "It runs off the end of the list"
+      },
+      {
+        "id": "d",
+        "text": "It only works on even lengths"
+      }
+    ],
+    "answer": "b",
+    "explanation": "With inclusive bounds the loop must run while low <= high."
+  },
+  {
+    "id": "bs-08",
+    "topic": "searching",
+    "lesson": "endless-binary-search",
+    "type": "multiple-choice",
+    "prompt": "Which pairs make a correct binary search? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "high = len - 1, while low <= high, high = mid - 1"
+      },
+      {
+        "id": "b",
+        "text": "high = len - 1, while low < high, low = mid"
+      },
+      {
+        "id": "c",
+        "text": "high = len, while low < high, high = mid"
+      },
+      {
+        "id": "d",
+        "text": "high = len, while low <= high, high = mid"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Pick closed or half-open bounds and make the loop test and both moves agree."
+  },
+  {
+    "id": "bs-09",
+    "topic": "searching",
+    "lesson": "endless-binary-search",
+    "type": "single-choice",
+    "prompt": "Which test is most likely to catch an off-by-one bug in binary search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Search for the middle item of one long list"
+      },
+      {
+        "id": "b",
+        "text": "Search for one random item"
+      },
+      {
+        "id": "c",
+        "text": "Time the search on a large list"
+      },
+      {
+        "id": "d",
+        "text": "Search for every item and every gap, in lists of many small lengths including empty"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Off-by-one bugs live at the boundaries, so test all of them."
+  },
+  {
+    "id": "bs-10",
+    "topic": "searching",
+    "lesson": "bisect-module",
+    "type": "single-choice",
+    "prompt": "`times = [\"09:40\", \"10:00\", \"10:00\", \"10:25\"]`. What is `bisect_left(times, \"10:00\")`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "2"
+      },
+      {
+        "id": "c",
+        "text": "3"
+      },
+      {
+        "id": "d",
+        "text": "0"
+      }
+    ],
+    "answer": "a",
+    "explanation": "bisect_left returns the first position whose item is at least \"10:00\"."
+  },
+  {
+    "id": "bs-11",
+    "topic": "searching",
+    "lesson": "bisect-module",
+    "type": "single-choice",
+    "prompt": "Same list. What is `bisect_right(times, \"10:00\")`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "3"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "bisect_right returns the first position whose item is more than \"10:00\"."
+  },
+  {
+    "id": "bs-12",
+    "topic": "searching",
+    "lesson": "bisect-module",
+    "type": "single-choice",
+    "prompt": "Why is building a large sorted list with repeated `insort` slow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "bisect is O(n)"
+      },
+      {
+        "id": "b",
+        "text": "insort sorts the whole list each time"
+      },
+      {
+        "id": "c",
+        "text": "Each insert shifts later items: O(n) per insert, O(n²) in all"
+      },
+      {
+        "id": "d",
+        "text": "insort only works on small lists"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The search is O(log n), but list.insert still moves items. Append everything and sort once."
+  },
+  {
+    "id": "bs-13",
+    "topic": "searching",
+    "lesson": "bisect-module",
+    "type": "single-choice",
+    "prompt": "Tiers start at 100, 500 and 1000 points. Which call gives the tier index so that exactly 100 points counts as bronze?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`bisect_left(THRESHOLDS, points)`"
+      },
+      {
+        "id": "b",
+        "text": "`THRESHOLDS.index(points)`"
+      },
+      {
+        "id": "c",
+        "text": "`insort(THRESHOLDS, points)`"
+      },
+      {
+        "id": "d",
+        "text": "`bisect_right(THRESHOLDS, points)`"
+      }
+    ],
+    "answer": "d",
+    "explanation": "bisect_right puts a value equal to a threshold after it."
+  },
+  {
+    "id": "bs-14",
+    "topic": "searching",
+    "lesson": "bisect-module",
+    "type": "single-choice",
+    "prompt": "With `key=lambda o: o.time`, what do you pass as x to `bisect_left`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A time value, such as \"10:00\""
+      },
+      {
+        "id": "b",
+        "text": "A whole Order"
+      },
+      {
+        "id": "c",
+        "text": "The list index"
+      },
+      {
+        "id": "d",
+        "text": "The key function again"
+      }
+    ],
+    "answer": "a",
+    "explanation": "bisect_left compares x with key(item); insort, in contrast, applies the key to the new item."
+  },
+  {
+    "id": "bs-15",
+    "topic": "searching",
+    "lesson": "binary-search-on-answers",
+    "type": "single-choice",
+    "prompt": "What property must a yes/no check have for binary search on answers to work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It must take O(1) time"
+      },
+      {
+        "id": "b",
+        "text": "Once the answer is yes, it stays yes for every bigger candidate"
+      },
+      {
+        "id": "c",
+        "text": "It must return a number"
+      },
+      {
+        "id": "d",
+        "text": "It must be recursive"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The answers form a run of no then a run of yes, and binary search finds the boundary."
+  },
+  {
+    "id": "bs-16",
+    "topic": "searching",
+    "lesson": "binary-search-on-answers",
+    "type": "single-choice",
+    "prompt": "For the rush, why are the bounds the longest ticket and the sum of all tickets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They are the first and last tickets"
+      },
+      {
+        "id": "b",
+        "text": "They make the search O(1)"
+      },
+      {
+        "id": "c",
+        "text": "No split can beat the longest ticket, and one barista doing everything always works"
+      },
+      {
+        "id": "d",
+        "text": "Python requires integer bounds"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The answer must lie between a surely-too-small-or-just-enough low and a surely-enough high."
+  },
+  {
+    "id": "bs-17",
+    "topic": "searching",
+    "lesson": "binary-search-on-answers",
+    "type": "single-choice",
+    "prompt": "The check costs O(n) and the answer lies in a range of size t. What does the whole search cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n t)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n²)"
+      },
+      {
+        "id": "d",
+        "text": "O(n log t)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "About log₂ t checks, each O(n)."
+  }
+]

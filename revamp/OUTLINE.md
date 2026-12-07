@@ -87,10 +87,10 @@ _Binary search, the bugs it is famous for, Python's bisect module and searching 
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 8.1 | **Binary search** | `binary-search` | Hands-on | Finding a price among 1,000 sorted ones by halving: low, high, mid and the invariant; O(log n) (10 steps for 1,000, 20 for 1,000,000); an array strip for each step. | `binary-search-algorithm` | L9 | ⬜ |
-| 8.2 | **A binary search that never ends** | `endless-binary-search` | Fix it | low = mid loops forever; < vs <= misses the last item; the fix: pick one invariant and keep it; test every position and every gap. | `binary-search-off-by-one-traps` | L9 | ⬜ |
-| 8.3 | **The bisect module** | `bisect-module` | Hands-on | bisect_left vs bisect_right (the first order at or after 10:00), insort to keep a list sorted (and its O(n) insert), the key= parameter. | `python-bisect-module` | L9 | ⬜ |
-| 8.4 | **Binary search on answers** | `binary-search-on-answers` | Hands-on | The fewest baristas who finish the morning rush by 9:00: search the answer and test "is k enough?"; when it works (the yes/no flips only once). | `binary-search-on-answer-spaces` | L9 | ⬜ |
+| 8.1 | **Binary search** | `binary-search` | Hands-on | Finding a price among 1,000 sorted ones by halving: low, high, mid and the invariant; O(log n) (10 steps for 1,000, 20 for 1,000,000); an array strip for each step. | `binary-search-algorithm` | L9 | ✅ |
+| 8.2 | **A binary search that never ends** | `endless-binary-search` | Fix it | low = mid loops forever; < vs <= misses the last item; the fix: pick one invariant and keep it; test every position and every gap. | `binary-search-off-by-one-traps` | L9 | ✅ |
+| 8.3 | **The bisect module** | `bisect-module` | Hands-on | bisect_left vs bisect_right (the first order at or after 10:00), insort to keep a list sorted (and its O(n) insert), the key= parameter. | `python-bisect-module` | L9 | ✅ |
+| 8.4 | **Binary search on answers** | `binary-search-on-answers` | Hands-on | The fewest baristas who finish the morning rush by 9:00: search the answer and test "is k enough?"; when it works (the yes/no flips only once). | `binary-search-on-answer-spaces` | L9 | ✅ |
 
 ### 9. Sorting
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 21 written.
+**24 chapters, 73 lessons**, 25 written.

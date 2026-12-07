@@ -151,7 +151,7 @@ Check your work: the busiest hour starts at 8:30, with 37 orders.
 ## Common mistakes
 
 - **Two pointers on unsorted data.** Sort first, or use a set or dict instead.
-- **Off-by-one at the window's edges.** The slot leaving the window is `sales[i - k]`, not
+- **The wrong index at the window's edges.** The slot leaving the window is `sales[i - k]`, not
   `sales[i - k + 1]`. Test every k against the slow version.
 - **Re-summing the window with `sum()` inside the loop.** That brings back O(n · k).
 
