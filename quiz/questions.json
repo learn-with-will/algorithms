@@ -5327,5 +5327,333 @@
     ],
     "answer": "d",
     "explanation": "4 times the orders, squared, is 16 times the work."
+  },
+  {
+    "id": "gb-01",
+    "topic": "graph-basics",
+    "lesson": "graphs",
+    "type": "match-pair",
+    "prompt": "Match each graph word to the delivery map.",
+    "pairs": [
+      {
+        "left": "Vertex",
+        "right": "A place, such as ana"
+      },
+      {
+        "left": "Edge",
+        "right": "A street between two places"
+      },
+      {
+        "left": "Weight",
+        "right": "The minutes a street takes"
+      },
+      {
+        "left": "Cycle",
+        "right": "cafe → ana → ben → cafe"
+      }
+    ],
+    "explanation": "An undirected graph's edges go both ways, like two-way streets."
+  },
+  {
+    "id": "gb-02",
+    "topic": "graph-basics",
+    "lesson": "graphs",
+    "type": "single-choice",
+    "prompt": "How much memory does an adjacency matrix need for V vertices and E edges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(V²)"
+      },
+      {
+        "id": "b",
+        "text": "O(V + E)"
+      },
+      {
+        "id": "c",
+        "text": "O(E)"
+      },
+      {
+        "id": "d",
+        "text": "O(V log V)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "It has a cell for every pair, even when most pairs aren't connected."
+  },
+  {
+    "id": "gb-03",
+    "topic": "graph-basics",
+    "lesson": "graphs",
+    "type": "single-choice",
+    "prompt": "Why is an adjacency list the usual choice for a street map?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes edge checks faster than a matrix"
+      },
+      {
+        "id": "b",
+        "text": "The map is sparse: each place touches only a few streets"
+      },
+      {
+        "id": "c",
+        "text": "Matrices can't store weights"
+      },
+      {
+        "id": "d",
+        "text": "Lists keep places sorted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Memory O(V + E), and listing a place's neighbours costs only their number."
+  },
+  {
+    "id": "gb-04",
+    "topic": "graph-basics",
+    "lesson": "breadth-first-search",
+    "type": "single-choice",
+    "prompt": "What data structure makes BFS visit places level by level?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A stack"
+      },
+      {
+        "id": "b",
+        "text": "A heap"
+      },
+      {
+        "id": "c",
+        "text": "A queue"
+      },
+      {
+        "id": "d",
+        "text": "A sorted list"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Places found first are explored first, so every place at distance d comes before d + 1."
+  },
+  {
+    "id": "gb-05",
+    "topic": "graph-basics",
+    "lesson": "breadth-first-search",
+    "type": "single-choice",
+    "prompt": "When should BFS mark a place as seen?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When it leaves the queue"
+      },
+      {
+        "id": "b",
+        "text": "After the search finishes"
+      },
+      {
+        "id": "c",
+        "text": "Never; the queue is enough"
+      },
+      {
+        "id": "d",
+        "text": "When it is added to the queue"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Marking on removal lets the same place join the queue several times."
+  },
+  {
+    "id": "gb-06",
+    "topic": "graph-basics",
+    "lesson": "breadth-first-search",
+    "type": "single-choice",
+    "prompt": "BFS from the cafe routes the rider to ana by the direct 7-minute street, though cafe → ben → ana takes 5. Why?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BFS counts streets, not minutes"
+      },
+      {
+        "id": "b",
+        "text": "BFS has a bug on cycles"
+      },
+      {
+        "id": "c",
+        "text": "The direct street was added first"
+      },
+      {
+        "id": "d",
+        "text": "BFS always prefers short names"
+      }
+    ],
+    "answer": "a",
+    "explanation": "For weighted graphs, use Dijkstra's algorithm (lesson 17.1)."
+  },
+  {
+    "id": "gb-07",
+    "topic": "graph-basics",
+    "lesson": "depth-first-search",
+    "type": "single-choice",
+    "prompt": "What is the only difference between BFS and the stack version of DFS?",
+    "options": [
+      {
+        "id": "a",
+        "text": "DFS needs weights"
+      },
+      {
+        "id": "b",
+        "text": "DFS takes the newest waiting place, BFS the oldest"
+      },
+      {
+        "id": "c",
+        "text": "BFS cannot handle cycles"
+      },
+      {
+        "id": "d",
+        "text": "DFS is O(V²)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Stack: last in, first out. Queue: first in, first out."
+  },
+  {
+    "id": "gb-08",
+    "topic": "graph-basics",
+    "lesson": "depth-first-search",
+    "type": "single-choice",
+    "prompt": "How do you split a graph into connected parts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Run BFS once from the first place"
+      },
+      {
+        "id": "b",
+        "text": "Sort the places by name"
+      },
+      {
+        "id": "c",
+        "text": "Start a new search from each place no earlier search reached"
+      },
+      {
+        "id": "d",
+        "text": "Delete every cycle"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Each search collects exactly one part; all of them together take O(V + E)."
+  },
+  {
+    "id": "gb-09",
+    "topic": "graph-basics",
+    "lesson": "depth-first-search",
+    "type": "single-choice",
+    "prompt": "In an undirected graph, when does DFS know it has found a cycle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It meets any seen neighbour"
+      },
+      {
+        "id": "b",
+        "text": "It reaches a dead end"
+      },
+      {
+        "id": "c",
+        "text": "The recursion goes deeper than 1000"
+      },
+      {
+        "id": "d",
+        "text": "It meets a seen neighbour that isn't the place it just came from"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The place it came from is seen too, but that's just the same street walked back."
+  },
+  {
+    "id": "gb-10",
+    "topic": "graph-basics",
+    "lesson": "topological-sort",
+    "type": "ordering",
+    "prompt": "Put the steps of Kahn's algorithm in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Reduce the count of each step it unlocks, queueing any that reach 0"
+      },
+      {
+        "id": "s3",
+        "text": "Take a step from the queue and add it to the order"
+      },
+      {
+        "id": "s2",
+        "text": "Queue every step waiting on nothing"
+      },
+      {
+        "id": "s1",
+        "text": "Count how many steps each step is waiting on"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Repeat the last two until the queue is empty; leftovers mean a cycle."
+  },
+  {
+    "id": "gb-11",
+    "topic": "graph-basics",
+    "lesson": "topological-sort",
+    "type": "single-choice",
+    "prompt": "Kahn's algorithm ends with 5 steps in its order, but there were 7. What does that mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The 2 missing steps are stuck in a cycle"
+      },
+      {
+        "id": "b",
+        "text": "The order is still valid"
+      },
+      {
+        "id": "c",
+        "text": "Two steps were duplicates"
+      },
+      {
+        "id": "d",
+        "text": "The queue was too small"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Steps in a cycle each wait on another, so none reaches 0."
+  },
+  {
+    "id": "gb-12",
+    "topic": "graph-basics",
+    "lesson": "topological-sort",
+    "type": "single-choice",
+    "prompt": "What does `graphlib.TopologicalSorter` expect for each step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The steps that come after it"
+      },
+      {
+        "id": "b",
+        "text": "The steps that must come before it"
+      },
+      {
+        "id": "c",
+        "text": "Its position in the order"
+      },
+      {
+        "id": "d",
+        "text": "A weight in minutes"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The same format as the lesson's prep_order(); a cycle raises CycleError."
   }
 ]

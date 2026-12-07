@@ -171,10 +171,10 @@ _Graphs and how to store them, breadth-first and depth-first search, and topolog
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 16.1 | **Graphs** | `graphs` | Hands-on | The café's delivery area as a graph: vertices, edges, directed, weighted; adjacency list (a dict of lists) vs adjacency matrix, with their memory and speed costs. | `adjacency-matrix-vs-adjacency-list` | L15 | ⬜ |
-| 16.2 | **Breadth-first search** | `breadth-first-search` | Hands-on | Visiting the map level by level with a deque; the fewest streets from the café to every customer; rebuilding the route from parent links. | `breadth-first-search-bfs`, `unweighted-shortest-paths-with-bfs` | L15 | ⬜ |
-| 16.3 | **Depth-first search** | `depth-first-search` | Hands-on | Going as deep as possible, with recursion or a stack; the connected parts of the map; finding a cycle. | `depth-first-search-dfs`, `cycle-detection-and-connectivity` | L15 | ⬜ |
-| 16.4 | **Topological sort** | `topological-sort` | Hands-on | A catering order's prep steps (grind before brew, bake before slice): an order that respects every arrow; Kahn's algorithm; a cycle means no valid order; graphlib.TopologicalSorter. | *(new)* |  | ⬜ |
+| 16.1 | **Graphs** | `graphs` | Hands-on | The café's delivery area as a graph: vertices, edges, directed, weighted; adjacency list (a dict of lists) vs adjacency matrix, with their memory and speed costs. | `adjacency-matrix-vs-adjacency-list` | L15 | ✅ |
+| 16.2 | **Breadth-first search** | `breadth-first-search` | Hands-on | Visiting the map level by level with a deque; the fewest streets from the café to every customer; rebuilding the route from parent links. | `breadth-first-search-bfs`, `unweighted-shortest-paths-with-bfs` | L15 | ✅ |
+| 16.3 | **Depth-first search** | `depth-first-search` | Hands-on | Going as deep as possible, with recursion or a stack; the connected parts of the map; finding a cycle. | `depth-first-search-dfs`, `cycle-detection-and-connectivity` | L15 | ✅ |
+| 16.4 | **Topological sort** | `topological-sort` | Hands-on | A catering order's prep steps (grind before brew, bake before slice): an order that respects every arrow; Kahn's algorithm; a cycle means no valid order; graphlib.TopologicalSorter. | *(new)* |  | ✅ |
 
 ### 17. Shortest paths
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 45 written.
+**24 chapters, 73 lessons**, 49 written.

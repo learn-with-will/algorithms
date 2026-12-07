@@ -1,0 +1,77 @@
+[
+  {
+    "term": "graph",
+    "aliases": [
+      "graphs"
+    ],
+    "definition": "Vertices joined by edges, which may be directed and may carry weights.",
+    "definedIn": "graphs"
+  },
+  {
+    "term": "vertex",
+    "aliases": [
+      "vertices"
+    ],
+    "definition": "One of the things in a graph, such as a place on a map.",
+    "definedIn": "graphs"
+  },
+  {
+    "term": "edge",
+    "aliases": [
+      "edges"
+    ],
+    "definition": "A connection between two vertices; directed if it has a direction, weighted if it carries a number.",
+    "definedIn": "graphs"
+  },
+  {
+    "term": "adjacency list",
+    "aliases": [],
+    "definition": "A graph stored as each vertex's list (or dict) of neighbours; O(V + E) memory.",
+    "definedIn": "graphs"
+  },
+  {
+    "term": "adjacency matrix",
+    "aliases": [],
+    "definition": "A graph stored as a V × V grid with a cell for every pair of vertices; O(V²) memory.",
+    "definedIn": "graphs"
+  },
+  {
+    "term": "breadth-first search",
+    "aliases": [
+      "BFS"
+    ],
+    "definition": "Exploring a graph level by level with a queue; finds routes with the fewest edges.",
+    "definedIn": "breadth-first-search"
+  },
+  {
+    "term": "depth-first search",
+    "aliases": [
+      "DFS"
+    ],
+    "definition": "Exploring a graph as deep as possible before backing up, with recursion or a stack.",
+    "definedIn": "depth-first-search"
+  },
+  {
+    "term": "connected component",
+    "aliases": [
+      "connected part",
+      "connected parts"
+    ],
+    "definition": "A group of vertices that can all reach each other.",
+    "definedIn": "depth-first-search"
+  },
+  {
+    "term": "topological sort",
+    "aliases": [
+      "topological order"
+    ],
+    "definition": "An order of a directed graph's vertices in which every edge points forwards.",
+    "definedIn": "topological-sort"
+  },
+  {
+    "term": "DAG",
+    "aliases": [],
+    "definition": "A directed acyclic graph: a directed graph with no cycles.",
+    "definedIn": "topological-sort"
+  }
+]

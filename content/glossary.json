@@ -1,5 +1,17 @@
 [
   {
+    "term": "adjacency list",
+    "aliases": [],
+    "definition": "A graph stored as each vertex's list (or dict) of neighbours; O(V + E) memory.",
+    "definedIn": "graphs"
+  },
+  {
+    "term": "adjacency matrix",
+    "aliases": [],
+    "definition": "A graph stored as a V × V grid with a cell for every pair of vertices; O(V²) memory.",
+    "definedIn": "graphs"
+  },
+  {
     "term": "algorithm",
     "aliases": [],
     "definition": "A finite list of exact steps that turns an input into an output and always stops.",
@@ -134,6 +146,14 @@
     "definedIn": "bisect-module"
   },
   {
+    "term": "breadth-first search",
+    "aliases": [
+      "BFS"
+    ],
+    "definition": "Exploring a graph level by level with a queue; finds routes with the fewest edges.",
+    "definedIn": "breadth-first-search"
+  },
+  {
     "term": "bubble sort",
     "aliases": [],
     "definition": "A sort that swaps neighbouring items that are out of order until a pass makes no swaps; O(n²).",
@@ -190,6 +210,15 @@
     "definedIn": "binary-heaps"
   },
   {
+    "term": "connected component",
+    "aliases": [
+      "connected part",
+      "connected parts"
+    ],
+    "definition": "A group of vertices that can all reach each other.",
+    "definedIn": "depth-first-search"
+  },
+  {
     "term": "constant time",
     "aliases": [
       "O(1)"
@@ -212,10 +241,24 @@
     "definedIn": "counting-sort"
   },
   {
+    "term": "DAG",
+    "aliases": [],
+    "definition": "A directed acyclic graph: a directed graph with no cycles.",
+    "definedIn": "topological-sort"
+  },
+  {
     "term": "degenerate tree",
     "aliases": [],
     "definition": "A tree in which every node has at most one child, so it behaves like a linked list.",
     "definedIn": "unbalanced-tree"
+  },
+  {
+    "term": "depth-first search",
+    "aliases": [
+      "DFS"
+    ],
+    "definition": "Exploring a graph as deep as possible before backing up, with recursion or a stack.",
+    "definedIn": "depth-first-search"
   },
   {
     "term": "deque",
@@ -244,6 +287,14 @@
     "definedIn": "dynamic-arrays"
   },
   {
+    "term": "edge",
+    "aliases": [
+      "edges"
+    ],
+    "definition": "A connection between two vertices; directed if it has a direction, weighted if it carries a number.",
+    "definedIn": "graphs"
+  },
+  {
     "term": "explicit stack",
     "aliases": [],
     "definition": "A list the program manages itself to hold pending work, replacing the call stack in a loop.",
@@ -256,6 +307,14 @@
     ],
     "definition": "The record Python keeps for one function call: its arguments, local variables and where to return to.",
     "definedIn": "call-stack"
+  },
+  {
+    "term": "graph",
+    "aliases": [
+      "graphs"
+    ],
+    "definition": "Vertices joined by edges, which may be directed and may carry weights.",
+    "definedIn": "graphs"
   },
   {
     "term": "greatest common divisor",
@@ -698,6 +757,14 @@
     "definedIn": "sorting-in-python"
   },
   {
+    "term": "topological sort",
+    "aliases": [
+      "topological order"
+    ],
+    "definition": "An order of a directed graph's vertices in which every edge points forwards.",
+    "definedIn": "topological-sort"
+  },
+  {
     "term": "traversal",
     "aliases": [
       "inorder",
@@ -721,6 +788,14 @@
     "aliases": [],
     "definition": "A technique where two indexes walk a list, often from both ends of a sorted list, ruling out one item per step.",
     "definedIn": "two-pointers-and-sliding-windows"
+  },
+  {
+    "term": "vertex",
+    "aliases": [
+      "vertices"
+    ],
+    "definition": "One of the things in a graph, such as a place on a map.",
+    "definedIn": "graphs"
   },
   {
     "term": "worst case",

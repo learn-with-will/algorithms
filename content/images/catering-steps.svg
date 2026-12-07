@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 336" width="560" height="336" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>The catering prep steps as arrows. grind beans comes before brew coffee; bake scones before slice scones; slice scones and whip cream before fill scones; brew coffee and fill scones before pack order.</title>
+  <rect x="0.5" y="0.5" width="559" height="335" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">Prep steps: an arrow means &quot;do this first&quot;</text>
+  <defs><marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a8a29e"/></marker><marker id="arrow-faded" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e7e5e4"/></marker><marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/></marker><marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e11d48"/></marker><marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#d97706"/></marker></defs>
+  <line x1="139.5" y1="90.0" x2="210.5" y2="90.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="139.5" y1="180.0" x2="206.0" y2="180.0" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="333.9" y1="197.0" x2="360.6" y2="204.2" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="324.9" y1="245.4" x2="360.6" y2="235.8" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="329.5" y1="95.9" x2="415.0" y2="104.5" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <line x1="429.0" y1="200.3" x2="461.0" y2="129.7" stroke="#a8a29e" stroke-width="1.6" marker-end="url(#arrow-grey)"/>
+  <rect x="23.5" y="73.0" width="113" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="80.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">grind beans</text>
+  <rect x="213.5" y="73.0" width="113" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="270.0" y="95.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">brew coffee</text>
+  <rect x="23.5" y="163.0" width="113" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="80.0" y="185.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">bake scones</text>
+  <rect x="209.0" y="163.0" width="122" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="270.0" y="185.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">slice scones</text>
+  <rect x="218.0" y="243.0" width="104" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="270.0" y="265.0" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">whip cream</text>
+  <rect x="363.5" y="203.0" width="113" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="420.0" y="225.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">fill scones</text>
+  <rect x="418.0" y="93.0" width="104" height="34" rx="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="470.0" y="115.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">pack order</text>
+  <text x="24" y="314" font-size="13" fill="#78716c">Green steps wait for nothing and can start straight away.</text>
+</svg>
