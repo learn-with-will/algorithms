@@ -64,6 +64,14 @@
     "definedIn": "red-black-trees"
   },
   {
+    "term": "backtracking",
+    "aliases": [
+      "backtrack"
+    ],
+    "definition": "Building answers one choice at a time: choose, explore the rest, then un-choose and try the next option.",
+    "definedIn": "backtracking"
+  },
+  {
     "term": "balance factor",
     "aliases": [],
     "definition": "In an AVL tree, a node's left subtree height minus its right subtree height.",
@@ -640,6 +648,14 @@
     "definedIn": "monotonic-stacks"
   },
   {
+    "term": "N-Queens",
+    "aliases": [
+      "eight queens"
+    ],
+    "definition": "Placing n chess queens on an n × n board so that no two attack each other.",
+    "definedIn": "permutations-and-pruning"
+  },
+  {
     "term": "negative cycle",
     "aliases": [
       "negative cycles"
@@ -699,6 +715,14 @@
     "definedIn": "union-find"
   },
   {
+    "term": "permutation",
+    "aliases": [
+      "permutations"
+    ],
+    "definition": "An ordering of a set of items; n items have n! permutations.",
+    "definedIn": "permutations-and-pruning"
+  },
+  {
     "term": "pivot",
     "aliases": [],
     "definition": "The item a partition compares every other item against; it ends up in its final sorted position.",
@@ -752,6 +776,15 @@
     "aliases": [],
     "definition": "A general question an algorithm answers, stated as its input and its expected output.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "pruning",
+    "aliases": [
+      "prune",
+      "pruned"
+    ],
+    "definition": "Abandoning a branch of a search as soon as it is clear it can't lead to an answer.",
+    "definedIn": "backtracking"
   },
   {
     "term": "pseudo-polynomial",
@@ -947,6 +980,12 @@
     ],
     "definition": "A collection where the last item added is the first one taken out (LIFO); in Python, a list used with append() and pop().",
     "definedIn": "stacks"
+  },
+  {
+    "term": "state-space tree",
+    "aliases": [],
+    "definition": "The tree of partial answers a search explores, with one decision per level and complete answers at the leaves.",
+    "definedIn": "backtracking"
   },
   {
     "term": "subsequence",

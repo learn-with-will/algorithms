@@ -1,0 +1,41 @@
+[
+  {
+    "term": "backtracking",
+    "aliases": [
+      "backtrack"
+    ],
+    "definition": "Building answers one choice at a time: choose, explore the rest, then un-choose and try the next option.",
+    "definedIn": "backtracking"
+  },
+  {
+    "term": "state-space tree",
+    "aliases": [],
+    "definition": "The tree of partial answers a search explores, with one decision per level and complete answers at the leaves.",
+    "definedIn": "backtracking"
+  },
+  {
+    "term": "pruning",
+    "aliases": [
+      "prune",
+      "pruned"
+    ],
+    "definition": "Abandoning a branch of a search as soon as it is clear it can't lead to an answer.",
+    "definedIn": "backtracking"
+  },
+  {
+    "term": "permutation",
+    "aliases": [
+      "permutations"
+    ],
+    "definition": "An ordering of a set of items; n items have n! permutations.",
+    "definedIn": "permutations-and-pruning"
+  },
+  {
+    "term": "N-Queens",
+    "aliases": [
+      "eight queens"
+    ],
+    "definition": "Placing n chess queens on an n × n board so that no two attack each other.",
+    "definedIn": "permutations-and-pruning"
+  }
+]

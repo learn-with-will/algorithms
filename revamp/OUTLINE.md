@@ -232,8 +232,8 @@ _Trying every option in an orderly way: subsets, permutations and pruning._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 22.1 | **Backtracking** | `backtracking` | Hands-on | Every combination of extras within €2: choose, explore, un-choose; the state-space tree; the bug when the un-choose step is missing; subsets and itertools.combinations. | `backtracking-search-state-space`, `state-restoration-the-unchoose-step`, `generate-subsets-and-combinations` | L23 | ⬜ |
-| 22.2 | **Permutations and pruning** | `permutations-and-pruning` | Hands-on | Every seating order for four guests; itertools.permutations; cutting dead ends early, shown on N-Queens (boards checked with and without pruning). | `generate-permutations`, `n-queens-placement-and-pruning` | L23 | ⬜ |
+| 22.1 | **Backtracking** | `backtracking` | Hands-on | Every combination of extras within €2: choose, explore, un-choose; the state-space tree; the bug when the un-choose step is missing; subsets and itertools.combinations. | `backtracking-search-state-space`, `state-restoration-the-unchoose-step`, `generate-subsets-and-combinations` | L23 | ✅ |
+| 22.2 | **Permutations and pruning** | `permutations-and-pruning` | Hands-on | Every seating order for four guests; itertools.permutations; cutting dead ends early, shown on N-Queens (boards checked with and without pruning). | `generate-permutations`, `n-queens-placement-and-pruning` | L23 | ✅ |
 
 ### 23. Strings
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 64 written.
+**24 chapters, 73 lessons**, 66 written.

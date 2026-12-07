@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 548" width="560" height="548" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>An eight by eight board with eight queens, one per row, none attacking another. Row 0 has its queen in column 0, then row 1 in column 4, row 2 in column 7, row 3 in column 5, row 4 in column 2, row 5 in column 6, row 6 in column 1 and row 7 in column 3.</title>
+  <rect x="0.5" y="0.5" width="559" height="547" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">The first of 92 answers: queens at 0, 4, 7, 5, 2, 6, 1, 3</text>
+  <text x="24" y="78.0" font-size="12" font-weight="700" fill="#78716c">row 0</text>
+  <rect x="60" y="54" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="78.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <rect x="100" y="54" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="118.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="140" y="54" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="158.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="180" y="54" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="54" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="238.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="260" y="54" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="278.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="300" y="54" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="318.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="340" y="54" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="358.0" y="78.66666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="24" y="138.0" font-size="12" font-weight="700" fill="#78716c">row 1</text>
+  <rect x="60" y="114" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="78.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="100" y="114" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="118.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="140" y="114" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="158.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="180" y="114" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="198.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="114" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="238.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <rect x="260" y="114" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="278.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="300" y="114" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="318.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="340" y="114" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="358.0" y="138.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="24" y="198.0" font-size="12" font-weight="700" fill="#78716c">row 2</text>
+  <rect x="60" y="174" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="78.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="100" y="174" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="118.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="140" y="174" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="158.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="180" y="174" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="174" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="238.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="260" y="174" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="278.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="300" y="174" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="318.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="340" y="174" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="358.0" y="198.66666666666666" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <text x="24" y="258.0" font-size="12" font-weight="700" fill="#78716c">row 3</text>
+  <rect x="60" y="234" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="78.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="100" y="234" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="118.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="140" y="234" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="158.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="180" y="234" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="198.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="234" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="238.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="260" y="234" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="278.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <rect x="300" y="234" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="318.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="340" y="234" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="358.0" y="258.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="24" y="318.0" font-size="12" font-weight="700" fill="#78716c">row 4</text>
+  <rect x="60" y="294" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="78.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="100" y="294" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="118.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="140" y="294" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="158.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <rect x="180" y="294" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="294" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="238.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="260" y="294" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="278.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="300" y="294" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="318.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="340" y="294" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="358.0" y="318.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="24" y="378.0" font-size="12" font-weight="700" fill="#78716c">row 5</text>
+  <rect x="60" y="354" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="78.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="100" y="354" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="118.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="140" y="354" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="158.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="180" y="354" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="198.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="354" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="238.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="260" y="354" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="278.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="300" y="354" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="318.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <rect x="340" y="354" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="358.0" y="378.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="24" y="438.0" font-size="12" font-weight="700" fill="#78716c">row 6</text>
+  <rect x="60" y="414" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="78.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="100" y="414" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="118.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <rect x="140" y="414" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="158.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="180" y="414" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="198.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="220" y="414" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="238.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="260" y="414" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="278.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="300" y="414" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="318.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <rect x="340" y="414" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="358.0" y="438.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="24" y="498.0" font-size="12" font-weight="700" fill="#78716c">row 7</text>
+  <rect x="60" y="474" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="78.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="78.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">0</text>
+  <rect x="100" y="474" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="118.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="118.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">1</text>
+  <rect x="140" y="474" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="158.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="158.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">2</text>
+  <rect x="180" y="474" width="36" height="38" rx="6" fill="#292524" stroke="#0c0a09" stroke-width="1"/>
+  <text x="198.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#fafaf9" font-family="ui-monospace, Consolas, monospace">Q</text>
+  <text x="198.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">3</text>
+  <rect x="220" y="474" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="238.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="238.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">4</text>
+  <rect x="260" y="474" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="278.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="278.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">5</text>
+  <rect x="300" y="474" width="36" height="38" rx="6" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="318.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2937" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="318.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">6</text>
+  <rect x="340" y="474" width="36" height="38" rx="6" fill="#ffffff" stroke="#e7e5e4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="358.0" y="498.6666666666667" text-anchor="middle" font-size="17" font-weight="700" fill="#d6d3d1" font-family="ui-monospace, Consolas, monospace"></text>
+  <text x="358.0" y="525" text-anchor="middle" font-size="10" fill="#a8a29e">7</text>
+</svg>

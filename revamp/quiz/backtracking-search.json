@@ -1,0 +1,310 @@
+[
+  {
+    "id": "bt-01",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "ordering",
+    "prompt": "Put the three steps of backtracking in order, for one choice.",
+    "items": [
+      {
+        "id": "s3",
+        "text": "Un-choose: pop the extra"
+      },
+      {
+        "id": "s2",
+        "text": "Explore: recurse on the rest"
+      },
+      {
+        "id": "s1",
+        "text": "Choose: append the extra"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "explanation": "Then explore the branch without it."
+  },
+  {
+    "id": "bt-02",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "single-choice",
+    "prompt": "What goes wrong if the chosen.pop() line is missing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Old choices leak into later branches, so the lists are wrong"
+      },
+      {
+        "id": "b",
+        "text": "The search never ends"
+      },
+      {
+        "id": "c",
+        "text": "It finds fewer combinations"
+      },
+      {
+        "id": "d",
+        "text": "Python raises IndexError"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The count stays 14, but the lists are nonsense."
+  },
+  {
+    "id": "bt-03",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "single-choice",
+    "prompt": "Why does combos_within store chosen.copy() rather than chosen?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copies use less memory"
+      },
+      {
+        "id": "b",
+        "text": "chosen keeps changing, so every stored entry would be the same list"
+      },
+      {
+        "id": "c",
+        "text": "Lists can't be appended to lists"
+      },
+      {
+        "id": "d",
+        "text": "To sort the answer"
+      }
+    ],
+    "answer": "b",
+    "explanation": "With pops, that one shared list ends up empty."
+  },
+  {
+    "id": "bt-04",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "single-choice",
+    "prompt": "What is a state-space tree?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A binary search tree of prices"
+      },
+      {
+        "id": "b",
+        "text": "The call stack at its deepest"
+      },
+      {
+        "id": "c",
+        "text": "The tree of partial answers that the search explores, one choice per level"
+      },
+      {
+        "id": "d",
+        "text": "A heap of candidate answers"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Backtracking walks it depth-first."
+  },
+  {
+    "id": "bt-05",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "single-choice",
+    "prompt": "What does pruning do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Removes duplicate answers at the end"
+      },
+      {
+        "id": "b",
+        "text": "Sorts the choices"
+      },
+      {
+        "id": "c",
+        "text": "Caches answers to subproblems"
+      },
+      {
+        "id": "d",
+        "text": "Stops exploring a branch as soon as it can't lead to an answer"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The earlier a dead end is spotted, the more of the tree is skipped."
+  },
+  {
+    "id": "bt-06",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "fill-blank",
+    "prompt": "Four extras have 2^4 = ___ subsets.",
+    "answer": [
+      "16"
+    ],
+    "explanation": "Each extra is taken or skipped."
+  },
+  {
+    "id": "bt-07",
+    "topic": "backtracking-search",
+    "lesson": "backtracking",
+    "type": "single-choice",
+    "prompt": "When does writing your own backtracking beat itertools.combinations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When you can prune partial answers that can't work"
+      },
+      {
+        "id": "b",
+        "text": "Always; itertools is slow"
+      },
+      {
+        "id": "c",
+        "text": "Never"
+      },
+      {
+        "id": "d",
+        "text": "When the items are sorted"
+      }
+    ],
+    "answer": "a",
+    "explanation": "combinations builds every subset and filters afterwards."
+  },
+  {
+    "id": "bt-08",
+    "topic": "backtracking-search",
+    "lesson": "permutations-and-pruning",
+    "type": "single-choice",
+    "prompt": "How many seating orders do 4 guests have?",
+    "options": [
+      {
+        "id": "a",
+        "text": "16"
+      },
+      {
+        "id": "b",
+        "text": "24"
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "answer": "b",
+    "explanation": "4! = 4 × 3 × 2 × 1."
+  },
+  {
+    "id": "bt-09",
+    "topic": "backtracking-search",
+    "lesson": "permutations-and-pruning",
+    "type": "single-choice",
+    "prompt": "In seatings, what is the set used for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sorting the guests"
+      },
+      {
+        "id": "b",
+        "text": "Storing finished orders"
+      },
+      {
+        "id": "c",
+        "text": "Making sure each guest is seated only once"
+      },
+      {
+        "id": "d",
+        "text": "Pruning bad orders"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Choose adds to it; un-choose removes from it."
+  },
+  {
+    "id": "bt-10",
+    "topic": "backtracking-search",
+    "lesson": "permutations-and-pruning",
+    "type": "single-choice",
+    "prompt": "In N-Queens, when do two queens share a diagonal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When they are in the same row"
+      },
+      {
+        "id": "b",
+        "text": "When their columns add up to n"
+      },
+      {
+        "id": "c",
+        "text": "When both are in even rows"
+      },
+      {
+        "id": "d",
+        "text": "When the gap between their columns equals the gap between their rows"
+      }
+    ],
+    "answer": "d",
+    "explanation": "abs(c − pc) == r − pr."
+  },
+  {
+    "id": "bt-11",
+    "topic": "backtracking-search",
+    "lesson": "permutations-and-pruning",
+    "type": "single-choice",
+    "prompt": "For ten queens, how did pruning compare with checking every board?",
+    "options": [
+      {
+        "id": "a",
+        "text": "348,150 squares checked instead of 3,628,800 boards; over 10 times faster"
+      },
+      {
+        "id": "b",
+        "text": "It found more answers"
+      },
+      {
+        "id": "c",
+        "text": "It was slower but used less memory"
+      },
+      {
+        "id": "d",
+        "text": "It made the search polynomial"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Both found all 724 answers."
+  },
+  {
+    "id": "bt-12",
+    "topic": "backtracking-search",
+    "lesson": "permutations-and-pruning",
+    "type": "single-choice",
+    "prompt": "Does pruning change the worst-case growth of a backtracking search?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, it makes it O(n log n)"
+      },
+      {
+        "id": "b",
+        "text": "No, it cuts a lot of work but the search is still exponential"
+      },
+      {
+        "id": "c",
+        "text": "Yes, it makes it O(n²)"
+      },
+      {
+        "id": "d",
+        "text": "Only for N-Queens"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It makes bigger inputs feasible, not all inputs fast."
+  }
+]
