@@ -72,10 +72,10 @@ _Functions that call themselves, the call stack behind them, and turning recursi
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 7.1 | **Recursion** | `recursion` | Hands-on | Total price of a nested menu (categories inside categories): base case and recursive case; trusting the recursive call. | `anatomy-of-a-recursive-function` | L7 | ⬜ |
-| 7.2 | **The call stack** | `call-stack` | Concept | Each call gets a frame: a stepped diagram of total() going down and coming back; RecursionError at the default limit of 1,000; why raising the limit can crash Python. | `call-stack-and-activation-frames`, `recursion-depth-limits-in-python` | L7 | ⬜ |
-| 7.3 | **Recursion and loops** | `recursion-and-loops` | Hands-on | Python has no tail-call optimization; turning recursion into a loop, and into a loop with an explicit stack (the nested menu again); when recursion is still clearer. | `tail-recursion-and-iteration` | L7 | ⬜ |
-| 7.4 | **Project: the order counter** | `project-order-counter` | Project | Orders join a queue, are looked up by number in a dict, the last action is undone with a stack, a nested menu is priced recursively; a test counts steps to show dict lookups stay flat while list search grows. | *(new)* |  | ⬜ |
+| 7.1 | **Recursion** | `recursion` | Hands-on | Total price of a nested menu (categories inside categories): base case and recursive case; trusting the recursive call. | `anatomy-of-a-recursive-function` | L7 | ✅ |
+| 7.2 | **The call stack** | `call-stack` | Concept | Each call gets a frame: a stepped diagram of total() going down and coming back; RecursionError at the default limit of 1,000; why raising the limit can crash Python. | `call-stack-and-activation-frames`, `recursion-depth-limits-in-python` | L7 | ✅ |
+| 7.3 | **Recursion and loops** | `recursion-and-loops` | Hands-on | Python has no tail-call optimization; turning recursion into a loop, and into a loop with an explicit stack (the nested menu again); when recursion is still clearer. | `tail-recursion-and-iteration` | L7 | ✅ |
+| 7.4 | **Project: the order counter** | `project-order-counter` | Project | Orders join a queue, are looked up by number in a dict, the last action is undone with a stack, a nested menu is priced recursively; a test counts steps to show dict lookups stay flat while list search grows. | *(new)* |  | ✅ |
 
 ## Track: Searching, sorting and trees (intermediate)
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 17 written.
+**24 chapters, 73 lessons**, 21 written.

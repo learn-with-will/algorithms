@@ -2122,5 +2122,388 @@
     ],
     "answer": "c",
     "explanation": "Keep keys immutable, for example with @dataclass(frozen=True)."
+  },
+  {
+    "id": "rc-01",
+    "topic": "recursion-basics",
+    "lesson": "recursion",
+    "type": "single-choice",
+    "prompt": "What must every recursive function have so that it stops?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A base case that answers without calling itself"
+      },
+      {
+        "id": "b",
+        "text": "A global counter"
+      },
+      {
+        "id": "c",
+        "text": "A loop around the recursive call"
+      },
+      {
+        "id": "d",
+        "text": "A try/except block"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Without a base case, or without shrinking the input, the calls never end."
+  },
+  {
+    "id": "rc-02",
+    "topic": "recursion-basics",
+    "lesson": "recursion",
+    "type": "single-choice",
+    "prompt": "In `total(menu)`, which part is the recursive case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A value that is a price: add it"
+      },
+      {
+        "id": "b",
+        "text": "A value that is a category: call total() on it"
+      },
+      {
+        "id": "c",
+        "text": "Returning result"
+      },
+      {
+        "id": "d",
+        "text": "Starting result at 0"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A category is a smaller menu, so the same function totals it."
+  },
+  {
+    "id": "rc-03",
+    "topic": "recursion-basics",
+    "lesson": "recursion",
+    "type": "single-choice",
+    "prompt": "What does \"trust the recursive call\" mean when you write recursion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Never test recursive code"
+      },
+      {
+        "id": "b",
+        "text": "Trace every call by hand first"
+      },
+      {
+        "id": "c",
+        "text": "Assume the call already works on the smaller input, and check the base case and one step"
+      },
+      {
+        "id": "d",
+        "text": "Let Python fix the base case"
+      }
+    ],
+    "answer": "c",
+    "explanation": "If the base case is right and each step is right, the function is right for any depth."
+  },
+  {
+    "id": "rc-04",
+    "topic": "recursion-basics",
+    "lesson": "recursion",
+    "type": "multiple-choice",
+    "prompt": "Which bugs make a recursive function run until RecursionError? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using a dict"
+      },
+      {
+        "id": "b",
+        "text": "No base case"
+      },
+      {
+        "id": "c",
+        "text": "Returning an int"
+      },
+      {
+        "id": "d",
+        "text": "A recursive call on the same input instead of a smaller one"
+      }
+    ],
+    "answer": [
+      "b",
+      "d"
+    ],
+    "explanation": "Each call must move closer to the base case."
+  },
+  {
+    "id": "rc-05",
+    "topic": "recursion-basics",
+    "lesson": "call-stack",
+    "type": "single-choice",
+    "prompt": "What does a frame hold?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One call's arguments, local variables and where to return to"
+      },
+      {
+        "id": "b",
+        "text": "The whole program's source code"
+      },
+      {
+        "id": "c",
+        "text": "Every global variable"
+      },
+      {
+        "id": "d",
+        "text": "Only the return value"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Two calls to the same function have two separate frames."
+  },
+  {
+    "id": "rc-06",
+    "topic": "recursion-basics",
+    "lesson": "call-stack",
+    "type": "single-choice",
+    "prompt": "The call stack is a stack. Which frame runs at any moment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The bottom one"
+      },
+      {
+        "id": "b",
+        "text": "The top one, the newest call"
+      },
+      {
+        "id": "c",
+        "text": "All of them in turn"
+      },
+      {
+        "id": "d",
+        "text": "The one with the most variables"
+      }
+    ],
+    "answer": "b",
+    "explanation": "When the top call returns, its frame is popped and the one below carries on."
+  },
+  {
+    "id": "rc-07",
+    "topic": "recursion-basics",
+    "lesson": "call-stack",
+    "type": "fill-blank",
+    "prompt": "Python's default recursion limit is ______. (a number)",
+    "answer": [
+      "1000",
+      "1,000"
+    ],
+    "explanation": "sys.getrecursionlimit() returns 1000."
+  },
+  {
+    "id": "rc-08",
+    "topic": "recursion-basics",
+    "lesson": "call-stack",
+    "type": "single-choice",
+    "prompt": "A recursive function goes d calls deep. How much extra memory do its frames need?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(log d)"
+      },
+      {
+        "id": "c",
+        "text": "O(d)"
+      },
+      {
+        "id": "d",
+        "text": "O(d²)"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Every unfinished call keeps its frame alive."
+  },
+  {
+    "id": "rc-09",
+    "topic": "recursion-basics",
+    "lesson": "call-stack",
+    "type": "single-choice",
+    "prompt": "`add_up(orders[1:])` recursion fails on 5,000 orders. What is the best fix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "sys.setrecursionlimit(10_000_000)"
+      },
+      {
+        "id": "b",
+        "text": "Catch RecursionError and return 0"
+      },
+      {
+        "id": "c",
+        "text": "Run it in a thread"
+      },
+      {
+        "id": "d",
+        "text": "Use a loop, or simply sum(orders)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Recursion that goes as deep as the input is long should be a loop."
+  },
+  {
+    "id": "rc-10",
+    "topic": "recursion-basics",
+    "lesson": "recursion-and-loops",
+    "type": "single-choice",
+    "prompt": "What is a tail call?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A call that is the very last thing a function does"
+      },
+      {
+        "id": "b",
+        "text": "The first call in a function"
+      },
+      {
+        "id": "c",
+        "text": "A call inside a loop"
+      },
+      {
+        "id": "d",
+        "text": "A call to a function in another module"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Nothing is left to compute after it returns."
+  },
+  {
+    "id": "rc-11",
+    "topic": "recursion-basics",
+    "lesson": "recursion-and-loops",
+    "type": "single-choice",
+    "prompt": "Does Python optimize tail calls?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "No: a tail call still gets a new frame"
+      },
+      {
+        "id": "c",
+        "text": "Only for functions named with a leading underscore"
+      },
+      {
+        "id": "d",
+        "text": "Only since Python 3.14"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Deep tail recursion still hits the recursion limit, so convert it to a loop."
+  },
+  {
+    "id": "rc-12",
+    "topic": "recursion-basics",
+    "lesson": "recursion-and-loops",
+    "type": "single-choice",
+    "prompt": "`total()` calls itself several times per category. How do you write it as a loop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Turn the call into a tail call"
+      },
+      {
+        "id": "b",
+        "text": "Raise the recursion limit"
+      },
+      {
+        "id": "c",
+        "text": "Keep the categories still to visit on an explicit stack"
+      },
+      {
+        "id": "d",
+        "text": "Use a while True loop with no stack"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Pop a category, add its prices, push its sub-categories, until the stack is empty."
+  },
+  {
+    "id": "rc-13",
+    "topic": "recursion-basics",
+    "lesson": "recursion-and-loops",
+    "type": "match-pair",
+    "prompt": "Match each recursion to the better choice.",
+    "pairs": [
+      {
+        "left": "Once per item of a 1,000,000-item list",
+        "right": "A loop: depth would be n"
+      },
+      {
+        "left": "Into a menu nested 4 levels deep",
+        "right": "Recursion: depth 4"
+      },
+      {
+        "left": "Halving the input each time",
+        "right": "Recursion: depth about log₂ n"
+      }
+    ],
+    "explanation": "Ask how deep it can get: depth n needs a loop; small depth or log n is fine."
+  },
+  {
+    "id": "rc-14",
+    "topic": "recursion-basics",
+    "lesson": "project-order-counter",
+    "type": "match-pair",
+    "prompt": "Match each job of the order counter to its structure.",
+    "pairs": [
+      {
+        "left": "Serve orders oldest first",
+        "right": "deque"
+      },
+      {
+        "left": "Find an order by number",
+        "right": "dict"
+      },
+      {
+        "left": "Undo the last action",
+        "right": "list used as a stack"
+      }
+    ],
+    "explanation": "Choose by the operation each job does most."
+  },
+  {
+    "id": "rc-15",
+    "topic": "recursion-basics",
+    "lesson": "project-order-counter",
+    "type": "single-choice",
+    "prompt": "Why does finding an order in a dict need only one `__eq__` call, however many orders there are?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dicts keep keys sorted"
+      },
+      {
+        "id": "b",
+        "text": "Dicts compare every key in parallel"
+      },
+      {
+        "id": "c",
+        "text": "Python caches the last lookup"
+      },
+      {
+        "id": "d",
+        "text": "The dict jumps to the slot for that hash and only compares when the stored hash matches"
+      }
+    ],
+    "answer": "d",
+    "explanation": "A list must compare with every order before the one it wants."
   }
 ]

@@ -27,6 +27,12 @@
     "definedIn": "counting-steps"
   },
   {
+    "term": "base case",
+    "aliases": [],
+    "definition": "The part of a recursive function that answers directly, without calling itself.",
+    "definedIn": "recursion"
+  },
+  {
     "term": "basic operation",
     "aliases": [],
     "definition": "One step of an algorithm that takes roughly the same time whatever the input size, such as one comparison or one assignment.",
@@ -68,6 +74,12 @@
     "aliases": [],
     "definition": "One slot of a hash table, chosen by the key's hash modulo the number of slots.",
     "definedIn": "hash-tables"
+  },
+  {
+    "term": "call stack",
+    "aliases": [],
+    "definition": "The stack of frames for all calls that have started but not yet returned; only the top one runs.",
+    "definedIn": "call-stack"
   },
   {
     "term": "capacity",
@@ -122,6 +134,20 @@
     "aliases": [],
     "definition": "An array that keeps spare capacity and moves to a bigger row of slots when it runs out.",
     "definedIn": "dynamic-arrays"
+  },
+  {
+    "term": "explicit stack",
+    "aliases": [],
+    "definition": "A list the program manages itself to hold pending work, replacing the call stack in a loop.",
+    "definedIn": "recursion-and-loops"
+  },
+  {
+    "term": "frame",
+    "aliases": [
+      "stack frame"
+    ],
+    "definition": "The record Python keeps for one function call: its arguments, local variables and where to return to.",
+    "definedIn": "call-stack"
   },
   {
     "term": "greatest common divisor",
@@ -282,6 +308,28 @@
     "definedIn": "queues"
   },
   {
+    "term": "recursion",
+    "aliases": [
+      "recursive"
+    ],
+    "definition": "A function solving a problem by calling itself on a smaller piece of the same problem.",
+    "definedIn": "recursion"
+  },
+  {
+    "term": "recursion depth",
+    "aliases": [
+      "recursion limit"
+    ],
+    "definition": "How many calls deep a recursion goes at its deepest; Python stops at 1,000 by default.",
+    "definedIn": "call-stack"
+  },
+  {
+    "term": "recursive case",
+    "aliases": [],
+    "definition": "The part of a recursive function that shrinks the problem and calls the function again.",
+    "definedIn": "recursion"
+  },
+  {
     "term": "reference",
     "aliases": [
       "object reference"
@@ -322,6 +370,14 @@
     ],
     "definition": "A collection where the last item added is the first one taken out (LIFO); in Python, a list used with append() and pop().",
     "definedIn": "stacks"
+  },
+  {
+    "term": "tail call",
+    "aliases": [
+      "tail recursion"
+    ],
+    "definition": "A call that is the last thing a function does, with nothing left to compute after it.",
+    "definedIn": "recursion-and-loops"
   },
   {
     "term": "two pointers",

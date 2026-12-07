@@ -4,7 +4,7 @@ title: "A reversed list that loses its tail"
 topic: linked-structures
 kind: troubleshoot
 summary: "Reversing the ticket rail leaves only one ticket: a link was overwritten before it was saved. Three pointers fix it, and a loop avoids RecursionError."
-goal: "Recognise a link overwritten too early, reverse a linked list in place with three pointers, and avoid recursion on long lists."
+goal: "Recognise a link overwritten too early, reverse a linked list in place with three pointers, and avoid RecursionError on long lists."
 requires: [linked-lists]
 aliases: [reversing-a-linked-list]
 tags: [fix-it, linked-lists, reversal, pointers]
@@ -111,8 +111,8 @@ At every moment, `prev` holds the part already reversed and `current` the part s
 
 Each node is visited once and no new nodes are made: O(n) time and O(1) extra memory.
 
-A recursive version is shorter, but it calls itself once per node. A rail of 5,000 tickets goes
-past Python's default limit of 1,000 nested calls and stops with
+A version that calls itself once per node is shorter, but it fails on long rails. 5,000 tickets go
+past Python's default limit of 1,000 nested calls and stop with
 `RecursionError: maximum recursion depth exceeded`. Lesson 7.2 explains that limit. For linked
 lists of unknown length, use the loop.
 
@@ -127,7 +127,7 @@ and
 - Lose one link and every node after it is lost.
 - Three names fix it: `prev` (reversed part), `current`, and `after` (saved before the change).
 - In-place reversal is O(n) time and O(1) extra memory.
-- Recursion over a long linked list hits `RecursionError`; a loop doesn't.
+- A function that calls itself once per node hits `RecursionError` on long lists; a loop doesn't.
 
 **You now know how to reverse a linked list safely.** Next, lesson 5.1 builds a structure
 that only ever works at one end.

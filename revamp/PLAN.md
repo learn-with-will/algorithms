@@ -405,3 +405,13 @@ brand indigo kept; links to the Coding Problems course rather than repeating its
   `revamp/old/bites.json`, files in git history); the 146 old questions are in
   `revamp/old/old-questions.json`. Two lessons keep their bite's slug (`what-is-an-algorithm`,
   `doubly-linked-lists`); the other 119 bites are aliases.
+- **Track 1 written (2026-12-07):** chapters 1–7, 21 lessons, 96 questions, one commit per chapter.
+  Every code block runs on 3.14.10 and 3.15.2 with `mypy --strict`; every page checked at 375px.
+  `check.py` gained two rules on the way: files written by the lessons in `requires:` are borrowed
+  (so 4.3 imports 4.1's `rail.py`), and mypy checks the script being run rather than every file
+  written so far (a class finished by a later `(continued)` block no longer fails early). Facts
+  measured for the text: `list.pop(0)` on 100,000 items ≈ 250× slower than `deque.popleft()`; dict
+  grows when adding keys 6, 11, 22, 43, 86; 3.14+ unhashable message "cannot use 'list' as a dict
+  key (unhashable type: 'list')"; deep recursion through C code raises "RecursionError: Stack
+  overflow" on 3.14+ instead of crashing; pure-Python recursion 200,000 deep works with a raised
+  limit.

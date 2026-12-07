@@ -164,5 +164,5 @@ reissue a card, remove the old key and add a new one.
 - Python randomizes string hashes (SipHash-1-3) against hash flooding, so never rely on set order.
 - Never change a key after storing it; keep keys immutable.
 
-**You now know how dict lookups go wrong and how to keep them fast.** Next, lesson 7.1 starts
-recursion: functions that call themselves.
+**You now know how dict lookups go wrong and how to keep them fast.** Next, lesson 7.1 writes
+functions that call themselves.

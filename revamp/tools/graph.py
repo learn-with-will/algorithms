@@ -30,7 +30,7 @@ def _box(label):
 def svg(nodes, edges, alt, heading=None, directed=False, notes=(), width=560, height=None):
     top = 50 if heading else 16
     max_y = max(n['y'] for n in nodes.values())
-    body_h = max_y + 40
+    body_h = max_y + 40 + (16 if any(n.get('sub') is not None for n in nodes.values() if n['y'] == max_y) else 0)
     notes_h = 22 * len(notes)
     height = height or top + body_h + notes_h + 14
     parts = []

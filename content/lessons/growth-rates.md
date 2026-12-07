@@ -142,7 +142,7 @@ grows with n, not counting the input itself:
 - `sorted(prices)` builds a new list as long as the old one: O(n) extra space.
 - `prices.sort()` reorders the list itself instead of building a copy. An algorithm that works
   inside its input like this is called **in place**.
-- A recursive function uses memory for every call that hasn't finished yet (lesson 7.2).
+- A function that calls itself uses memory for every call that hasn't finished yet (lesson 7.2).
 
 Time and memory often trade against each other. Checking whether any loyalty card appears twice
 takes O(n²) time and O(1) extra space with two loops. Remembering the cards already seen in a set

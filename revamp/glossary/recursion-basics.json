@@ -1,0 +1,58 @@
+[
+  {
+    "term": "recursion",
+    "aliases": [
+      "recursive"
+    ],
+    "definition": "A function solving a problem by calling itself on a smaller piece of the same problem.",
+    "definedIn": "recursion"
+  },
+  {
+    "term": "base case",
+    "aliases": [],
+    "definition": "The part of a recursive function that answers directly, without calling itself.",
+    "definedIn": "recursion"
+  },
+  {
+    "term": "recursive case",
+    "aliases": [],
+    "definition": "The part of a recursive function that shrinks the problem and calls the function again.",
+    "definedIn": "recursion"
+  },
+  {
+    "term": "frame",
+    "aliases": [
+      "stack frame"
+    ],
+    "definition": "The record Python keeps for one function call: its arguments, local variables and where to return to.",
+    "definedIn": "call-stack"
+  },
+  {
+    "term": "call stack",
+    "aliases": [],
+    "definition": "The stack of frames for all calls that have started but not yet returned; only the top one runs.",
+    "definedIn": "call-stack"
+  },
+  {
+    "term": "recursion depth",
+    "aliases": [
+      "recursion limit"
+    ],
+    "definition": "How many calls deep a recursion goes at its deepest; Python stops at 1,000 by default.",
+    "definedIn": "call-stack"
+  },
+  {
+    "term": "tail call",
+    "aliases": [
+      "tail recursion"
+    ],
+    "definition": "A call that is the last thing a function does, with nothing left to compute after it.",
+    "definedIn": "recursion-and-loops"
+  },
+  {
+    "term": "explicit stack",
+    "aliases": [],
+    "definition": "A list the program manages itself to hold pending work, replacing the call stack in a loop.",
+    "definedIn": "recursion-and-loops"
+  }
+]
