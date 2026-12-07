@@ -50,7 +50,7 @@
       "tone": "blue"
     }
   ],
-  "description": "Learn algorithms and data structures step by step in Python: Big-O, lists, hash tables, sorting, trees, graphs, greedy algorithms and dynamic programming, with one running example and code that really runs.",
+  "description": "Learn algorithms and data structures step by step in Python: Big-O, lists, hash tables, sorting, trees, graphs, greedy algorithms, dynamic programming and more, with one running example and code that really runs.",
   "brand": {
     "color": "#4f46e5",
     "scale": {
@@ -85,22 +85,22 @@
       " one clear step at a time."
     ],
     "searchExamples": [
-      "quicksort",
       "binary search",
-      "dijkstra"
+      "dijkstra",
+      "dynamic programming"
     ],
-    "featuredLesson": "what-is-an-algorithm",
+    "featuredLesson": "binary-search",
     "featuredCode": {
       "lang": "python",
-      "code": "def binary_search(arr: list[int], target: int) -> int:\n    low, high = 0, len(arr) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if arr[mid] == target: return mid\n        if arr[mid] < target: low = mid + 1\n        else: high = mid - 1\n    return -1"
+      "code": "def binary_search(prices: list[int], target: int) -> int | None:\n    low, high = 0, len(prices) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if prices[mid] == target:\n            return mid\n        low, high = (mid + 1, high) if prices[mid] < target else (low, mid - 1)\n    return None"
     },
     "quizPreview": {
-      "topic": "Algorithmic Foundations",
-      "prompt": "What is the worst-case time complexity of quicksort with naive pivot selection?",
+      "topic": "Greedy algorithms",
+      "prompt": "Which greedy rule books the most events into one room?",
       "options": [
-        "O(n log n)",
-        "O(n²)",
-        "O(n)"
+        "Shortest event first",
+        "Earliest end time first",
+        "Earliest start time first"
       ],
       "selected": 1
     }
