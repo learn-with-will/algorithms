@@ -1,0 +1,56 @@
+[
+  {
+    "term": "pivot",
+    "aliases": [],
+    "definition": "The item a partition compares every other item against; it ends up in its final sorted position.",
+    "definedIn": "quicksort"
+  },
+  {
+    "term": "partition",
+    "aliases": [
+      "partitioning"
+    ],
+    "definition": "Rearranging a range so that items smaller than a pivot come before it and the rest after it.",
+    "definedIn": "quicksort"
+  },
+  {
+    "term": "quicksort",
+    "aliases": [],
+    "definition": "A divide-and-conquer sort that partitions around a pivot and sorts each side; O(n log n) on average, O(n²) in the worst case, in place.",
+    "definedIn": "quicksort"
+  },
+  {
+    "term": "Lomuto partition",
+    "aliases": [
+      "Lomuto"
+    ],
+    "definition": "A partition scheme that uses the last item as pivot and one boundary index that grows as smaller items are swapped forward.",
+    "definedIn": "quicksort"
+  },
+  {
+    "term": "Hoare partition",
+    "aliases": [
+      "Hoare"
+    ],
+    "definition": "A partition scheme with two indices that move toward each other and swap items on the wrong side; fewer swaps than Lomuto.",
+    "definedIn": "slow-quicksort"
+  },
+  {
+    "term": "three-way partition",
+    "aliases": [],
+    "definition": "A partition into items smaller than, equal to and bigger than the pivot, so repeated values are handled in one pass.",
+    "definedIn": "slow-quicksort"
+  },
+  {
+    "term": "quickselect",
+    "aliases": [],
+    "definition": "Finding the k-th smallest item by partitioning and keeping only the side that holds it; O(n) on average.",
+    "definedIn": "quickselect"
+  },
+  {
+    "term": "median",
+    "aliases": [],
+    "definition": "The middle value of sorted data; for an even count, the average of the two middle values.",
+    "definedIn": "quickselect"
+  }
+]

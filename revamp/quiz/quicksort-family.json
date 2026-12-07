@@ -1,0 +1,338 @@
+[
+  {
+    "id": "qs-01",
+    "topic": "quicksort-family",
+    "lesson": "quicksort",
+    "type": "single-choice",
+    "prompt": "After Lomuto's partition returns position p, what is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The pivot is at p, smaller items are left of it, the rest are right of it"
+      },
+      {
+        "id": "b",
+        "text": "The whole list is sorted"
+      },
+      {
+        "id": "c",
+        "text": "p is the middle of the list"
+      },
+      {
+        "id": "d",
+        "text": "The pivot is still the last item"
+      }
+    ],
+    "answer": "a",
+    "explanation": "The pivot is in its final place; the two sides still need sorting."
+  },
+  {
+    "id": "qs-02",
+    "topic": "quicksort-family",
+    "lesson": "quicksort",
+    "type": "ordering",
+    "prompt": "Put the steps of quicksort in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Quicksort the items right of the pivot"
+      },
+      {
+        "id": "s3",
+        "text": "Quicksort the items left of the pivot"
+      },
+      {
+        "id": "s2",
+        "text": "Partition the range around a pivot"
+      },
+      {
+        "id": "s1",
+        "text": "If the range has fewer than two items, stop"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Unlike merge sort, the work happens before the recursive calls, and there is nothing to combine."
+  },
+  {
+    "id": "qs-03",
+    "topic": "quicksort-family",
+    "lesson": "quicksort",
+    "type": "single-choice",
+    "prompt": "How much extra memory does in-place quicksort need, apart from the call stack?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n)"
+      },
+      {
+        "id": "b",
+        "text": "O(1)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n²)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It swaps items inside the list; merge sort needs O(n) for merging."
+  },
+  {
+    "id": "qs-04",
+    "topic": "quicksort-family",
+    "lesson": "quicksort",
+    "type": "single-choice",
+    "prompt": "Is Lomuto quicksort stable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, always"
+      },
+      {
+        "id": "b",
+        "text": "Only on numbers"
+      },
+      {
+        "id": "c",
+        "text": "No: swaps can move equal items past each other"
+      },
+      {
+        "id": "d",
+        "text": "Only with a random pivot"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Long-distance swaps don't respect the original order of equal items."
+  },
+  {
+    "id": "qs-05",
+    "topic": "quicksort-family",
+    "lesson": "slow-quicksort",
+    "type": "single-choice",
+    "prompt": "With the last item as pivot, what happens on a list that is already sorted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It finishes in O(n)"
+      },
+      {
+        "id": "b",
+        "text": "It is fastest"
+      },
+      {
+        "id": "c",
+        "text": "It raises an error immediately on any size"
+      },
+      {
+        "id": "d",
+        "text": "Every partition peels off one item, so it takes O(n²) and recurses n deep"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The pivot is the biggest item every time, so one side is empty."
+  },
+  {
+    "id": "qs-06",
+    "topic": "quicksort-family",
+    "lesson": "slow-quicksort",
+    "type": "multiple-choice",
+    "prompt": "Which changes protect quicksort from the slow cases? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose the pivot at random"
+      },
+      {
+        "id": "b",
+        "text": "Always pick the first item as pivot"
+      },
+      {
+        "id": "c",
+        "text": "Group items equal to the pivot in a three-way partition"
+      },
+      {
+        "id": "d",
+        "text": "Raise the recursion limit to a million"
+      },
+      {
+        "id": "e",
+        "text": "Recurse on the smaller side and loop on the bigger one"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "Random pivots fix sorted input, three-way partitioning fixes repeated values, and the smaller-side trick keeps the stack O(log n)."
+  },
+  {
+    "id": "qs-07",
+    "topic": "quicksort-family",
+    "lesson": "slow-quicksort",
+    "type": "single-choice",
+    "prompt": "Why does a list where every item is the same break a two-way quicksort?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Equal items can't be compared"
+      },
+      {
+        "id": "b",
+        "text": "Every item lands on one side of the pivot, so each round removes just one item"
+      },
+      {
+        "id": "c",
+        "text": "The pivot is never found"
+      },
+      {
+        "id": "d",
+        "text": "It returns the wrong order"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A three-way partition puts all the equal items in the middle in one pass."
+  },
+  {
+    "id": "qs-08",
+    "topic": "quicksort-family",
+    "lesson": "slow-quicksort",
+    "type": "single-choice",
+    "prompt": "Recursing only on the smaller side bounds the stack depth at…",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n log n)"
+      }
+    ],
+    "answer": "c",
+    "explanation": "The smaller side is at most half the range, so it can halve only log₂ n times."
+  },
+  {
+    "id": "qs-09",
+    "topic": "quicksort-family",
+    "lesson": "quickselect",
+    "type": "single-choice",
+    "prompt": "What does quickselect do after partitioning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sorts both sides"
+      },
+      {
+        "id": "b",
+        "text": "Sorts the smaller side"
+      },
+      {
+        "id": "c",
+        "text": "Starts over with a new pivot on the whole list"
+      },
+      {
+        "id": "d",
+        "text": "Keeps only the side that holds position k"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The other side can't contain the answer."
+  },
+  {
+    "id": "qs-10",
+    "topic": "quicksort-family",
+    "lesson": "quickselect",
+    "type": "single-choice",
+    "prompt": "What is quickselect's average running time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n)"
+      },
+      {
+        "id": "b",
+        "text": "O(log n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n²)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "n + n/2 + n/4 + … stays below 2n."
+  },
+  {
+    "id": "qs-11",
+    "topic": "quicksort-family",
+    "lesson": "quickselect",
+    "type": "match-pair",
+    "prompt": "Match each job to the tool.",
+    "pairs": [
+      {
+        "left": "One median, clear code",
+        "right": "statistics.median()"
+      },
+      {
+        "left": "The 3 best sellers",
+        "right": "heapq.nlargest()"
+      },
+      {
+        "left": "Many positions from the same data",
+        "right": "Sort once, then index"
+      },
+      {
+        "left": "One position in huge data, in O(n)",
+        "right": "Quickselect"
+      }
+    ],
+    "explanation": "statistics.median() sorts; heapq.nlargest(k, …) is O(n log k)."
+  },
+  {
+    "id": "qs-12",
+    "topic": "quicksort-family",
+    "lesson": "quickselect",
+    "type": "single-choice",
+    "prompt": "Why is a pure-Python quickselect only a little faster than statistics.median() on a million items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quickselect is O(n log n) too"
+      },
+      {
+        "id": "b",
+        "text": "median() sorts with Python's sort, which runs in C"
+      },
+      {
+        "id": "c",
+        "text": "median() uses quickselect inside"
+      },
+      {
+        "id": "d",
+        "text": "The data was already sorted"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The O(n) advantage shows fully in compiled code or with numpy.partition()."
+  }
+]

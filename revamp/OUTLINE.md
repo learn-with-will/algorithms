@@ -109,9 +109,9 @@ _Quicksort, what makes it slow and how to stop that, and quickselect for medians
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 10.1 | **Quicksort** | `quicksort` | Hands-on | Partition around a pivot (Lomuto), recurse on both sides, sort in place; O(n log n) on average; traced with an array strip. | `quicksort-recursion-and-base-cases`, `lomuto-partition-scheme` | L11 | ⬜ |
-| 10.2 | **A quicksort that slows to a crawl** | `slow-quicksort` | Fix it | Already sorted orders make it O(n²) and hit the recursion limit; fixes: a random pivot, Hoare's partition, three-way partition for many equal keys, recursing on the smaller side first. | `quicksort-worst-case-mitigation`, `hoare-partition-scheme` | L11 | ⬜ |
-| 10.3 | **Quickselect** | `quickselect` | Hands-on | The median order value without sorting everything: partition and keep one side, O(n) on average; statistics.median and heapq.nsmallest for everyday use. | `quickselect-kth-smallest-element` | L11 | ⬜ |
+| 10.1 | **Quicksort** | `quicksort` | Hands-on | Partition around a pivot (Lomuto), recurse on both sides, sort in place; O(n log n) on average; traced with an array strip. | `quicksort-recursion-and-base-cases`, `lomuto-partition-scheme` | L11 | ✅ |
+| 10.2 | **A quicksort that slows to a crawl** | `slow-quicksort` | Fix it | Already sorted orders make it O(n²) and hit the recursion limit; fixes: a random pivot, Hoare's partition, three-way partition for many equal keys, recursing on the smaller side first. | `quicksort-worst-case-mitigation`, `hoare-partition-scheme` | L11 | ✅ |
+| 10.3 | **Quickselect** | `quickselect` | Hands-on | The median order value without sorting everything: partition and keep one side, O(n) on average; statistics.median and heapq.nsmallest for everyday use. | `quickselect-kth-smallest-element` | L11 | ✅ |
 
 ### 11. Sorting without comparisons
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 29 written.
+**24 chapters, 73 lessons**, 32 written.
