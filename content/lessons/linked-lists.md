@@ -146,6 +146,11 @@ gives O(1) work at both ends. For almost everything else a list is faster, becau
 together in memory. You still need the idea: trees (chapter 13) are built from linked nodes, and
 reasoning about links is the skill that chapter relies on.
 
+More practice with links:
+[LeetCode #21: Merge Two Sorted Lists](https://learn-with-will.github.io/coding-problems/lesson/merge-two-sorted-lists)
+and
+[LeetCode #19: Remove Nth Node From End of List](https://learn-with-will.github.io/coding-problems/lesson/remove-nth-node-from-end-of-list).
+
 ## Try it
 
 Adding at the end of the rail is O(n): you must walk to the last node first.

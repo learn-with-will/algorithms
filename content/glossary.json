@@ -86,6 +86,14 @@
     "definedIn": "correctness"
   },
   {
+    "term": "deque",
+    "aliases": [
+      "collections.deque"
+    ],
+    "definition": "collections.deque, a double-ended queue with O(1) adds and removals at both ends.",
+    "definedIn": "queues"
+  },
+  {
     "term": "doubly linked list",
     "aliases": [],
     "definition": "A linked list whose nodes link both to the next node and to the previous one, so a node you hold can be unlinked in O(1).",
@@ -157,10 +165,22 @@
     "definedIn": "correctness"
   },
   {
+    "term": "monotonic stack",
+    "aliases": [],
+    "definition": "A stack whose values stay in order from bottom to top; it answers \"next bigger item\" questions in one O(n) pass.",
+    "definedIn": "monotonic-stacks"
+  },
+  {
     "term": "node",
     "aliases": [],
     "definition": "A small object in a linked structure that holds one item and links to other nodes.",
     "definedIn": "linked-lists"
+  },
+  {
+    "term": "pop",
+    "aliases": [],
+    "definition": "Take the top item off a stack, or more generally remove and return an item.",
+    "definedIn": "stacks"
   },
   {
     "term": "postcondition",
@@ -185,6 +205,20 @@
     "aliases": [],
     "definition": "A short, code-like way to write an algorithm that ignores the details of any one programming language.",
     "definedIn": "what-is-an-algorithm"
+  },
+  {
+    "term": "push",
+    "aliases": [],
+    "definition": "Put an item on the top of a stack.",
+    "definedIn": "stacks"
+  },
+  {
+    "term": "queue",
+    "aliases": [
+      "FIFO"
+    ],
+    "definition": "A collection where items leave in the order they arrived (FIFO); in Python, collections.deque with append() and popleft().",
+    "definedIn": "queues"
   },
   {
     "term": "reference",
@@ -219,6 +253,14 @@
     ],
     "definition": "How the extra memory an algorithm needs grows with the input size, written in Big-O.",
     "definedIn": "growth-rates"
+  },
+  {
+    "term": "stack",
+    "aliases": [
+      "LIFO"
+    ],
+    "definition": "A collection where the last item added is the first one taken out (LIFO); in Python, a list used with append() and pop().",
+    "definedIn": "stacks"
   },
   {
     "term": "two pointers",

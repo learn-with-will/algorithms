@@ -116,6 +116,11 @@ past Python's default limit of 1,000 nested calls and stops with
 `RecursionError: maximum recursion depth exceeded`. Lesson 7.2 explains that limit. For linked
 lists of unknown length, use the loop.
 
+The same save-then-relink habit solves
+[LeetCode #24: Swap Nodes in Pairs](https://learn-with-will.github.io/coding-problems/lesson/swap-nodes-in-pairs)
+and
+[LeetCode #25: Reverse Nodes in k-Group](https://learn-with-will.github.io/coding-problems/lesson/reverse-nodes-in-k-group).
+
 ## Recap
 
 - Reversal broke because a link was overwritten before the node it pointed to was saved.
@@ -124,5 +129,5 @@ lists of unknown length, use the loop.
 - In-place reversal is O(n) time and O(1) extra memory.
 - Recursion over a long linked list hits `RecursionError`; a loop doesn't.
 
-**You now know how to reverse a linked list safely.** Next, lesson 5.1 builds a stack, a structure
+**You now know how to reverse a linked list safely.** Next, lesson 5.1 builds a structure
 that only ever works at one end.

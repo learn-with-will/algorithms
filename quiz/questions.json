@@ -1314,5 +1314,374 @@
     ],
     "answer": "c",
     "explanation": "The recursive version stops with RecursionError; the loop uses O(1) extra memory."
+  },
+  {
+    "id": "sq-01",
+    "topic": "stacks-queues",
+    "lesson": "stacks",
+    "type": "single-choice",
+    "prompt": "You push 1, then 2, then 3 onto a stack and pop once. What comes off?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3"
+      },
+      {
+        "id": "b",
+        "text": "1"
+      },
+      {
+        "id": "c",
+        "text": "2"
+      },
+      {
+        "id": "d",
+        "text": "Nothing: you must pop from the bottom first"
+      }
+    ],
+    "answer": "a",
+    "explanation": "A stack is last in, first out, so the newest item leaves first."
+  },
+  {
+    "id": "sq-02",
+    "topic": "stacks-queues",
+    "lesson": "stacks",
+    "type": "single-choice",
+    "prompt": "Which end of a Python list should be the top of a stack?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The front, using `insert(0, x)` and `pop(0)`"
+      },
+      {
+        "id": "b",
+        "text": "The end, using `append()` and `pop()`"
+      },
+      {
+        "id": "c",
+        "text": "Either: both are O(1)"
+      },
+      {
+        "id": "d",
+        "text": "The middle"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Changing the front shifts every item: O(n). The end is O(1)."
+  },
+  {
+    "id": "sq-03",
+    "topic": "stacks-queues",
+    "lesson": "stacks",
+    "type": "multiple-choice",
+    "prompt": "Which of these are naturally solved with a stack? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "An undo button"
+      },
+      {
+        "id": "b",
+        "text": "Serving orders in arrival order"
+      },
+      {
+        "id": "c",
+        "text": "Checking that brackets are balanced"
+      },
+      {
+        "id": "d",
+        "text": "Reading item i of a list"
+      },
+      {
+        "id": "e",
+        "text": "Days until a higher sales day"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "Serving in arrival order is a queue. The rest always need the most recent unfinished item."
+  },
+  {
+    "id": "sq-04",
+    "topic": "stacks-queues",
+    "lesson": "stacks",
+    "type": "single-choice",
+    "prompt": "The bracket check reaches the end of `(latte and (member)` with one `(` left on the stack. What does it return?",
+    "options": [
+      {
+        "id": "a",
+        "text": "True: every closer matched"
+      },
+      {
+        "id": "b",
+        "text": "It raises IndexError"
+      },
+      {
+        "id": "c",
+        "text": "True, because the stack is not empty"
+      },
+      {
+        "id": "d",
+        "text": "False: an opening bracket was never closed"
+      }
+    ],
+    "answer": "d",
+    "explanation": "A balanced rule leaves the stack empty, so the function returns `not stack`."
+  },
+  {
+    "id": "sq-05",
+    "topic": "stacks-queues",
+    "lesson": "stacks",
+    "type": "fill-blank",
+    "prompt": "Last in, first out is usually shortened to ______. (one word)",
+    "answer": [
+      "LIFO"
+    ],
+    "explanation": "LIFO describes a stack; FIFO describes a queue."
+  },
+  {
+    "id": "sq-06",
+    "topic": "stacks-queues",
+    "lesson": "queues",
+    "type": "single-choice",
+    "prompt": "Orders 1041, 1042 and 1043 join a queue in that order. Which is served first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1041"
+      },
+      {
+        "id": "b",
+        "text": "1043"
+      },
+      {
+        "id": "c",
+        "text": "1042"
+      },
+      {
+        "id": "d",
+        "text": "Whichever is smallest"
+      }
+    ],
+    "answer": "a",
+    "explanation": "A queue is first in, first out."
+  },
+  {
+    "id": "sq-07",
+    "topic": "stacks-queues",
+    "lesson": "queues",
+    "type": "single-choice",
+    "prompt": "Why is `list.pop(0)` a poor way to take the front of a long queue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It removes the last item instead"
+      },
+      {
+        "id": "b",
+        "text": "It shifts every remaining item one slot left, so each call is O(n)"
+      },
+      {
+        "id": "c",
+        "text": "It raises an error on long lists"
+      },
+      {
+        "id": "d",
+        "text": "It sorts the list first"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Emptying a list this way is O(n²). `deque.popleft()` is O(1)."
+  },
+  {
+    "id": "sq-08",
+    "topic": "stacks-queues",
+    "lesson": "queues",
+    "type": "single-choice",
+    "prompt": "What does `deque(maxlen=3)` do when a fourth item is appended?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raises an error"
+      },
+      {
+        "id": "b",
+        "text": "Grows to four items"
+      },
+      {
+        "id": "c",
+        "text": "Drops the item at the other end, keeping the newest three"
+      },
+      {
+        "id": "d",
+        "text": "Ignores the new item"
+      }
+    ],
+    "answer": "c",
+    "explanation": "It is handy for a \"last three orders\" screen."
+  },
+  {
+    "id": "sq-09",
+    "topic": "stacks-queues",
+    "lesson": "queues",
+    "type": "single-choice",
+    "prompt": "When should you use `queue.Queue` instead of `collections.deque`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Always: it is the official queue"
+      },
+      {
+        "id": "b",
+        "text": "When the queue holds strings"
+      },
+      {
+        "id": "c",
+        "text": "When the queue has more than 1,000 items"
+      },
+      {
+        "id": "d",
+        "text": "When threads pass work to each other"
+      }
+    ],
+    "answer": "d",
+    "explanation": "queue.Queue adds locking for threads. In a single thread, deque is simpler and faster."
+  },
+  {
+    "id": "sq-10",
+    "topic": "stacks-queues",
+    "lesson": "queues",
+    "type": "match-pair",
+    "prompt": "Match each deque method to what it does.",
+    "pairs": [
+      {
+        "left": "`append(x)`",
+        "right": "Add at the back"
+      },
+      {
+        "left": "`popleft()`",
+        "right": "Take from the front"
+      },
+      {
+        "left": "`pop()`",
+        "right": "Take from the back"
+      },
+      {
+        "left": "`appendleft(x)`",
+        "right": "Add at the front"
+      }
+    ],
+    "explanation": "append + popleft makes a queue; append + pop makes a stack."
+  },
+  {
+    "id": "sq-11",
+    "topic": "stacks-queues",
+    "lesson": "monotonic-stacks",
+    "type": "single-choice",
+    "prompt": "In `days_until_better()`, why does the stack hold day numbers rather than sales figures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The answer is a distance between days, so you need the day numbers"
+      },
+      {
+        "id": "b",
+        "text": "Sales figures cannot go on a stack"
+      },
+      {
+        "id": "c",
+        "text": "Day numbers use less memory"
+      },
+      {
+        "id": "d",
+        "text": "It makes the loop run backwards"
+      }
+    ],
+    "answer": "a",
+    "explanation": "You can always look up a day's sales from its number, but not the other way round."
+  },
+  {
+    "id": "sq-12",
+    "topic": "stacks-queues",
+    "lesson": "monotonic-stacks",
+    "type": "single-choice",
+    "prompt": "The `for` loop contains a `while` loop. Why is the monotonic stack still O(n)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The while loop runs at most once per day"
+      },
+      {
+        "id": "b",
+        "text": "Each day is pushed once and popped at most once: at most 2n stack operations"
+      },
+      {
+        "id": "c",
+        "text": "Python optimizes nested loops"
+      },
+      {
+        "id": "d",
+        "text": "It is actually O(n²)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Count operations, not loops. This is amortized reasoning, as in lesson 3.2."
+  },
+  {
+    "id": "sq-13",
+    "topic": "stacks-queues",
+    "lesson": "monotonic-stacks",
+    "type": "single-choice",
+    "prompt": "On day 5, sales are 47 and the stack holds days 2, 3 and 4 (sales 45, 40, 39). What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only day 4 pops"
+      },
+      {
+        "id": "b",
+        "text": "Nothing pops, day 5 is pushed"
+      },
+      {
+        "id": "c",
+        "text": "All three pop, then day 5 is pushed"
+      },
+      {
+        "id": "d",
+        "text": "Day 2 pops first"
+      }
+    ],
+    "answer": "c",
+    "explanation": "47 beats 39, then 40, then 45, so the while loop keeps popping from the top."
+  },
+  {
+    "id": "sq-14",
+    "topic": "stacks-queues",
+    "lesson": "monotonic-stacks",
+    "type": "ordering",
+    "prompt": "Put the steps for each new day in order.",
+    "items": [
+      {
+        "id": "s3",
+        "text": "Push today onto the stack"
+      },
+      {
+        "id": "s2",
+        "text": "Pop and record answers while today is higher"
+      },
+      {
+        "id": "s1",
+        "text": "Compare today with the day on top of the stack"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "explanation": "Today waits on the stack for a later, better day."
   }
 ]

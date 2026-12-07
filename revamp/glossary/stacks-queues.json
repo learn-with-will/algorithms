@@ -1,0 +1,44 @@
+[
+  {
+    "term": "stack",
+    "aliases": [
+      "LIFO"
+    ],
+    "definition": "A collection where the last item added is the first one taken out (LIFO); in Python, a list used with append() and pop().",
+    "definedIn": "stacks"
+  },
+  {
+    "term": "push",
+    "aliases": [],
+    "definition": "Put an item on the top of a stack.",
+    "definedIn": "stacks"
+  },
+  {
+    "term": "pop",
+    "aliases": [],
+    "definition": "Take the top item off a stack, or more generally remove and return an item.",
+    "definedIn": "stacks"
+  },
+  {
+    "term": "queue",
+    "aliases": [
+      "FIFO"
+    ],
+    "definition": "A collection where items leave in the order they arrived (FIFO); in Python, collections.deque with append() and popleft().",
+    "definedIn": "queues"
+  },
+  {
+    "term": "deque",
+    "aliases": [
+      "collections.deque"
+    ],
+    "definition": "collections.deque, a double-ended queue with O(1) adds and removals at both ends.",
+    "definedIn": "queues"
+  },
+  {
+    "term": "monotonic stack",
+    "aliases": [],
+    "definition": "A stack whose values stay in order from bottom to top; it answers \"next bigger item\" questions in one O(n) pass.",
+    "definedIn": "monotonic-stacks"
+  }
+]

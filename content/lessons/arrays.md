@@ -144,7 +144,7 @@ used for this course, the first version took about 3.6 seconds and the second ab
 
 ## Common mistakes
 
-- **Using a list as a queue.** `pop(0)` on a long list is O(n) per call. Use `collections.deque`.
+- **Taking items from the front of a long list.** `pop(0)` is O(n) per call. Use `collections.deque`.
 - **Removing items while looping over the same list.** Items shift under the loop and some get
   skipped. Build a new list instead, as in the Try it.
 - **Slicing inside a hot loop.** `items[1:]` copies. Use indexes or `itertools.islice`.

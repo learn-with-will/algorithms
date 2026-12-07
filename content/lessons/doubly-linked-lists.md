@@ -153,8 +153,8 @@ keeps its keys in a circular doubly linked list with a sentinel. The pure-Python
 `functools.lru_cache` does the same to track which result was used least recently.
 
 `collections.deque` is a doubly linked list too, but of *blocks*. In CPython each block holds 64
-items, which keeps the links few and the items close together in memory. You'll use it as a queue in
-lesson 5.2. Note that `deque.remove(x)` still searches for `x`, so it is O(n).
+items, which keeps the links few and the items close together in memory. You'll use it in lesson 5.2 for
+orders waiting their turn. Note that `deque.remove(x)` still searches for `x`, so it is O(n).
 
 ## Try it
 

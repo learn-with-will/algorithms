@@ -52,9 +52,9 @@ _Last in, first out and first in, first out: undo, brackets, waiting orders and 
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 5.1 | **Stacks** | `stacks` | Hands-on | Last in, first out: the kiosk's undo button with append and pop; checking the brackets in a promo rule such as (latte and (before 10 or member)). | `lifo-stack-operations`, `balanced-brackets-with-stacks` | L5 | ⬜ |
-| 5.2 | **Queues** | `queues` | Hands-on | First in, first out: orders waiting for the barista; collections.deque vs list.pop(0) measured on 100,000 orders; queue.Queue is for threads (one line). | `fifo-queue-operations`, `collections-deque-vs-list-pop0` | L5 | ⬜ |
-| 5.3 | **Monotonic stacks** | `monotonic-stacks` | Hands-on | "How many days until sales beat today?" in O(n) instead of O(n²): a stack kept in order, traced step by step. | `monotonic-stack-technique` | L5 | ⬜ |
+| 5.1 | **Stacks** | `stacks` | Hands-on | Last in, first out: the kiosk's undo button with append and pop; checking the brackets in a promo rule such as (latte and (before 10 or member)). | `lifo-stack-operations`, `balanced-brackets-with-stacks` | L5 | ✅ |
+| 5.2 | **Queues** | `queues` | Hands-on | First in, first out: orders waiting for the barista; collections.deque vs list.pop(0) measured on 100,000 orders; queue.Queue is for threads (one line). | `fifo-queue-operations`, `collections-deque-vs-list-pop0` | L5 | ✅ |
+| 5.3 | **Monotonic stacks** | `monotonic-stacks` | Hands-on | "How many days until sales beat today?" in O(n) instead of O(n²): a stack kept in order, traced step by step. | `monotonic-stack-technique` | L5 | ✅ |
 
 ### 6. Hash tables
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 11 written.
+**24 chapters, 73 lessons**, 14 written.
