@@ -1,0 +1,327 @@
+[
+  {
+    "id": "rt-01",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "single-choice",
+    "prompt": "Why does this course count steps instead of timing code with a stopwatch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A step count describes the algorithm on every machine; a timing describes one machine at one moment"
+      },
+      {
+        "id": "b",
+        "text": "Timing code is not possible in Python"
+      },
+      {
+        "id": "c",
+        "text": "Step counts are always smaller numbers"
+      },
+      {
+        "id": "d",
+        "text": "Stopwatch times ignore the input"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Times depend on the computer, other programs and the Python version; the number of steps does not."
+  },
+  {
+    "id": "rt-02",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "single-choice",
+    "prompt": "Linear search looks for an order number that is NOT in a list of n orders. How many comparisons does it make?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "n"
+      },
+      {
+        "id": "c",
+        "text": "n / 2"
+      },
+      {
+        "id": "d",
+        "text": "log₂ n"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It must check every order before it can say the number is missing: that is the worst case, n comparisons."
+  },
+  {
+    "id": "rt-03",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "fill-blank",
+    "prompt": "If every order is equally likely to be searched for, linear search makes (n + ______) / 2 comparisons on average.",
+    "answer": [
+      "1"
+    ],
+    "explanation": "Searching for the order at position i takes i comparisons; the average of 1, 2, …, n is (n + 1) / 2."
+  },
+  {
+    "id": "rt-04",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "multiple-choice",
+    "prompt": "Which lines of Python hide a loop over a list of n items? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "`target in orders`"
+      },
+      {
+        "id": "b",
+        "text": "`orders[5]`"
+      },
+      {
+        "id": "c",
+        "text": "`orders.index(target)`"
+      },
+      {
+        "id": "d",
+        "text": "`sum(orders)`"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "explanation": "in, index and sum all walk through the list; reading one slot by index is a single step."
+  },
+  {
+    "id": "rt-05",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "single-choice",
+    "prompt": "What is 4n² + 10n + 7 in Big-O notation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(4n²)"
+      },
+      {
+        "id": "b",
+        "text": "O(n² + n)"
+      },
+      {
+        "id": "c",
+        "text": "O(10n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n²)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Keep the fastest-growing term and drop its constant factor."
+  },
+  {
+    "id": "rt-06",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "single-choice",
+    "prompt": "Which Big-O fits checking every one of n orders against every one of m menu items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n · m)"
+      },
+      {
+        "id": "b",
+        "text": "O(n²)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n + m)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Two different inputs keep two letters, and the loops are nested, so the counts multiply."
+  },
+  {
+    "id": "rt-07",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "match-pair",
+    "prompt": "Match each symbol to what it promises about growth.",
+    "pairs": [
+      {
+        "left": "O",
+        "right": "At most"
+      },
+      {
+        "left": "Ω",
+        "right": "At least"
+      },
+      {
+        "left": "Θ",
+        "right": "Exactly: both at most and at least"
+      }
+    ],
+    "explanation": "O is an upper bound, Ω a lower bound and Θ a tight bound."
+  },
+  {
+    "id": "rt-08",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "single-choice",
+    "prompt": "To show that 3n + 2 is O(n) with the definition, which choice of c and n₀ works?",
+    "options": [
+      {
+        "id": "a",
+        "text": "c = 3 and n₀ = 1"
+      },
+      {
+        "id": "b",
+        "text": "c = 4 and n₀ = 2"
+      },
+      {
+        "id": "c",
+        "text": "c = 1 and n₀ = 100"
+      },
+      {
+        "id": "d",
+        "text": "c = 2 and n₀ = 2"
+      }
+    ],
+    "answer": "b",
+    "explanation": "For n ≥ 2, 3n + 2 ≤ 3n + n = 4n. With c = 3 the extra 2 never fits."
+  },
+  {
+    "id": "rt-09",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "single-choice",
+    "prompt": "Roughly how many times can you halve 1,000,000 before reaching 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 1,000"
+      },
+      {
+        "id": "b",
+        "text": "About 6"
+      },
+      {
+        "id": "c",
+        "text": "About 20"
+      },
+      {
+        "id": "d",
+        "text": "About 500,000"
+      }
+    ],
+    "answer": "c",
+    "explanation": "log₂ 1,000,000 ≈ 20: each halving throws away half of what is left."
+  },
+  {
+    "id": "rt-10",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "ordering",
+    "prompt": "Order these growth rates from slowest-growing to fastest-growing.",
+    "items": [
+      {
+        "id": "s6",
+        "text": "O(2ⁿ)"
+      },
+      {
+        "id": "s5",
+        "text": "O(n²)"
+      },
+      {
+        "id": "s4",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "s3",
+        "text": "O(n)"
+      },
+      {
+        "id": "s2",
+        "text": "O(log n)"
+      },
+      {
+        "id": "s1",
+        "text": "O(1)"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "explanation": "Each one eventually grows faster than every rate before it."
+  },
+  {
+    "id": "rt-11",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "single-choice",
+    "prompt": "A computer becomes 100 times faster. About how much more data can an O(n²) algorithm handle in the same time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 times more"
+      },
+      {
+        "id": "b",
+        "text": "2 times more"
+      },
+      {
+        "id": "c",
+        "text": "10,000 times more"
+      },
+      {
+        "id": "d",
+        "text": "10 times more"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Ten times the data means 10² = 100 times the steps, which the faster machine covers."
+  },
+  {
+    "id": "rt-12",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "multiple-choice",
+    "prompt": "Which statements about memory are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "sorted(prices) uses O(n) extra space"
+      },
+      {
+        "id": "b",
+        "text": "Space complexity counts the size of the input itself"
+      },
+      {
+        "id": "c",
+        "text": "An in-place algorithm works inside its input instead of building a copy"
+      },
+      {
+        "id": "d",
+        "text": "Using a set can never save time"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Space complexity counts extra memory. A set of seen items trades O(n) memory for faster lookups."
+  }
+]

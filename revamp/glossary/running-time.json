@@ -1,0 +1,92 @@
+[
+  {
+    "term": "basic operation",
+    "aliases": [],
+    "definition": "One step of an algorithm that takes roughly the same time whatever the input size, such as one comparison or one assignment.",
+    "definedIn": "counting-steps"
+  },
+  {
+    "term": "linear search",
+    "aliases": [],
+    "definition": "Looking through a list from the front, one item at a time, until the target is found or the list ends.",
+    "definedIn": "counting-steps"
+  },
+  {
+    "term": "worst case",
+    "aliases": [
+      "worst-case"
+    ],
+    "definition": "The largest number of steps an algorithm takes on any input of a given size.",
+    "definedIn": "counting-steps"
+  },
+  {
+    "term": "best case",
+    "aliases": [],
+    "definition": "The smallest number of steps an algorithm takes on any input of a given size.",
+    "definedIn": "counting-steps"
+  },
+  {
+    "term": "average case",
+    "aliases": [],
+    "definition": "The expected number of steps over inputs of a given size, under an assumption about how likely each input is.",
+    "definedIn": "counting-steps"
+  },
+  {
+    "term": "Big-O notation",
+    "aliases": [
+      "Big-O",
+      "O notation"
+    ],
+    "definition": "A way to describe how a step count grows with input size, keeping only the fastest-growing term without its constant.",
+    "definedIn": "big-o-notation"
+  },
+  {
+    "term": "Big Omega",
+    "aliases": [
+      "Ω"
+    ],
+    "definition": "Ω(g(n)): grows at least as fast as g(n), a lower bound.",
+    "definedIn": "big-o-notation"
+  },
+  {
+    "term": "Big Theta",
+    "aliases": [
+      "Θ"
+    ],
+    "definition": "Θ(g(n)): grows exactly like g(n), both an upper and a lower bound.",
+    "definedIn": "big-o-notation"
+  },
+  {
+    "term": "constant time",
+    "aliases": [
+      "O(1)"
+    ],
+    "definition": "O(1): the number of steps does not grow with the input size.",
+    "definedIn": "big-o-notation"
+  },
+  {
+    "term": "logarithm",
+    "aliases": [
+      "log",
+      "log₂"
+    ],
+    "definition": "log₂ n is how many times you can halve n before reaching 1: about 10 for a thousand, 20 for a million.",
+    "definedIn": "growth-rates"
+  },
+  {
+    "term": "space complexity",
+    "aliases": [
+      "extra space"
+    ],
+    "definition": "How the extra memory an algorithm needs grows with the input size, written in Big-O.",
+    "definedIn": "growth-rates"
+  },
+  {
+    "term": "in place",
+    "aliases": [
+      "in-place"
+    ],
+    "definition": "Working inside the input itself, with little extra memory, instead of building a copy.",
+    "definedIn": "growth-rates"
+  }
+]

@@ -13,8 +13,8 @@ _What an algorithm is, how to write one down, and how to know it is right._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 1.1 | **Algorithms** | `what-is-an-algorithm` | Concept | Corner Café's "is oat milk on the menu?" check as an algorithm: exact steps that always finish; problem vs instance; input and output; writing steps as plain words, pseudocode and Python; Euclid's GCD as the oldest example. | `what-is-an-algorithm`, `problems-and-instances`, `pseudocode-and-specification` | L1 | ⬜ |
-| 1.2 | **Correctness** | `correctness` | Concept | How to know an algorithm is right: preconditions and what happens when they're broken; a loop invariant (true before, kept by every pass, useful at the end) traced on "find the cheapest item"; testing against a slow, obvious version on random inputs. | `correctness-and-loop-invariants`, `loop-invariant-in-action`, `guarding-preconditions` | L1 | ⬜ |
+| 1.1 | **Algorithms** | `what-is-an-algorithm` | Concept | Corner Café's "is oat milk on the menu?" check as an algorithm: exact steps that always finish; problem vs instance; input and output; writing steps as plain words, pseudocode and Python; Euclid's GCD as the oldest example. | `what-is-an-algorithm`, `problems-and-instances`, `pseudocode-and-specification` | L1 | ✅ |
+| 1.2 | **Correctness** | `correctness` | Concept | How to know an algorithm is right: preconditions and what happens when they're broken; a loop invariant (true before, kept by every pass, useful at the end) traced on "find the cheapest item"; testing against a slow, obvious version on random inputs. | `correctness-and-loop-invariants`, `loop-invariant-in-action`, `guarding-preconditions` | L1 | ✅ |
 
 ### 2. Running time
 
@@ -22,9 +22,9 @@ _Counting the steps an algorithm takes, Big-O notation, and the growth rates you
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 2.1 | **Counting steps** | `counting-steps` | Concept | Why a stopwatch misleads; counting the comparisons linear search makes on the day's orders as the list grows (real counts from a run); best, worst and average case. | `linear-search-and-sentinel-search` | L9 | ⬜ |
-| 2.2 | **Big-O notation** | `big-o-notation` | Concept | Keep the fastest-growing term, drop the constants; the formal "c and n₀" definition in plain text; O as an upper bound, Ω and Θ in one short section; why O(n) is not "slow". | `asymptotic-notation-big-o`, `omega-and-theta-notation` | L2 | ⬜ |
-| 2.3 | **Growth rates** | `growth-rates` | Concept | O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ), O(n!) with step counts for n = 10, 1,000 and 1,000,000; a rough guide to how big n can get; memory use (extra space, in place). | `common-complexity-classes`, `space-complexity-and-auxiliary-memory` | L2 | ⬜ |
+| 2.1 | **Counting steps** | `counting-steps` | Concept | Why a stopwatch misleads; counting the comparisons linear search makes on the day's orders as the list grows (real counts from a run); best, worst and average case. | `linear-search-and-sentinel-search` | L9 | ✅ |
+| 2.2 | **Big-O notation** | `big-o-notation` | Concept | Keep the fastest-growing term, drop the constants; the formal "c and n₀" definition in plain text; O as an upper bound, Ω and Θ in one short section; why O(n) is not "slow". | `asymptotic-notation-big-o`, `omega-and-theta-notation` | L2 | ✅ |
+| 2.3 | **Growth rates** | `growth-rates` | Concept | O(1), O(log n), O(n), O(n log n), O(n²), O(2ⁿ), O(n!) with step counts for n = 10, 1,000 and 1,000,000; a rough guide to how big n can get; memory use (extra space, in place). | `common-complexity-classes`, `space-complexity-and-auxiliary-memory` | L2 | ✅ |
 
 ### 3. Arrays
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 0 written.
+**24 chapters, 73 lessons**, 5 written.

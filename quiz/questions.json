@@ -1,0 +1,586 @@
+[
+  {
+    "id": "ab-01",
+    "topic": "algorithm-basics",
+    "lesson": "what-is-an-algorithm",
+    "type": "single-choice",
+    "prompt": "Which of these is NOT one of the five properties Knuth lists for an algorithm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is written in a programming language"
+      },
+      {
+        "id": "b",
+        "text": "It always stops after a limited number of steps"
+      },
+      {
+        "id": "c",
+        "text": "Every step means exactly one thing"
+      },
+      {
+        "id": "d",
+        "text": "Every step is simple enough to actually carry out"
+      }
+    ],
+    "answer": "a",
+    "explanation": "An algorithm can be written in any notation, even plain English. Finite, definite, input, output and effective are the five properties."
+  },
+  {
+    "id": "ab-02",
+    "topic": "algorithm-basics",
+    "lesson": "what-is-an-algorithm",
+    "type": "single-choice",
+    "prompt": "The kiosk checks whether \"oat milk\" is in [\"espresso\", \"latte\", \"oat milk\"]. In algorithm terms, that particular list and name are…",
+    "options": [
+      {
+        "id": "a",
+        "text": "the problem itself"
+      },
+      {
+        "id": "b",
+        "text": "an instance of the problem"
+      },
+      {
+        "id": "c",
+        "text": "the algorithm"
+      },
+      {
+        "id": "d",
+        "text": "the postcondition"
+      }
+    ],
+    "answer": "b",
+    "explanation": "The problem is the general question (any list, any name). One specific list and name is an instance."
+  },
+  {
+    "id": "ab-03",
+    "topic": "algorithm-basics",
+    "lesson": "what-is-an-algorithm",
+    "type": "multiple-choice",
+    "prompt": "Which recipe steps would NOT be acceptable in an algorithm? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a pinch of salt"
+      },
+      {
+        "id": "b",
+        "text": "Add 5 grams of salt"
+      },
+      {
+        "id": "c",
+        "text": "Stir until it looks right"
+      },
+      {
+        "id": "d",
+        "text": "Stir 20 times"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "\"A pinch\" is not definite and \"until it looks right\" is not something a machine can check. The measured versions are fine."
+  },
+  {
+    "id": "ab-04",
+    "topic": "algorithm-basics",
+    "lesson": "what-is-an-algorithm",
+    "type": "fill-blank",
+    "prompt": "Euclid's algorithm finds the greatest common ______ of two whole numbers. (one word)",
+    "answer": [
+      "divisor"
+    ],
+    "explanation": "The GCD is the largest number that divides both numbers exactly: 12 for 84 and 60."
+  },
+  {
+    "id": "ab-05",
+    "topic": "algorithm-basics",
+    "lesson": "what-is-an-algorithm",
+    "type": "single-choice",
+    "prompt": "Why does Euclid's loop `while b != 0: a, b = b, a % b` always stop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a gets bigger on every pass"
+      },
+      {
+        "id": "b",
+        "text": "Python stops loops after 1,000 passes"
+      },
+      {
+        "id": "c",
+        "text": "a % b is always 0 after one pass"
+      },
+      {
+        "id": "d",
+        "text": "b gets smaller on every pass and can never go below zero"
+      }
+    ],
+    "answer": "d",
+    "explanation": "The remainder a % b is always smaller than b, so b shrinks every pass and must reach 0."
+  },
+  {
+    "id": "ab-06",
+    "topic": "algorithm-basics",
+    "lesson": "correctness",
+    "type": "single-choice",
+    "prompt": "Where should `cheapest(prices)` check that the list is not empty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the start, raising a ValueError with a clear message"
+      },
+      {
+        "id": "b",
+        "text": "With an assert statement at the start"
+      },
+      {
+        "id": "c",
+        "text": "At the end, returning 0 if nothing was found"
+      },
+      {
+        "id": "d",
+        "text": "Nowhere: an IndexError will happen anyway"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Guard the precondition with a clear error. assert is skipped when Python runs with -O, and returning 0 looks like a real price."
+  },
+  {
+    "id": "ab-07",
+    "topic": "algorithm-basics",
+    "lesson": "correctness",
+    "type": "ordering",
+    "prompt": "Put the three checks of a loop-invariant argument in the order you make them.",
+    "items": [
+      {
+        "id": "s3",
+        "text": "End: when the loop stops, it gives the postcondition"
+      },
+      {
+        "id": "s2",
+        "text": "Keep: each pass leaves it true"
+      },
+      {
+        "id": "s1",
+        "text": "Start: it is true before the first pass"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "explanation": "First show it holds before the loop, then that every pass keeps it, then use it when the loop ends."
+  },
+  {
+    "id": "ab-08",
+    "topic": "algorithm-basics",
+    "lesson": "correctness",
+    "type": "single-choice",
+    "prompt": "Which sentence is a useful loop invariant for `cheapest()`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "`best` is a number"
+      },
+      {
+        "id": "b",
+        "text": "`best` is the smallest of the prices looked at so far"
+      },
+      {
+        "id": "c",
+        "text": "`best` is the first price in the list"
+      },
+      {
+        "id": "d",
+        "text": "`best` is never negative"
+      }
+    ],
+    "answer": "b",
+    "explanation": "A useful invariant turns into the postcondition when the loop ends: after all prices, best is the smallest price."
+  },
+  {
+    "id": "ab-09",
+    "topic": "algorithm-basics",
+    "lesson": "correctness",
+    "type": "multiple-choice",
+    "prompt": "Which statements about random testing against a simple version are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It finds cases you did not think of"
+      },
+      {
+        "id": "b",
+        "text": "A thousand passing tests prove the code has no bugs"
+      },
+      {
+        "id": "c",
+        "text": "random.seed() lets you repeat a failure"
+      },
+      {
+        "id": "d",
+        "text": "The simple version must be fast"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Tests show bugs exist but cannot prove there are none; the simple version only has to be obviously right, not fast."
+  },
+  {
+    "id": "ab-10",
+    "topic": "algorithm-basics",
+    "lesson": "correctness",
+    "type": "match-pair",
+    "prompt": "Match each term to its meaning.",
+    "pairs": [
+      {
+        "left": "Precondition",
+        "right": "What the algorithm assumes before it runs"
+      },
+      {
+        "left": "Postcondition",
+        "right": "What the algorithm promises when it returns"
+      },
+      {
+        "left": "Loop invariant",
+        "right": "A sentence true at the top of every pass"
+      },
+      {
+        "left": "Instance",
+        "right": "One particular input to a problem"
+      }
+    ],
+    "explanation": "These four words describe what an algorithm needs, what it promises, why its loop works, and what it runs on."
+  },
+  {
+    "id": "rt-01",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "single-choice",
+    "prompt": "Why does this course count steps instead of timing code with a stopwatch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A step count describes the algorithm on every machine; a timing describes one machine at one moment"
+      },
+      {
+        "id": "b",
+        "text": "Timing code is not possible in Python"
+      },
+      {
+        "id": "c",
+        "text": "Step counts are always smaller numbers"
+      },
+      {
+        "id": "d",
+        "text": "Stopwatch times ignore the input"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Times depend on the computer, other programs and the Python version; the number of steps does not."
+  },
+  {
+    "id": "rt-02",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "single-choice",
+    "prompt": "Linear search looks for an order number that is NOT in a list of n orders. How many comparisons does it make?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1"
+      },
+      {
+        "id": "b",
+        "text": "n"
+      },
+      {
+        "id": "c",
+        "text": "n / 2"
+      },
+      {
+        "id": "d",
+        "text": "log₂ n"
+      }
+    ],
+    "answer": "b",
+    "explanation": "It must check every order before it can say the number is missing: that is the worst case, n comparisons."
+  },
+  {
+    "id": "rt-03",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "fill-blank",
+    "prompt": "If every order is equally likely to be searched for, linear search makes (n + ______) / 2 comparisons on average.",
+    "answer": [
+      "1"
+    ],
+    "explanation": "Searching for the order at position i takes i comparisons; the average of 1, 2, …, n is (n + 1) / 2."
+  },
+  {
+    "id": "rt-04",
+    "topic": "running-time",
+    "lesson": "counting-steps",
+    "type": "multiple-choice",
+    "prompt": "Which lines of Python hide a loop over a list of n items? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "`target in orders`"
+      },
+      {
+        "id": "b",
+        "text": "`orders[5]`"
+      },
+      {
+        "id": "c",
+        "text": "`orders.index(target)`"
+      },
+      {
+        "id": "d",
+        "text": "`sum(orders)`"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "d"
+    ],
+    "explanation": "in, index and sum all walk through the list; reading one slot by index is a single step."
+  },
+  {
+    "id": "rt-05",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "single-choice",
+    "prompt": "What is 4n² + 10n + 7 in Big-O notation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(4n²)"
+      },
+      {
+        "id": "b",
+        "text": "O(n² + n)"
+      },
+      {
+        "id": "c",
+        "text": "O(10n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n²)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Keep the fastest-growing term and drop its constant factor."
+  },
+  {
+    "id": "rt-06",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "single-choice",
+    "prompt": "Which Big-O fits checking every one of n orders against every one of m menu items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n · m)"
+      },
+      {
+        "id": "b",
+        "text": "O(n²)"
+      },
+      {
+        "id": "c",
+        "text": "O(n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n + m)"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Two different inputs keep two letters, and the loops are nested, so the counts multiply."
+  },
+  {
+    "id": "rt-07",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "match-pair",
+    "prompt": "Match each symbol to what it promises about growth.",
+    "pairs": [
+      {
+        "left": "O",
+        "right": "At most"
+      },
+      {
+        "left": "Ω",
+        "right": "At least"
+      },
+      {
+        "left": "Θ",
+        "right": "Exactly: both at most and at least"
+      }
+    ],
+    "explanation": "O is an upper bound, Ω a lower bound and Θ a tight bound."
+  },
+  {
+    "id": "rt-08",
+    "topic": "running-time",
+    "lesson": "big-o-notation",
+    "type": "single-choice",
+    "prompt": "To show that 3n + 2 is O(n) with the definition, which choice of c and n₀ works?",
+    "options": [
+      {
+        "id": "a",
+        "text": "c = 3 and n₀ = 1"
+      },
+      {
+        "id": "b",
+        "text": "c = 4 and n₀ = 2"
+      },
+      {
+        "id": "c",
+        "text": "c = 1 and n₀ = 100"
+      },
+      {
+        "id": "d",
+        "text": "c = 2 and n₀ = 2"
+      }
+    ],
+    "answer": "b",
+    "explanation": "For n ≥ 2, 3n + 2 ≤ 3n + n = 4n. With c = 3 the extra 2 never fits."
+  },
+  {
+    "id": "rt-09",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "single-choice",
+    "prompt": "Roughly how many times can you halve 1,000,000 before reaching 1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 1,000"
+      },
+      {
+        "id": "b",
+        "text": "About 6"
+      },
+      {
+        "id": "c",
+        "text": "About 20"
+      },
+      {
+        "id": "d",
+        "text": "About 500,000"
+      }
+    ],
+    "answer": "c",
+    "explanation": "log₂ 1,000,000 ≈ 20: each halving throws away half of what is left."
+  },
+  {
+    "id": "rt-10",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "ordering",
+    "prompt": "Order these growth rates from slowest-growing to fastest-growing.",
+    "items": [
+      {
+        "id": "s6",
+        "text": "O(2ⁿ)"
+      },
+      {
+        "id": "s5",
+        "text": "O(n²)"
+      },
+      {
+        "id": "s4",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "s3",
+        "text": "O(n)"
+      },
+      {
+        "id": "s2",
+        "text": "O(log n)"
+      },
+      {
+        "id": "s1",
+        "text": "O(1)"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6"
+    ],
+    "explanation": "Each one eventually grows faster than every rate before it."
+  },
+  {
+    "id": "rt-11",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "single-choice",
+    "prompt": "A computer becomes 100 times faster. About how much more data can an O(n²) algorithm handle in the same time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 times more"
+      },
+      {
+        "id": "b",
+        "text": "2 times more"
+      },
+      {
+        "id": "c",
+        "text": "10,000 times more"
+      },
+      {
+        "id": "d",
+        "text": "10 times more"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Ten times the data means 10² = 100 times the steps, which the faster machine covers."
+  },
+  {
+    "id": "rt-12",
+    "topic": "running-time",
+    "lesson": "growth-rates",
+    "type": "multiple-choice",
+    "prompt": "Which statements about memory are true? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "sorted(prices) uses O(n) extra space"
+      },
+      {
+        "id": "b",
+        "text": "Space complexity counts the size of the input itself"
+      },
+      {
+        "id": "c",
+        "text": "An in-place algorithm works inside its input instead of building a copy"
+      },
+      {
+        "id": "d",
+        "text": "Using a set can never save time"
+      }
+    ],
+    "answer": [
+      "a",
+      "c"
+    ],
+    "explanation": "Space complexity counts extra memory. A set of seen items trades O(n) memory for faster lookups."
+  }
+]
