@@ -119,8 +119,8 @@ _Why comparison sorts stop at n log n, and the counting, radix and bucket sorts 
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 11.1 | **Counting sort** | `counting-sort` | Hands-on | Why sorts that compare can't beat n log n (the decision tree, in plain words); sorting orders by table number 1–20 by counting; O(n + k); the stable version. | `comparison-sort-lower-bound`, `counting-sort-algorithm` | L16 | ⬜ |
-| 11.2 | **Radix sort and bucket sort** | `radix-and-bucket-sort` | Hands-on | Six-digit receipt numbers sorted digit by digit (LSD radix sort); bucket sort for evenly spread values; choosing a sort, and what Python's own sort does. | `radix-sort-lsd-and-msd`, `bucket-sort-distribution`, `when-to-use-non-comparison-sorts` | L16 | ⬜ |
+| 11.1 | **Counting sort** | `counting-sort` | Hands-on | Why sorts that compare can't beat n log n (the decision tree, in plain words); sorting orders by table number 1–20 by counting; O(n + k); the stable version. | `comparison-sort-lower-bound`, `counting-sort-algorithm` | L16 | ✅ |
+| 11.2 | **Radix sort and bucket sort** | `radix-and-bucket-sort` | Hands-on | Six-digit receipt numbers sorted digit by digit (LSD radix sort); bucket sort for evenly spread values; choosing a sort, and what Python's own sort does. | `radix-sort-lsd-and-msd`, `bucket-sort-distribution`, `when-to-use-non-comparison-sorts` | L16 | ✅ |
 
 ### 12. Heaps
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 32 written.
+**24 chapters, 73 lessons**, 34 written.

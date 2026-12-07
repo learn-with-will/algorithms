@@ -104,6 +104,12 @@
     "definedIn": "hash-tables"
   },
   {
+    "term": "bucket sort",
+    "aliases": [],
+    "definition": "A sort that spreads values over equal slices of their range, sorts each slice and joins them; O(n) on average for evenly spread values.",
+    "definedIn": "radix-and-bucket-sort"
+  },
+  {
     "term": "call stack",
     "aliases": [],
     "definition": "The stack of frames for all calls that have started but not yet returned; only the top one runs.",
@@ -128,6 +134,14 @@
     "definedIn": "hash-tables"
   },
   {
+    "term": "comparison sort",
+    "aliases": [
+      "comparison sorts"
+    ],
+    "definition": "A sort that learns about the order only by comparing pairs of items; it needs about n log₂ n comparisons in the worst case.",
+    "definedIn": "counting-sort"
+  },
+  {
     "term": "constant time",
     "aliases": [
       "O(1)"
@@ -142,6 +156,12 @@
     ],
     "definition": "An algorithm is correct when it gives the right output for every instance it promises to handle.",
     "definedIn": "correctness"
+  },
+  {
+    "term": "counting sort",
+    "aliases": [],
+    "definition": "A sort for whole-number keys from 0 to k that counts each key instead of comparing; O(n + k).",
+    "definedIn": "counting-sort"
   },
   {
     "term": "deque",
@@ -422,6 +442,14 @@
     "definedIn": "quicksort"
   },
   {
+    "term": "radix sort",
+    "aliases": [
+      "LSD radix sort"
+    ],
+    "definition": "A sort that orders keys one digit at a time with a stable pass per digit; O(d × (n + b)).",
+    "definedIn": "radix-and-bucket-sort"
+  },
+  {
     "term": "recurrence",
     "aliases": [],
     "definition": "An equation giving an algorithm's time for size n in terms of its time on smaller sizes, such as T(n) = 2T(n/2) + n.",
@@ -519,6 +547,12 @@
     "aliases": [],
     "definition": "A partition into items smaller than, equal to and bigger than the pivot, so repeated values are handled in one pass.",
     "definedIn": "slow-quicksort"
+  },
+  {
+    "term": "Timsort",
+    "aliases": [],
+    "definition": "Python's built-in sort: a stable merge sort that finds runs already in order and merges them.",
+    "definedIn": "sorting-in-python"
   },
   {
     "term": "two pointers",
