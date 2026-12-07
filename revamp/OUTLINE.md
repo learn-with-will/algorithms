@@ -128,9 +128,9 @@ _Binary heaps, their push and pop operations, and priority queues with heapq._
 
 | # | Lesson | Slug | Kind | Content | Old bites | Old lessons | Status |
 |---|---|---|---|---|---|---|---|
-| 12.1 | **Binary heaps** | `binary-heaps` | Hands-on | The order with the earliest pickup time always on top: the heap property; a complete tree stored in a list (children at 2i + 1 and 2i + 2); tree drawing ↔ list. | `binary-heap-properties`, `array-representation-of-heaps` | L12 | ⬜ |
-| 12.2 | **Heap operations** | `heap-operations` | Hands-on | Push (sift up) and pop (sift down) in O(log n), each with a stepped diagram; building a heap from a list in O(n), not O(n log n). | `sift-up-and-sift-down`, `linear-time-build-heap` | L12 | ⬜ |
-| 12.3 | **Priority queues** | `priority-queues` | Hands-on | heapq for the kitchen's next order (tuples and tie-breakers); top 3 best sellers with nlargest; heapq.merge; the max-heap functions added in Python 3.14; heapsort in five lines. | `heapsort-and-heapq-module` | L12 | ⬜ |
+| 12.1 | **Binary heaps** | `binary-heaps` | Hands-on | The order with the earliest pickup time always on top: the heap property; a complete tree stored in a list (children at 2i + 1 and 2i + 2); tree drawing ↔ list. | `binary-heap-properties`, `array-representation-of-heaps` | L12 | ✅ |
+| 12.2 | **Heap operations** | `heap-operations` | Hands-on | Push (sift up) and pop (sift down) in O(log n), each with a stepped diagram; building a heap from a list in O(n), not O(n log n). | `sift-up-and-sift-down`, `linear-time-build-heap` | L12 | ✅ |
+| 12.3 | **Priority queues** | `priority-queues` | Hands-on | heapq for the kitchen's next order (tuples and tie-breakers); top 3 best sellers with nlargest; heapq.merge; the max-heap functions added in Python 3.14; heapsort in five lines. | `heapsort-and-heapq-module` | L12 | ✅ |
 
 ### 13. Binary search trees
 
@@ -285,4 +285,4 @@ _Problems with no known fast algorithm, a method for new problems, and the final
 | L23 | `backtracking` | backtracking, permutations-and-pruning |
 | L24 | `string-matching` | string-matching, knuth-morris-pratt, rabin-karp |
 
-**24 chapters, 73 lessons**, 34 written.
+**24 chapters, 73 lessons**, 37 written.

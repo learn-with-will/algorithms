@@ -1,0 +1,51 @@
+[
+  {
+    "term": "heap",
+    "aliases": [
+      "heaps",
+      "min-heap",
+      "max-heap",
+      "binary heap"
+    ],
+    "definition": "A complete binary tree, stored in a list, where every parent is no bigger than its children (a min-heap) or no smaller (a max-heap).",
+    "definedIn": "binary-heaps"
+  },
+  {
+    "term": "heap property",
+    "aliases": [],
+    "definition": "The rule that every parent in a min-heap is smaller than or equal to its children.",
+    "definedIn": "binary-heaps"
+  },
+  {
+    "term": "complete tree",
+    "aliases": [],
+    "definition": "A tree whose levels are all full except possibly the last, which fills from the left.",
+    "definedIn": "binary-heaps"
+  },
+  {
+    "term": "sift up",
+    "aliases": [],
+    "definition": "Swapping an item with its parent while it is smaller, after a push.",
+    "definedIn": "heap-operations"
+  },
+  {
+    "term": "sift down",
+    "aliases": [],
+    "definition": "Swapping an item with its smaller child while that child is smaller, after a pop or when building a heap.",
+    "definedIn": "heap-operations"
+  },
+  {
+    "term": "priority queue",
+    "aliases": [
+      "priority queues"
+    ],
+    "definition": "A collection that always hands out its most urgent item first; usually built on a heap.",
+    "definedIn": "priority-queues"
+  },
+  {
+    "term": "heapsort",
+    "aliases": [],
+    "definition": "A sort that builds a heap and pops every item; O(n log n), not stable.",
+    "definedIn": "priority-queues"
+  }
+]

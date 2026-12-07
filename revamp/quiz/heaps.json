@@ -1,0 +1,325 @@
+[
+  {
+    "id": "hp-01",
+    "topic": "heaps",
+    "lesson": "binary-heaps",
+    "type": "single-choice",
+    "prompt": "What does the min-heap property say?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every parent is smaller than or equal to its children"
+      },
+      {
+        "id": "b",
+        "text": "The list is sorted"
+      },
+      {
+        "id": "c",
+        "text": "Left children are smaller than right children"
+      },
+      {
+        "id": "d",
+        "text": "Every level holds the same number of items"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Only the root is guaranteed to be the smallest; the rest is partly ordered."
+  },
+  {
+    "id": "hp-02",
+    "topic": "heaps",
+    "lesson": "binary-heaps",
+    "type": "fill-blank",
+    "prompt": "In a heap stored in a Python list, the children of position i are at 2i + 1 and ___.",
+    "answer": [
+      "2i + 2",
+      "2*i+2",
+      "2i+2"
+    ],
+    "explanation": "The parent of position i is at (i − 1) // 2."
+  },
+  {
+    "id": "hp-03",
+    "topic": "heaps",
+    "lesson": "binary-heaps",
+    "type": "single-choice",
+    "prompt": "Is `[1, 5, 2, 9, 6, 3]` a min-heap?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No: it isn't sorted"
+      },
+      {
+        "id": "b",
+        "text": "Yes: every item is at least as big as its parent"
+      },
+      {
+        "id": "c",
+        "text": "No: 5 is bigger than 2"
+      },
+      {
+        "id": "d",
+        "text": "No: a heap must have 7 items"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Parents: 1 over 5 and 2; 5 over 9 and 6; 2 over 3."
+  },
+  {
+    "id": "hp-04",
+    "topic": "heaps",
+    "lesson": "binary-heaps",
+    "type": "single-choice",
+    "prompt": "Why can a heap be stored in a list with no gaps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its items are sorted"
+      },
+      {
+        "id": "b",
+        "text": "It never has more than 7 items"
+      },
+      {
+        "id": "c",
+        "text": "It is a complete tree: every level is full except the last, which fills from the left"
+      },
+      {
+        "id": "d",
+        "text": "Python lists can hold trees"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Numbering the nodes level by level gives positions 0, 1, 2, … with no holes."
+  },
+  {
+    "id": "hp-05",
+    "topic": "heaps",
+    "lesson": "heap-operations",
+    "type": "ordering",
+    "prompt": "Put the steps of pop() in order.",
+    "items": [
+      {
+        "id": "s4",
+        "text": "Return the remembered root"
+      },
+      {
+        "id": "s3",
+        "text": "Swap it with its smaller child while that child is smaller"
+      },
+      {
+        "id": "s2",
+        "text": "Move the last item to the root"
+      },
+      {
+        "id": "s1",
+        "text": "Remember the root"
+      }
+    ],
+    "answer": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "explanation": "Moving the last item keeps the tree complete; sifting down restores the heap property."
+  },
+  {
+    "id": "hp-06",
+    "topic": "heaps",
+    "lesson": "heap-operations",
+    "type": "single-choice",
+    "prompt": "How long do push and pop take on a heap of n items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(1)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(log n)"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Each swaps along one path from root to leaf, about log₂ n levels."
+  },
+  {
+    "id": "hp-07",
+    "topic": "heaps",
+    "lesson": "heap-operations",
+    "type": "single-choice",
+    "prompt": "When sifting down, which child does the item swap with?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The smaller child"
+      },
+      {
+        "id": "b",
+        "text": "The left child"
+      },
+      {
+        "id": "c",
+        "text": "The right child"
+      },
+      {
+        "id": "d",
+        "text": "Either child that is smaller than it"
+      }
+    ],
+    "answer": "a",
+    "explanation": "Swapping with the bigger child would put it above a smaller one."
+  },
+  {
+    "id": "hp-08",
+    "topic": "heaps",
+    "lesson": "heap-operations",
+    "type": "single-choice",
+    "prompt": "How long does building a heap bottom-up (sift down every parent, last first) take?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(log n)"
+      },
+      {
+        "id": "b",
+        "text": "O(n)"
+      },
+      {
+        "id": "c",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "d",
+        "text": "O(n²)"
+      }
+    ],
+    "answer": "b",
+    "explanation": "Most nodes are near the bottom and move at most a level or two."
+  },
+  {
+    "id": "hp-09",
+    "topic": "heaps",
+    "lesson": "priority-queues",
+    "type": "single-choice",
+    "prompt": "Why push `(pickup, number, item)` rather than `(pickup, item)`?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It makes the heap smaller"
+      },
+      {
+        "id": "b",
+        "text": "heapq needs three fields"
+      },
+      {
+        "id": "c",
+        "text": "The number breaks ties, so items are never compared"
+      },
+      {
+        "id": "d",
+        "text": "It sorts by number first"
+      }
+    ],
+    "answer": "c",
+    "explanation": "If two pickups tie and the items can't be compared, heappush raises TypeError."
+  },
+  {
+    "id": "hp-10",
+    "topic": "heaps",
+    "lesson": "priority-queues",
+    "type": "single-choice",
+    "prompt": "What does `heapq.nlargest(3, sales)` cost on n items?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n log n): it sorts everything"
+      },
+      {
+        "id": "b",
+        "text": "O(n²)"
+      },
+      {
+        "id": "c",
+        "text": "O(1)"
+      },
+      {
+        "id": "d",
+        "text": "O(n log 3): it keeps a heap of only 3"
+      }
+    ],
+    "answer": "d",
+    "explanation": "It scans once, keeping a heap of size k."
+  },
+  {
+    "id": "hp-11",
+    "topic": "heaps",
+    "lesson": "priority-queues",
+    "type": "multiple-choice",
+    "prompt": "Which functions are in `heapq` from Python 3.14 on? Select all that apply.",
+    "options": [
+      {
+        "id": "a",
+        "text": "heapify_max()"
+      },
+      {
+        "id": "b",
+        "text": "sort_max()"
+      },
+      {
+        "id": "c",
+        "text": "heappop_max()"
+      },
+      {
+        "id": "d",
+        "text": "peek()"
+      },
+      {
+        "id": "e",
+        "text": "heappushpop_max()"
+      }
+    ],
+    "answer": [
+      "a",
+      "c",
+      "e"
+    ],
+    "explanation": "Python 3.14 added max-heap versions: heapify_max, heappush_max, heappop_max, heapreplace_max, heappushpop_max."
+  },
+  {
+    "id": "hp-12",
+    "topic": "heaps",
+    "lesson": "priority-queues",
+    "type": "single-choice",
+    "prompt": "Which is true of heapsort?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O(n) on sorted data"
+      },
+      {
+        "id": "b",
+        "text": "O(n log n) in every case, but not stable"
+      },
+      {
+        "id": "c",
+        "text": "Stable, like merge sort"
+      },
+      {
+        "id": "d",
+        "text": "Python's built-in sort"
+      }
+    ],
+    "answer": "b",
+    "explanation": "In practice it is slower than merge sort or quicksort."
+  }
+]

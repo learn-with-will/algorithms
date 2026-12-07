@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 274" width="560" height="274" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14">
+  <title>A min-heap of seven pickup times drawn as a tree. 12:05 is at the top, position 0. Its children are 12:15 at position 1 and 12:10 at position 2. 12:15 has children 12:40 and 12:20 at positions 3 and 4; 12:10 has children 12:30 and 12:25 at positions 5 and 6. Every parent is earlier than its children.</title>
+  <rect x="0.5" y="0.5" width="559" height="273" rx="12" fill="#ffffff" stroke="#d6d3d1"/>
+  <text x="24" y="34" font-weight="700" fill="#1f2937">A heap: each parent is earlier than its children</text>
+  <line x1="125.7" y1="136.0" x2="48.6" y2="198.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <line x1="125.7" y1="136.0" x2="202.9" y2="198.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <line x1="280.0" y1="74.0" x2="125.7" y2="136.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <line x1="280.0" y1="74.0" x2="434.3" y2="136.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <line x1="434.3" y1="136.0" x2="357.1" y2="198.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <line x1="434.3" y1="136.0" x2="511.4" y2="198.0" stroke="#a8a29e" stroke-width="1.6"/>
+  <rect x="22.6" y="181.0" width="52" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="48.6" y="203.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">12:40</text>
+  <text x="77.6" y="185.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[3]</text>
+  <rect x="99.7" y="119.0" width="52" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="125.7" y="141.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">12:15</text>
+  <text x="154.7" y="123.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[1]</text>
+  <rect x="176.9" y="181.0" width="52" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="202.9" y="203.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">12:20</text>
+  <text x="231.9" y="185.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[4]</text>
+  <rect x="254.0" y="57.0" width="52" height="34" rx="17" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="280.0" y="79.7" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">12:05</text>
+  <text x="309.0" y="61.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[0]</text>
+  <rect x="331.1" y="181.0" width="52" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="357.1" y="203.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">12:30</text>
+  <text x="386.1" y="185.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[5]</text>
+  <rect x="408.3" y="119.0" width="52" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="434.3" y="141.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">12:10</text>
+  <text x="463.3" y="123.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[2]</text>
+  <rect x="485.4" y="181.0" width="52" height="34" rx="17" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1"/>
+  <text x="511.4" y="203.7" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">12:25</text>
+  <text x="540.4" y="185.0" font-size="11" font-weight="700" fill="#78716c" font-family="ui-monospace, Consolas, monospace">[6]</text>
+  <text x="24" y="262" font-size="13" fill="#78716c">As a list: 12:05 12:15 12:10 12:40 12:20 12:30 12:25. Children of [i] are at [2i+1] and [2i+2].</text>
+</svg>
