@@ -1,152 +1,91 @@
-You are a senior computer-science educator writing a single self-contained lesson
-for a frontend-only "Algorithms Learning Portal". Produce content that is accurate
-for a modern algorithms & data-structures course, with all implementations in
-**Python 3** (idiomatic, runnable, standard library only). Do not invent APIs,
-complexities, or history.
+# Algorithms Course: Authoring Contract (guided format)
 
->>> TRUTH ABOVE ALL: Every statement, complexity bound, correctness claim, code
-example, and historical attribution MUST be factually correct and verifiable
-against authoritative sources. Never invent, guess, or approximate. If you are not
-certain something is true, leave it out rather than state it — an accurate lesson
-with less content beats a fuller one with a single falsehood.
+Every lesson and quiz question in this course follows this contract. Facts below were checked on
+**2026-12-07** with **CPython 3.15.2** and **CPython 3.14.10** and **mypy 2.4.1**. Re-check a fact
+before editing a lesson that states it, and update the date here.
 
-Authoritative sources (cite/verify against these):
-- CLRS — Cormen, Leiserson, Rivest, Stein, *Introduction to Algorithms*, 4th ed. (MIT Press, 2022).
-- Sedgewick & Wayne, *Algorithms*, 4th ed. (Princeton) and algs4.cs.princeton.edu.
-- Skiena, *The Algorithm Design Manual*, 3rd ed.
-- Official Python docs (docs.python.org) for anything language-specific:
-  `list`, `dict`/`set`, `heapq`, `bisect`, `collections.deque`, `sys.setrecursionlimit`, etc.
+## Truth above all
 
-Be especially careful with these high-risk claims:
-- **Asymptotic bounds**: give best / average / worst separately when they differ,
-  and state whether a bound is worst-case or amortized. (e.g. Python `list.append`
-  is *amortized* O(1); hash-table lookup is O(1) *average*, O(n) worst.)
-- **Space complexity**, including recursion-stack space and whether an algorithm is
-  **in-place**.
-- **Stability** of sorts (insertion/merge stable; selection/heap/quicksort not, in
-  their usual forms). Python's built-in `sorted`/`list.sort` (Timsort) IS stable.
-- **Preconditions**: e.g. binary search requires a *sorted* sequence; Dijkstra
-  requires *non-negative* edge weights; counting/radix sort require bounded integer keys.
-- **Lower bounds**: comparison sorts are Ω(n log n); explain why counting/radix beat it.
-- Correctness reasoning: loop invariants, base/recursive cases, why termination holds.
+Every complexity bound, correctness claim, code example, output, timing and attribution must be
+correct and checkable. If you can't verify something, leave it out: a shorter lesson beats one with a
+single falsehood. High-risk claims:
 
-=== INPUTS (I fill these in) ===
-Topic:         "Big-O and Complexity Analysis"
-Level:         beginner
-Lesson number: 2
+- **Bounds:** say whether a bound is worst case, average, expected or amortized, and give them
+  separately when they differ (quicksort, hash tables, Rabin–Karp, `list.append`).
+- **Preconditions:** binary search needs sorted input; Dijkstra needs non-negative weights;
+  counting and radix sort need small integer keys; topological sort needs a DAG.
+- **Stability and space:** which sorts are stable, which are in place, and recursion-stack space.
+- **Python facts** come from docs.python.org and a real run, never from memory.
+- **History:** names and years only with a source (Kruskal 1956, Prim 1957 and Jarník 1930,
+  Huffman 1952, Levenshtein 1965, Knuth–Morris–Pratt 1977, Rabin–Karp 1987). Use names, not
+  pronouns, for real people; people in the café example are "they".
+- **Complexity theory:** P vs NP is open; NP means "checkable in polynomial time", not "not
+  polynomial"; the 0/1 knapsack table is pseudo-polynomial.
 
-=== WHAT TO OUTPUT ===
-Return EXACTLY two fenced blocks and nothing else (no preamble, no closing chatter):
+Sources: CLRS (4th ed., 2022), Sedgewick & Wayne (*Algorithms*, 4th ed.), Skiena (*The Algorithm
+Design Manual*, 3rd ed.), and the Python documentation.
 
-1. A ```markdown block: the complete lesson file, including YAML front-matter.
-2. A ```json block: the single object to add to course-manifest.json.
+## Audience and format
 
-=== FILE 1: the lesson Markdown ===
-It will be saved to:  public/content/<level>/<slug>.md
-(<slug> is a kebab-case slug you derive from the Topic, e.g. "binary-search".)
+- Beginners who can read a little Python. Every term is explained the first time it appears; a term
+  taught later gets a pointer to its lesson ("lesson 20.3"). Math is plain text: O(n log n), 2^n, n!.
+- Guided format of the shared course shell: `content/topics.json` (chapters with `track`), one
+  Markdown file per lesson, `content/glossary.json`, `quiz/questions.json` (at least 8 per chapter),
+  `content/legacy.json` (the 24 lessons of the old React app).
+- **Generated files** come from `revamp/outline.json`, `revamp/quiz/<chapter>.json` and
+  `revamp/glossary/<chapter>.json`; run `python revamp/build.py` after editing them. Old bite slugs
+  are `aliases` in front matter and must match the outline (the build script checks).
+- Front matter: `slug`, `title` (a noun; Fix-it titles name the symptom), `topic`, `kind`
+  (`concept`, `task` shown as **Hands-on**, `build` shown as **Project**, `troubleshoot` shown as
+  **Fix it**), `summary` and `goal` (≤160 characters, no escaped quotes), `requires` (≤4 slugs),
+  `aliases`, `tags`, `related`.
+- Sections: concept and task = `## Why you need it` … noun headings … (`## Try it` for every task)
+  … `## Common mistakes` … `## Recap`; build = `What you'll build / Steps (**Step N.**) / Check your
+  work / Solution / Recap`; troubleshoot = `What you see / Why it happens / How to fix it / Recap`.
+- Each section opens with `> **Key idea:** … **bold words** …`; close with "**You now know …** Next,
+  lesson X …". Try-it sections end with "Check your work:" and concrete values that were run.
+- At most 4 images and 16 code blocks per lesson. Tables of ≤4 short columns so pages fit 375 px.
 
-Start the file with YAML front-matter delimited by lines of exactly three dashes:
+## Code rules
 
----
-id: lesson-NN            # lesson-<number, zero-padded to 2>
-slug: <kebab-slug>
-title: "<Human Title>"
-level: <the level I gave>
-order: NN                # same number as id
-duration: <realistic whole-minute reading time, ~15–40 based on depth>
-tags:
-  - <tag>
-  - <tag>               # 3–6 lowercase kebab-case tags
----
+- Python 3.14+, standard library only, `mypy --strict` clean. Use PEP 695 `type` aliases and
+  `X | None`. Money is integer cents; times are whole numbers or `"HH:MM"` strings.
+- A code block's first line is the file name (`# dijkstra.py`), which becomes a file tab. Continue a
+  file with `# dijkstra.py (continued)` (imports are not repeated); `(excerpt)` or `(sketch)` blocks
+  are shown but not run. At most 25 lines per block.
+- REPL blocks start with `>>>` and run as doctests with fresh globals, importing from the files.
+- Output after "`python x.py` prints:" goes in a ```text block and is checked against a real run;
+  timings match any number, but the numbers shown must come from a run on 3.15.
+- No mutable default arguments; avoid `global` except where a lesson counts calls on purpose.
 
-Then the lesson body, using these TOP-LEVEL `#` section headings, IN THIS ORDER
-(omit a section only if it truly does not apply):
+## Running example
 
-# Learning Objectives         (4–6 bullet "you will be able to…" items)
-# Why This Concept Exists      (motivation: the problem it solves, when to reach for it)
-# Concept Explanation          (the core teaching; use ### subsections as needed)
-# Key Terminology              (bulleted term → definition list)
-# Complexity                   (a Markdown TABLE — see below)
-# Implementation in Python     (one focused, runnable code block showing the essential shape)
-# Real World Analogy           (one vivid, accurate analogy)
-# Examples                     (use ## subheadings, see rules below)
-# Common Mistakes              (bulleted; each names the mistake and the fix)
-# Best Practices               (bulleted, actionable)
-# Summary                      (bulleted recap of every key point)
-# Flash Cards                  (SPECIAL FORMAT — see below)
-# Exercises                    (### Easy, ### Medium, ### Challenging)
-# Further Reading              (bulleted links/citations to the authoritative sources)
+**Corner Café**: the till and order log (L latte, T tea, C cake, S scone, M muffin), the kitchen
+queue, the price list, the delivery map (`delivery_map.py`: café, ana, ben, cai, dee, eli, plus gus
+and hal across the river), catering prep steps (`prep.py`), five branches linked by cables
+(`branches.py`), loyalty tokens worth 1, 3 and 4, the back room's bookings, and the projects in
+lessons 7.4, 15.1 and 24.3.
 
-=== THE COMPLEXITY TABLE (algorithms-specific, required) ===
-Under `# Complexity`, give a table of the operation(s) or cases this lesson covers.
-Use one of these shapes as appropriate, and NEVER list a bound you cannot verify:
+## Verification contract
 
-| Operation / Case | Time (best) | Time (avg) | Time (worst) | Space |
-| ---------------- | ----------- | ---------- | ------------ | ----- |
-| ...              | O(...)      | O(...)     | O(...)       | O(...) |
+- `revamp/tools/check.py` extracts every lesson's files (borrowing files from `requires:` lessons
+  and their requires), runs them on every interpreter given (`--py` or `CHECK_PYTHONS`), runs REPL
+  blocks as doctests, compares output blocks, repeats each run with a second `PYTHONHASHSEED`, and
+  runs `mypy --strict` (`--mypy` or `CHECK_MYPY`).
+- Each algorithm is cross-checked against a brute force or the standard library on random inputs;
+  Try-it solutions are run too.
+- Diagrams are generated by `revamp/tools/diagrams/chNN.py`; scripts compute what they draw and
+  `assert` it matches the lesson. Alt text must not contain `[` or `]`.
+- Check new pages at 375 px on the dev server before committing.
 
-For sorting lessons, also state **stable? (yes/no)** and **in-place? (yes/no)** in
-prose or an extra column. If a structure/algorithm has a single tight bound, a
-2-column `Operation | Complexity` table is fine. Note amortized vs worst-case explicitly.
+## Where volatile facts live
 
-=== EXAMPLES section rules ===
-- Provide three, each as a `##` subheading:
-  `## Example 1 — Basic: <name>`, `## Example 2 — Real-world: <name>`,
-  `## Example 3 — Best practice / edge case: <name>`.
-- After each example's code, add a short "**Why this is good:** …" paragraph.
-- Where it clarifies behaviour, include a small ASCII trace/diagram in a `text`
-  fence (e.g. how an array is partitioned, how a call tree unfolds) — keep it accurate.
+| Fact | Lessons |
+|---|---|
+| Python 3.14+ messages (unhashable key, RecursionError: Stack overflow) | 6.1, 7.2 |
+| Recursion limit 1,000 by default | 4.3, 7.2, 7.3, 10.2, 20.1 |
+| `heapq` max-heap functions public from 3.14 | 12.3 |
+| Measured timings (each lesson's race script) | 2.1, 3.1, 5.2, 5.3, 6.1, 6.3, 9.3, 10.2, 10.3, 11.1, 11.2, 12.2, 13.4, 15.1, 18.1, 21.3, 22.2, 23.1, 23.2, 24.1, 24.2 |
+| Call counts (fewest tokens: 2,550,408 plain, 86 memoized) | 20.1 |
 
-=== FLASH CARDS — EXACT FORMAT (this is parsed by the app) ===
-Under the `# Flash Cards` heading, write 5–7 cards. Each card is TWO ADJACENT
-lines with NO blank line between them, and a blank line BETWEEN cards:
-
-Q: <question>
-A: <answer>
-
-Q: <next question>
-A: <next answer>
-
-Do NOT use headings, bullets, or bold labels inside Flash Cards — just the
-`Q:` / `A:` line pairs. Keep each Q and each A on a single line.
-
-=== CODE RULES ===
-- Every code fence MUST declare a language so highlighting works. Use ONLY:
-  `python`, `text`, `json`, `bash`.
-- Use `python` for all implementations; `text` for pseudocode, ASCII diagrams, and
-  program output.
-- Python must be correct and runnable on CPython 3.10+ and idiomatic (type hints
-  where they aid clarity, standard library only — `heapq`, `bisect`,
-  `collections.deque`, etc.). No third-party packages.
-- Prefer clarity over cleverness; the code teaches the algorithm, not a golf trick.
-
-=== HEADING / MARKDOWN RULES ===
-- Only `#`, `##`, `###` headings appear in the table of contents — structure the
-  lesson with those; never skip from `#` to `###`.
-- The Flash Cards heading text must be exactly `Flash Cards`.
-- Standard GitHub-flavored Markdown (tables, blockquotes, lists, inline `code`, links).
-
-=== FILE 2: the course-manifest.json entry ===
-Output a single JSON object whose fields MATCH the front-matter exactly (id, slug,
-title, level, order, duration, tags) plus:
-- "file": "<level>/<slug>.md"
-- "summary": a one–two sentence description for the lesson card.
-
-{
-  "id": "lesson-NN",
-  "slug": "<kebab-slug>",
-  "title": "<Human Title>",
-  "level": "<level>",
-  "order": NN,
-  "duration": <minutes>,
-  "file": "<level>/<slug>.md",
-  "summary": "<one–two sentence summary>",
-  "tags": ["<tag>", "<tag>"]
-}
-
-=== QUALITY BAR ===
-- Technically precise: correct asymptotics, stability, preconditions, terminology.
-- Concrete and example-driven; explain the "why", not just the "how".
-- Self-contained: a reader at the given Level can follow it end to end.
-- Match the requested Level: beginner = gentle pace, more scaffolding; advanced =
-  assumes fundamentals, goes deeper into trade-offs, proofs of bounds, and edge cases.
+Re-measure a timing when its lesson changes, and update the Status section of `revamp/PLAN.md`.

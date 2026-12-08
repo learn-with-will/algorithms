@@ -1,55 +1,60 @@
 # Algorithms Learn
 
-The content of the Algorithms course at <https://learn-with-will.github.io/algorithms/>: 121 short lessons
-("bites") in 11 topics, each teaching one idea in 3–5 minutes, plus a bank of 146 quiz
-questions. It covers fundamental data structures, asymptotic Big-O analysis, sorting
-algorithms, binary search trees and heaps, graph traversals and shortest paths,
-minimum spanning trees, dynamic programming, greedy heuristics, backtracking, and string matching.
+A self-paced, content-only course on algorithms and data structures in Python, built on the shared
+[course-shell](https://github.com/learn-with-will/course-shell) in its **guided** format: three
+tracks, 24 chapters and 73 lessons in a fixed learning order, from "what is an algorithm?" to
+problems with no known fast algorithm. One running example, the Corner Café, grows through the
+course: its till, kitchen queue, price list, delivery map and catering plans. Every code example
+has been run on **CPython 3.14 and 3.15** and type-checked with `mypy --strict`.
 
-This repository holds **content only**. The site itself (lesson reader, quizzes, progress,
-optional sign-in) is the shared [course shell](https://github.com/learn-with-will/course-shell),
-which every course uses.
+**Live:** <https://learn-with-will.github.io/algorithms/>
+
+## Tracks
+
+| Track | Chapters | Lessons |
+|---|---|---|
+| Foundations (beginner) | 1–7: algorithms, running time, arrays, linked lists, stacks and queues, hash tables, recursion (with a project) | 21 |
+| Searching, sorting and trees (intermediate) | 8–15: binary search, sorting, quicksort, sorting without comparisons, heaps, binary search trees, balanced trees, a project | 24 |
+| Graphs and algorithm design (advanced) | 16–24: graphs, shortest paths, spanning trees, greedy algorithms, dynamic programming, backtracking, strings, hard problems, a final project | 28 |
+
+## Course layout
 
 ```text
-course.json              name, brand colours, home page copy, code languages
-content/topics.json      the 11 topics
-content/lessons/*.md     one bite per file (121 bites)
-content/legacy.json      old long-lesson URLs → the bites that replaced them
-quiz/questions.json      the question bank (146 questions)
-prompts/                 the authoring contract and study pathway the lessons came from
+course.json                course metadata, tracks, lesson kinds, brand, home page copy
+content/topics.json        the 24 chapters, in order, with their lessons (generated)
+content/lessons/*.md       one lesson per file
+content/images/*.svg       diagrams (arrays, trees, graphs, tables), made by scripts
+content/legacy.json        old lesson URLs (the 24-lesson React app) → the new lessons (generated)
+content/glossary.json      terms and where each is defined (generated)
+quiz/questions.json        practice questions (generated)
+revamp/                    outline.json, build.py, quiz and glossary sources, tools, the revamp plan
+prompts/                   the authoring contract for this course
 ```
 
-## Working on the course
+The 121 short lessons ("bites") of the previous version are listed as `aliases` in the new lessons,
+so their URLs and learners' progress carry over.
 
-Clone the shell next to this folder, then run its commands with this folder as the argument:
+## Working on the course
 
 ```bash
 git clone https://github.com/learn-with-will/course-shell.git ../course-shell
 cd ../course-shell
 npm ci
-npm run dev -- ../algorithms                 # live preview at http://localhost:4200
-npm run validate -- ../algorithms --strict   # the check the deploy runs
+npm run dev -- ../algorithms                  # live preview
+npm run validate -- ../algorithms --strict    # the check the deploy runs
 ```
 
-Node 22.18 or later is required.
+Node 22.18 or later is required. After editing `revamp/outline.json`, `revamp/quiz/*.json` or
+`revamp/glossary/*.json`, run `python revamp/build.py` in this folder to regenerate the generated
+files.
 
-## Adding a lesson
-
-1. Create `content/lessons/<slug>.md` with front-matter (`slug`, `title`, `topic`, `kind`,
-   `summary`, `tags`, `related`) and the standard sections.
-2. Add questions for it to `quiz/questions.json` with `"topic"` and `"lesson"`.
-3. Run `npm run validate -- ../algorithms --strict` from the shell folder.
-
-The rules (length limits, which visual fits which kind of information, the diagram syntax) are
-in the shell's [CONTENT_GUIDE.md](https://github.com/learn-with-will/course-shell/blob/main/CONTENT_GUIDE.md).
+Diagrams are drawn by `revamp/tools/diagrams/chNN.py` (one script per chapter, using `strip.py`,
+`graph.py` and `bintree.py`); run a script to redraw that chapter's images.
 
 ## Accuracy
 
-Algorithms and proofs follow canonical computer science literature (Cormen, Leiserson, Rivest, Stein *Introduction to Algorithms* 4th ed., and Sedgewick & Wayne *Algorithms* 4th ed.), following the authoring contract in `prompts/lesson-authoring-prompt.md`: an accurate bite with less content beats a fuller one with a single falsehood.
-
-## Deployment
-
-Pushing to `main` runs `.github/workflows/deploy.yml`, which calls the shell's reusable
-workflow: it validates this course in strict mode, builds it with the latest shell and
-publishes it to GitHub Pages. To pick up a shell change without a content change, run the
-workflow by hand from the Actions tab.
+Every code block is extracted from its lesson and run by `revamp/tools/check.py` on each Python
+version given, with `mypy --strict`; REPL blocks run as doctests, and printed output in the lessons is
+copied from those runs. Each algorithm is cross-checked against a brute-force or standard-library
+version, and timings in the text were measured, not estimated. See
+`prompts/algorithms-authoring-prompt.md`.
