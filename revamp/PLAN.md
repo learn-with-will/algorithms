@@ -438,3 +438,18 @@ brand indigo kept; links to the Coding Problems course rather than repeating its
   0.0053 s vs `str.find` 0.0002 s; brute-force rounds 7–10 stops 0.01 / 0.05 / 0.47 / 4.99 s;
   voucher pair on 5,000 orders 0.25 s vs 0.0004 s. Euro coins pass the greedy check up to 10 euros;
   tokens 1, 3, 4 fail at 6 and 1, 5, 10, 20, 25 at 40.
+- **Step 6 done (2026-12-08):** home copy in `course.json` (`64ba8df`: featured lesson
+  `binary-search` with an 8-line snippet, quiz preview on interval scheduling, new description); README
+  and `prompts/algorithms-authoring-prompt.md` rewritten for the guided course, the React-era study
+  pathway prompt and the two `tsconfig.*.tsbuildinfo` files removed (`b9234d1`). `validate --strict`
+  passes (73 lessons, 320 questions, 24 legacy entries).
+- **Step 7 done (2026-12-08):** all 73 lessons plus home, `/lessons`, `/quiz` and `/dashboard` checked
+  at 375 px with no sideways scroll. All 121 old bite slugs are a current slug (2) or an alias (119),
+  checked offline against `origin/main`; `/lesson/activity-selection-problem` lands on
+  `/lesson/interval-scheduling`. React URLs go to `/lessons?from=<slug>` (or straight to the lesson
+  when the slug is still in use: `backtracking`, `string-matching`); `/lesson/<react-slug>/quiz` goes
+  to `/quiz?topic=…`. All 24 legacy entries list only current slugs. Progress migration checked in the
+  browser: bite progress under old slugs moves to the new lessons (learned and bookmarks), React
+  progress (`lesson-01`, `lesson-02` done, `lesson-04` bookmarked) becomes 5 learned lessons and 3
+  bookmarks, and nothing points at an unknown slug. `/glossary` has no route in the shell and falls
+  back to home, as in the other courses.
