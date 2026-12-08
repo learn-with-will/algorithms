@@ -453,3 +453,10 @@ brand indigo kept; links to the Coding Problems course rather than repeating its
   progress (`lesson-01`, `lesson-02` done, `lesson-04` bookmarked) becomes 5 learned lessons and 3
   bookmarks, and nothing points at an unknown slug. `/glossary` has no route in the shell and falls
   back to home, as in the other courses.
+- **Step 8 done: published 2026-12-08** ("Yes, publish"): `revamp/topics` pushed to `origin/main`
+  (`a8b1636..e33a005`, fast-forward), deploy run 48055387523 succeeded. Live manifest: 3 tracks, 24
+  topics, 73 lessons, 24 legacy entries; the quiz page says 320 questions; images load;
+  `/lesson/activity-selection-problem` lands on `/lesson/interval-scheduling`. Portal card `2a98131`
+  (73 lessons, 10 h, Beginner, new description), live. Local `algorithms/` fast-forwarded. Removed
+  the `course-shell-alg` worktree (junction unlinked first) and the `algorithms-revamp-dev` launch
+  entry; the `algorithms-revamp` worktree is kept.
